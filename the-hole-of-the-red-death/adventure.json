@@ -1,0 +1,251 @@
+{
+  "version": 2,
+  "id": "the-hole-of-the-red-death",
+  "title": "The Hole of the Red Death",
+  "opening": {
+    "title": "The Last Toll",
+    "slides": [
+      {
+        "text": "Last night an empty well rang like a bell. This morning the millpond reflected a red moon in broad daylight. The village offers 50 gold to whoever brings up the dawnsilver clapper before the next great toll."
+      },
+      {
+        "text": "At the well’s lip the old rope stirs. Below it someone has scratched six marks into the stone. The first is beginning to glow."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Back Under the Sky",
+    "slides": [
+      {
+        "text": "The air smells of wet grass. From here you can see the millpond and the lights of the village."
+      }
+    ]
+  },
+  "floors": [
+    {
+      "id": "buried-belfry",
+      "name": "The Buried Belfry",
+      "size": [
+        12,
+        10
+      ],
+      "ingress": "well",
+      "tiles": [
+        {
+          "id": "well",
+          "name": "The Broken Well",
+          "number": 1,
+          "kind": "room",
+          "bounds": [
+            4,
+            8,
+            3,
+            2
+          ],
+          "description": "Fern roots hang over a dry well. An iron ladder descends beside the old rope.",
+          "gmNotes": "Read the opening first. The ladder is sound. Retreat is always possible here.",
+          "links": [
+            "landing"
+          ]
+        },
+        {
+          "id": "landing",
+          "name": "Rope Landing",
+          "number": 2,
+          "kind": "room",
+          "bounds": [
+            4,
+            6,
+            3,
+            2
+          ],
+          "description": "The ladder ends at a stone landing. Cold air comes from the west. A warm red glow comes from the east. Wet bootprints head north.",
+          "gmNotes": "The tracks are the Brass Rat's. Tell players the directions and let them pick freely."
+        },
+        {
+          "id": "shelf",
+          "name": "Widows’ Shelf",
+          "number": 3,
+          "kind": "room",
+          "bounds": [
+            0,
+            4,
+            3,
+            2
+          ],
+          "description": "Clay jars sit beneath carved names. One jar has fresh fingerprints. Wax plugs glisten in a pair of drain holes.",
+          "gmNotes": "The disturbed jar holds a silver funerary ring (25 gp) and a wax tablet: ‘Bar before bell. Water before bar.’ Removing either drain plug shows running water beyond the wall. Turn the two plugs together to open the Drain Crawl. Reveal the secret via GM commands.",
+          "links": [
+            "west-walk"
+          ]
+        },
+        {
+          "id": "west-walk",
+          "name": "Flood Walk",
+          "number": 4,
+          "kind": "corridor",
+          "bounds": [
+            0,
+            6,
+            4,
+            2
+          ],
+          "description": "A narrow walk crosses ankle-deep water. A bright copper coin lies beside a dry seam in the floor. A pendant cord hangs from the ceiling.",
+          "gmNotes": "The seam traces a tilting slab under the bait coin. Wedge it, skirt the wall using the cord, or cross on a plank from the landing’s broken crate. A careless crossing dumps the traveler into cold water for 1d4 damage, and advances the clock by 1 from the noise."
+        },
+        {
+          "id": "brass-rat",
+          "name": "The Brass Rat’s Pantry",
+          "number": 5,
+          "kind": "room",
+          "bounds": [
+            4,
+            4,
+            3,
+            2
+          ],
+          "description": "A small figure in a brass rat mask warms two mugs over a candle. Behind it, a cabinet rattles with the movement of water.",
+          "gmNotes": "Pell is a scavenger. Friendly if offered food or promised safe passage. He traded his mirrored pendant to the keeper whose shadow guards the bell. He knows the sluice can be opened by hand and offers to show how for one share of optional treasure. The cabinet holds a coil of rope and two dry torches. If threatened he bolts down the Cinder Gallery.",
+          "links": [
+            "gallery"
+          ]
+        },
+        {
+          "id": "gallery",
+          "name": "Cinder Gallery",
+          "number": 6,
+          "kind": "corridor",
+          "bounds": [
+            7,
+            6,
+            4,
+            2
+          ],
+          "description": "Red dust coats the tiles. A bronze grille hums halfway down the gallery. A side passage slopes north toward the sound of water.",
+          "gmNotes": "The dust streams toward the grille in pulses. Wait for it to fall still or shroud it with wet cloth to pass quietly. Running or touching it bare-handed rings the grille and adds 1 clock tick. No damage."
+        },
+        {
+          "id": "sluice",
+          "name": "Sluice Room",
+          "number": 7,
+          "kind": "room",
+          "bounds": [
+            8,
+            3,
+            3,
+            2
+          ],
+          "description": "A stone wheel stands above a channel of dark water. A brass plate reads WATER FIRST. Another passage leads toward a red glow.",
+          "gmNotes": "Turning the wheel opens water to the Bell Chamber. It sticks, but a rope and leverage, Pell’s help, or two characters turning together frees it without a check. Once open, a spillway also opens in the chamber. Reset only by returning here.",
+          "links": [
+            "gallery",
+            "bell"
+          ]
+        },
+        {
+          "id": "watch",
+          "name": "The Keeper’s Niche",
+          "number": 8,
+          "kind": "room",
+          "bounds": [
+            4,
+            0,
+            3,
+            2
+          ],
+          "description": "A seated skeleton holds a polished pendant. Its long shadow falls toward your light. A chalk hand points toward the red glow.",
+          "gmNotes": "Keeper’s Shade asks the names of the people on the shelf. Naming one, sharing a true remembrance, or showing the wax tablet earns the pendant and safe passage. Otherwise it bars passage until placated or driven off. The pendant lets a bearer pull the Bell Chamber bar while the sluice is shut without backlash.",
+          "links": [
+            "pantry-bend",
+            "bell"
+          ]
+        },
+        {
+          "id": "pantry-bend",
+          "name": "Rope Stair",
+          "number": 9,
+          "kind": "corridor",
+          "bounds": [
+            5,
+            2,
+            1,
+            2
+          ],
+          "description": "A rope handrail follows a twisting flight of steps. Chalk arrows point both ways.",
+          "gmNotes": "Safe. The rope can be taken without damaging the stair."
+        },
+        {
+          "id": "bell",
+          "name": "Bell Chamber",
+          "number": 10,
+          "kind": "room",
+          "bounds": [
+            8,
+            0,
+            3,
+            2
+          ],
+          "description": "A crimson bell swings a finger’s width above a cistern. A black iron bar lies across two brackets. The bell’s clapper shines like a sliver of dawn.",
+          "gmNotes": "Pull the bar to brace the bell, then take the dawnsilver clapper. Running water or the pendant shields the person at the bar. Bare-handed with neither deals 1d4 damage and adds one tick, but the bar still moves. Bracing ends the tolls. If the sluice is open, the dry edge of the spillway leads outdoors. Optional treasure: two 15 gp moonstones in an alcove."
+        },
+        {
+          "id": "drain",
+          "name": "Drain Crawl",
+          "number": 11,
+          "kind": "corridor",
+          "bounds": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "description": "Cold water slides under a brick arch. Someone scratched an arrow into the mortar.",
+          "gmNotes": "This crawl bypasses Pell and the keeper. The arch is tight but passable with a pack pushed ahead."
+        }
+      ]
+    }
+  ],
+  "secrets": [
+    {
+      "id": "drain-shortcut",
+      "name": "Drain Shortcut",
+      "path": [
+        "shelf",
+        "drain",
+        "bell"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "delvers",
+      "type": "party",
+      "name": "The Delvers",
+      "tile": "well",
+      "description": "Two lanterns at the lip of the well."
+    },
+    {
+      "id": "well-exit",
+      "type": "entrance",
+      "name": "Well Ladder",
+      "tile": "well",
+      "description": "The ladder climbs back to daylight."
+    },
+    {
+      "id": "pell",
+      "type": "npc",
+      "name": "Pell, the Brass Rat",
+      "tile": "brass-rat",
+      "description": "A scavenger in a dented brass mask.",
+      "gmNotes": "See pantry notes for his bargain and escape route."
+    },
+    {
+      "id": "shade",
+      "type": "monster",
+      "name": "Keeper’s Shade",
+      "tile": "watch",
+      "description": "A shadow that moves against the light.",
+      "gmNotes": "1 HD, 5 HP, AC 13 ascending / 6 descending, attack +1 for 1d4 cold, morale 6. Ordinary weapons work. Retreats at half HP if offered remembrance."
+    }
+  ]
+}

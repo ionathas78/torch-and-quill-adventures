@@ -6,6 +6,7 @@ Adventure packages for Torch &amp; Quill
 | Adventure | Setting | Open |
 | --- | --- | --- |
 | Blackglass Applied Systems | Shadowrun corporate extraction across three floors | [Play in Torch & Quill](https://ionathas78.github.io/torch-and-quill-display/?adventure=https%3A%2F%2Fraw.githubusercontent.com%2Fionathas78%2Ftorch-and-quill-adventures%2Fmain%2Fblackglass%2Fadventure.json) · [Manifest](blackglass/adventure.json) |
+| The Hole of the Red Death | Old-school fantasy delve for two 1st-level adventurers | [Play in Torch & Quill](https://ionathas78.github.io/torch-and-quill-display/?adventure=https%3A%2F%2Fraw.githubusercontent.com%2Fionathas78%2Ftorch-and-quill-adventures%2Fmain%2Fthe-hole-of-the-red-death%2Fadventure.json) · [Manifest](the-hole-of-the-red-death/adventure.json) · [GM key](the-hole-of-the-red-death/README.md) |
 
 ## Add an adventure
 
