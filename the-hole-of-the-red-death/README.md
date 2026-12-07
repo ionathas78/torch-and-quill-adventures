@@ -2,11 +2,26 @@
 
 **GM key · Two 1st-level adventurers · About 2–3 hours · Old-school fantasy**
 
-A buried bell has started ringing by itself. The village will pay 50 gp total for its dawnsilver clapper. Getting home alive with the clapper earns the reward. Bracing the bell without recovering the clapper saves the pond and earns the village’s gratitude.
+A sealed dungeon was opened last week. The first people inside came home with red fingertips. The color spread, they grew weak, and yesterday one of them died. Now people who never went underground are turning red too.
+
+## Why are you in town?
+
+Open the adventure and read the opening slides. Roll 1d8 each during character creation. Fill in names and relationships together. If you roll the same result, you can share a connection or each put your own spin on it.
+
+| d8 | Hook |
+| --- | --- |
+| 1 | **Family.** A relative lives here. They wrote asking you to come, and when they meet you at the door, their fingertips are red. |
+| 2 | **An old debt.** Someone in town owes you money. They went down into the newly opened dungeon hoping to find enough silver to pay you back. They came home empty-handed and sick. |
+| 3 | **Passing through.** You stopped for bread, lamp oil, and a dry bed. While you’re buying provisions, the shopkeeper asks if you’d carry a meal to a neighbor who’s too sick to come out. |
+| 4 | **End of the road.** Your caravan guard contract ended here. While the wagons were being unloaded, one of the other guards fell ill. You’ve spent weeks watching each other’s backs. |
+| 5 | **Come see what I found.** An old friend sent you a note about the dungeon. They wanted you there for the first expedition. By the time you arrive, they’ve already gone in. |
+| 6 | **A favor returned.** The innkeeper took you in once when you had nowhere else to go. Now they’re feeding three sick households and could use somebody who can go where they can’t. |
+| 7 | **Here for the work.** You heard there was pay for clearing rubble from an old stairway. The work crew opened it two days before you arrived. Their foreman was the first to turn red. |
+| 8 | **Looking for a partner.** You came to town to meet the other player character about a job. Decide what one of you needed from the other. You’re halfway through that conversation when someone at the next table drops their cup. Their hand is bright red. |
 
 ## Set up
 
-Open the adventure and read the opening slides. If your players need characters, use a fighter (8 HP, AC 15/4, attack +1 for 1d8) and a thief (6 HP, AC 13/6, attack +0 for 1d6). Each carries two torches and one ration. Give the fighter a crowbar and the thief a lantern, oil, and lockpicks. They share 50 feet of rope, a waterskin, and one healing draught (restore 1d6 HP once). Use your home rules for everything else. With descending AC, use your system’s attack matrix.
+If your players need characters, use a fighter (8 HP, AC 15/4, attack +1 for 1d8) and a thief (6 HP, AC 13/6, attack +0 for 1d6). Each carries two torches and one ration. Give the fighter a crowbar and the thief a lantern, oil, and lockpicks. They share 50 feet of rope, a waterskin, and one healing draught (restore 1d6 HP once). Use your home rules for everything else. With descending AC, use your system’s attack matrix.
 
 When a player describes an approach that addresses the danger, give them the result. If the outcome is uncertain and failure has a cost, use your system’s check. As a quick fallback, roll 1d6 and succeed on 3–6, or 2–6 with relevant training or an advantage. For improvised combat, d20 plus attack bonus versus ascending AC. At 0 HP a PC is down and can be dragged out. A healing draught can revive them.
 

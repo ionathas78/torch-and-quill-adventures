@@ -3,13 +3,25 @@
   "id": "the-hole-of-the-red-death",
   "title": "The Hole of the Red Death",
   "opening": {
-    "title": "The Last Toll",
+    "title": "Why are you in town?",
     "slides": [
       {
-        "text": "Last night an empty well rang like a bell. This morning the millpond reflected a red moon in broad daylight. The village offers 50 gold to whoever brings up the dawnsilver clapper before the next great toll."
+        "text": "A sealed dungeon was opened last week. The first people inside came home with red fingertips. The color spread, they grew weak, and yesterday one of them died. Now people who never went underground are turning red too.\n\nRoll 1d8 each during character creation. Fill in names and relationships together. If you roll the same result, you can share a connection or each put your own spin on it."
       },
       {
-        "text": "At the well’s lip the old rope stirs. Below it someone has scratched six marks into the stone. The first is beginning to glow."
+        "text": "1. Family. A relative lives here. They wrote asking you to come, and when they meet you at the door, their fingertips are red.\n\n2. An old debt. Someone in town owes you money. They went down into the newly opened dungeon hoping to find enough silver to pay you back. They came home empty-handed and sick."
+      },
+      {
+        "text": "3. Passing through. You stopped for bread, lamp oil, and a dry bed. While you’re buying provisions, the shopkeeper asks if you’d carry a meal to a neighbor who’s too sick to come out.\n\n4. End of the road. Your caravan guard contract ended here. While the wagons were being unloaded, one of the other guards fell ill. You’ve spent weeks watching each other’s backs."
+      },
+      {
+        "text": "5. Come see what I found. An old friend sent you a note about the dungeon. They wanted you there for the first expedition. By the time you arrive, they’ve already gone in.\n\n6. A favor returned. The innkeeper took you in once when you had nowhere else to go. Now they’re feeding three sick households and could use somebody who can go where they can’t."
+      },
+      {
+        "text": "7. Here for the work. You heard there was pay for clearing rubble from an old stairway. The work crew opened it two days before you arrived. Their foreman was the first to turn red.\n\n8. Looking for a partner. You came to town to meet the other player character about a job. Decide what one of you needed from the other. You’re halfway through that conversation when someone at the next table drops their cup. Their hand is bright red."
+      },
+      {
+        "text": "Tell the table what brought you here. Then decide what convinces you both to go down into the dungeon."
       }
     ]
   },
