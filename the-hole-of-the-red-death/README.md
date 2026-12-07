@@ -14,14 +14,14 @@ Open the adventure and read the opening slides. Roll 1d8 each during character c
 | 2 | **An old debt.** Someone in town owes you money. They went down into the newly opened dungeon hoping to find enough silver to pay you back. They came home empty-handed and sick. |
 | 3 | **Passing through.** You stopped for bread, lamp oil, and a dry bed. While you’re buying provisions, the shopkeeper asks if you’d carry a meal to a neighbor who’s too sick to come out. |
 | 4 | **End of the road.** Your caravan guard contract ended here. While the wagons were being unloaded, one of the other guards fell ill. You’ve spent weeks watching each other’s backs. |
-| 5 | **A friend at the temple.** The town priest is an old friend. They’re tending the sick at the temple and ask you a favor before you go down. “If you find anything that tells us how the first crew got sick, bring word back to me. I can pay for an answer.” |
+| 5 | **A friend at the temple.** Priestess Mara Venn is an old friend. She’s tending the sick at the temple and asks you a favor before you go down. “If you find anything that tells us how the first crew got sick, bring word back to me. I can pay for an answer.” |
 | 6 | **A favor returned.** The innkeeper took you in once when you had nowhere else to go. Now they’re feeding three sick households and could use somebody who can go where they can’t. |
 | 7 | **Here for the work.** You heard there was pay for clearing rubble from an old stairway. The work crew opened it two days before you arrived. Their foreman was the first to turn red. |
 | 8 | **Looking for a partner.** You came to town to meet the other player character about a job. Decide what one of you needed from the other. You’re halfway through that conversation when someone at the next table drops their cup. Their hand is bright red. |
 
 ### Hook 5 · A favor for the temple
 
-Decide whether the contact is the town’s priest or priestess. If a player rolls this hook, the contact offers their friend 10 gp for a concrete lead about how the first crew came down with the Red Death. A firsthand account, a written record, or a specific observation with a clear link to the first cases can earn it. They can report what they found in their own words. A lead is enough, even if the party leaves the dungeon without a cure.
+If a player rolls this hook, Mara offers her friend 10 gp for a concrete lead about how the first crew came down with the Red Death. A firsthand account, a written record, or a specific observation with a clear link to the first cases can earn it. They can report what they found in their own words. A lead is enough, even if the party leaves the dungeon without a cure.
 
 ## Set up
 
