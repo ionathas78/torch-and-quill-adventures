@@ -9,15 +9,25 @@
 
 ## GM notes on the Gaol and its farm
 
-The Gaol was a prison with a walled tuber farm above it. The inmates worked the field to grow their own food. A work stair connected the farm to the prison, and a chute fed the root cellar on Floor 3. The farm is an overgrown ruin in the western forest. The local names are about all most people remember of the prison.
+### Before the mine
 
-After the prison and farm were deserted, locals began calling **Gaol’s Close** **Hob’s Close** after the curse. About 120 years ago, decades after the prison was abandoned, a hobgoblin leader heard the name, took it as an omen, and occupied the place. The Red Death eventually drove the hobgoblins out. They told people a magical curse had cost them their stronghold. That became the best-known account of the plague, and locals now generally assume Hob’s Close was named for the hobgoblins.
+**More than 500 years ago.** The Gaol was a prison with a walled tuber farm above it. The inmates worked the field to grow their own food. A work stair connected the farm to the prison, and a chute fed the root cellar on Floor 3. The prison fell and settlements later grew up nearby. In local memory, Hob’s Close is a haunted farm ruin in the western forest with an underground cellar. The prison connection survives in old records and the fabric of the ruin.
 
-The nearby silver mine broke into the old prison. The undead that escaped were the remains of the prison’s original Red Death victims. They killed people, and the Red Death followed them into town. The mine was shut down, and that outbreak faded into folklore. One version warned children to stay out of the western forest, where red monsters came out at night to eat them.
+**About 120 years ago.** The farm was originally called **Gaol’s Close**. After it was deserted, locals called it **Hob’s Close** after the curse. A hobgoblin leader heard the newer name, took it as an omen, and occupied the place. The Red Death eventually drove the hobgoblins out. They told people a magical curse had cost them their stronghold. This became the best-known version of the plague, and locals generally assume Hob’s Close was named for the hobgoblins. Another local tale warns children away from the western forest, where red monsters come out at night to eat them.
 
-After the hobgoblins left, the death druid **Mortemer** made his hovel in the old root cellar on Floor 3. Locals called him **Grandfather Death** and kept their distance. They said he would curse your cows if he disliked the way you looked at him. He used decay magic to keep the mold alive and strengthen it. The old stories about the place may already have given the curse some power of its own. Mortemer died 50 years ago, but people still report seeing his shade in the western forest.
+**After the hobgoblins left.** The death druid **Mortemer** made his hovel in the old root cellar on Floor 3. Locals called him **Grandfather Death** and kept their distance. They said he would curse your cows if he disliked the way you looked at him. He used decay magic to keep the mold alive and strengthen it. The old stories about the place may already have given the curse some power of its own. Mortemer died **50 years ago**, but people still report seeing his shade in the western forest.
 
-The mine was reopened a few weeks ago. About forty of the town’s three to four hundred people are now sick, and guards are posted at the temple quarantine. The pale, cottony mold with dark spore heads is widespread on Floor 3. Its spores cause the current illness. Creatures there now can survive exposure.
+### The silver mine
+
+**About 25 years ago.** A small silver company began mining on the northwestern frontier. The vein never produced much. As the workings spread, they approached the old Gaol.
+
+**15 years ago.** A new shaft came close to an outer wall of Floor 1. A curious miner broke through the stonework and discovered the dunjon. Work stopped. The foreman and miners kept the find secret and put together their own delving team, expecting treasure in a tunnel system alongside the silver vein. Ancient undead from the prison and more recent hobgoblin undead killed the team and overran the mine. The surviving miners closed it in haste and tried to cover up the incident. The Red Death followed the undead outbreak.
+
+The main branch of the temple sent inquisitors to investigate the undead. The noble backing the mine barred them from the site and had the shaft bricked over.
+
+**Last year.** The noble died. A woman who inherited shares in the mining interest now has a note on her desk asking whether the small company’s old vein merits an inquiry into reopening. To her it is a ruling on a marginal investment. The ruling is still pending.
+
+**A few weeks ago.** The dunjon was opened again. About forty of the town’s three to four hundred people are now sick, and guards are posted at the temple quarantine. Pale, cottony mold with dark spore heads is widespread on Floor 3. Its spores cause the current illness. Creatures there now can survive exposure.
 
 ### The legend of Dragan the Dirk
 
