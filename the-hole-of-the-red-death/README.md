@@ -15,6 +15,8 @@ The old mission is now the town temple. The trade company’s wagon yard lies at
 - **The missing survey party** consisted of Calder’s surveyor, a local guide, and a local strongman hired as muscle in case the rumors proved true.
 - **Warden Avice** patrols the road along Hob’s Forest. She saw two undead in the forest, one in old hobgoblin armor. She judged them too dangerous to fight alone and hired adventurers to help. She has since missed a scheduled patrol with an old friend, another local warden. Since Lord Calder turned away the temple’s inquisitors, the town takes pride in handling its own trouble. Avice regards the sightings as a warden’s business and keeps the job local.
 - **Priestess Edith** runs the temple quarantine. A character who rolls Hook 5 knows her as an old friend.
+- **Archpriest Anselm** oversees the Sun Goddess’s temples in the region, including Edith’s mission. He still calls the town Treya’s Knoll. He wants a firsthand account from Edith before deciding whether to send inquisitors again.
+- **Elder Agnes** speaks for the Knoll’s households. She organizes the town’s guard shifts at the temple and keeps food going to households that need it. She deals directly with Edith and Lady Calder’s steward.
 
 ## GM notes on the Gaol and its farm
 
