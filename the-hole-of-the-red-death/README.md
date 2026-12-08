@@ -55,7 +55,9 @@ Open the adventure and read the opening slides. Roll 1d8 each during character c
 | 5 | **A friend at the temple.** Priestess Edith is an old friend. She’s tending the sick at the temple and asks you a favor before you go down. “If you find anything that tells us how the first crew got sick, bring word back to me. I can pay for an answer.” |
 | 6 | **A favor returned.** The innkeeper took you in once when you had nowhere else to go. Now they’re feeding three sick households and could use somebody who can go where they can’t. |
 | 7 | **A missed patrol.** A local warden asks you a favor. Their old friend Avice never showed up to help with a patrol the other day. She was looking for help with something she’d seen in Hob’s Forest. If you come across her or find out where she went, will you bring word back? |
-| 8 | **Looking for a partner.** You came to town to meet the other player character about a job. Decide what one of you needed from the other. You’re halfway through that conversation when someone at the next table drops their cup. Their hand is bright red. |
+| 8 | **Here for the work.** You came for paid work clearing rubble at the old silver mine. By the time you arrived, the main tunnel was open and the surveyor who was supposed to meet you had disappeared. |
+
+If both players roll 8, they were hired for the same clearing job.
 
 ### Hook 5 · A favor for the temple
 
