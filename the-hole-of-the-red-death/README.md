@@ -42,6 +42,20 @@ During the Age of Wheat, Dragan the Dirk stalked and murdered road wardens. One 
 
 Whether that happened is open. Satine was generally remembered as a fair, if flighty, demigod, carefree and ambivalent toward men. Several stories also have her fighting to rescue her champions from mortal peril. People can know those stories and still disagree about whether she cursed the Gaol.
 
+## Dunjon inhabitants
+
+| Inhabitant | Origin |
+| --- | --- |
+| **The Gaoler** | Ancient undead. The gaoler who refused Satine in the local legend. |
+| **The Dirk** | Ancient undead prisoner. In life he was Dragan the Dirk, the killer of road wardens. |
+| **Lesser undead guards** | Remnants of the original prison staff. |
+| **Lesser undead prisoners** | Remnants of the original inmates. |
+| **Undead hobgoblin leader** | The leader who took the name Hob’s Close as an omen and occupied the prison. |
+| **Undead hobgoblin mage (tentative)** | A possible second survivor of the hobgoblin occupation, now undead. |
+| **Mortemer’s minions** | Minions of Grandfather Death, the death druid who made his hovel in the old root cellar. Their nature is open. |
+| **Undead survey team** | Lady Calder’s missing surveyor, the local guide, and the strongman they hired. |
+| **Fresh undead adventurers** | The adventurers Warden Avice hired after her sighting in Hob’s Forest. Avice’s fate is open. |
+
 ## Why are you in town?
 
 Open the adventure and read the opening slides. Roll 1d8 each during character creation. Fill in names and relationships together.
