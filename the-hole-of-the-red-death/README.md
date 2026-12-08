@@ -2,7 +2,26 @@
 
 **GM key · Two 1st-level adventurers · About 2–3 hours · Old-school fantasy**
 
-A sealed dungeon was opened last week. The first people inside came home with red fingertips. The color spread, they grew weak, and yesterday one of them died. Now people who never went underground are turning red too.
+## Adventure cast
+
+- **Aldred** is a retired trade-company clerk and the town’s local historian. People bring him old deeds and boundary disputes because he can still read the handwriting. He has a grazing lease that calls the field *Gaol’s Close* and a later boundary survey that calls it *Hob’s Close*. The survey predates the hobgoblin occupation. He’s been correcting people about the name for twenty years and is quietly pleased when someone asks to see the papers.
+- **Priestess Edith** runs the temple quarantine. A character who rolls Hook 5 knows her as an old friend.
+
+## GM notes on the Gaol and its farm
+
+The Gaol was a prison with a walled tuber farm above it. The inmates worked the field to grow their own food. A work stair connected the farm to the prison, and a chute fed the root cellar on Floor 3. The farm is an overgrown ruin in the western forest. The local names are about all most people remember of the prison.
+
+After the prison and farm were deserted, locals began calling **Gaol’s Close** **Hob’s Close** after the curse. Decades after the prison was abandoned, a hobgoblin leader heard the name, took it as an omen, and occupied the place. The Red Death eventually drove the hobgoblins out. They told people a magical curse had cost them their stronghold. That became the best-known account of the plague, and locals now generally assume Hob’s Close was named for the hobgoblins.
+
+The nearby silver mine broke into the old prison. The undead that escaped were the remains of the prison’s original Red Death victims. They killed people, and the Red Death followed them into town. The mine was shut down, and that outbreak faded into folklore. One version warned children to stay out of the western forest, where red monsters came out at night to eat them.
+
+The mine was reopened a few weeks ago. About forty of the town’s three to four hundred people are now sick, and guards are posted at the temple quarantine. The pale, cottony mold with dark spore heads is widespread on Floor 3. Its spores cause the current illness. Creatures there now can survive exposure.
+
+### The legend of Dragan the Dirk
+
+During the Age of Wheat, Dragan the Dirk stalked and murdered road wardens. One of his victims, the story goes, was an avatar of Satine, mistress of the hunt. Once Dragan was imprisoned, Satine demanded that the righteous gaoler surrender him for divine retribution. He refused. In a fit of rage, Satine cursed him and all his charges.
+
+Whether that happened is open. Satine was generally remembered as a fair, if flighty, demigod, carefree and ambivalent toward men. Several stories also have her fighting to rescue her champions from mortal peril. People can know those stories and still disagree about whether she cursed the Gaol.
 
 ## Why are you in town?
 
