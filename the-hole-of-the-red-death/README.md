@@ -11,9 +11,11 @@
 
 The Gaol was a prison with a walled tuber farm above it. The inmates worked the field to grow their own food. A work stair connected the farm to the prison, and a chute fed the root cellar on Floor 3. The farm is an overgrown ruin in the western forest. The local names are about all most people remember of the prison.
 
-After the prison and farm were deserted, locals began calling **Gaol’s Close** **Hob’s Close** after the curse. Decades after the prison was abandoned, a hobgoblin leader heard the name, took it as an omen, and occupied the place. The Red Death eventually drove the hobgoblins out. They told people a magical curse had cost them their stronghold. That became the best-known account of the plague, and locals now generally assume Hob’s Close was named for the hobgoblins.
+After the prison and farm were deserted, locals began calling **Gaol’s Close** **Hob’s Close** after the curse. About 120 years ago, decades after the prison was abandoned, a hobgoblin leader heard the name, took it as an omen, and occupied the place. The Red Death eventually drove the hobgoblins out. They told people a magical curse had cost them their stronghold. That became the best-known account of the plague, and locals now generally assume Hob’s Close was named for the hobgoblins.
 
 The nearby silver mine broke into the old prison. The undead that escaped were the remains of the prison’s original Red Death victims. They killed people, and the Red Death followed them into town. The mine was shut down, and that outbreak faded into folklore. One version warned children to stay out of the western forest, where red monsters came out at night to eat them.
+
+After the hobgoblins left, the death druid **Mortemer** made his hovel in the old root cellar on Floor 3. Locals called him **Grandfather Death** and kept their distance. They said he would curse your cows if he disliked the way you looked at him. He used decay magic to keep the mold alive and strengthen it. The old stories about the place may already have given the curse some power of its own. Mortemer died 50 years ago, but people still report seeing his shade in the western forest.
 
 The mine was reopened a few weeks ago. About forty of the town’s three to four hundred people are now sick, and guards are posted at the temple quarantine. The pale, cottony mold with dark spore heads is widespread on Floor 3. Its spores cause the current illness. Creatures there now can survive exposure.
 
