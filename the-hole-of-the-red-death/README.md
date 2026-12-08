@@ -44,7 +44,7 @@ Whether that happened is open. Satine was generally remembered as a fair, if fli
 
 ## Why are you in town?
 
-Open the adventure and read the opening slides. Roll 1d8 each during character creation. Fill in names and relationships together. If you roll the same result, you can share a connection or each put your own spin on it.
+Open the adventure and read the opening slides. Roll 1d8 each during character creation. Fill in names and relationships together.
 
 | d8 | Hook |
 | --- | --- |
@@ -56,8 +56,6 @@ Open the adventure and read the opening slides. Roll 1d8 each during character c
 | 6 | **A favor returned.** The innkeeper took you in once when you had nowhere else to go. Now they’re feeding three sick households and could use somebody who can go where they can’t. |
 | 7 | **A missed patrol.** A local warden asks you a favor. Their old friend Avice never showed up to help with a patrol the other day. She was looking for help with something she’d seen in Hob’s Forest. If you come across her or find out where she went, will you bring word back? |
 | 8 | **Here for the work.** You came for paid work clearing rubble at the old silver mine. By the time you arrived, the main tunnel was open and the surveyor who was supposed to meet you had disappeared. |
-
-If both players roll 8, they were hired for the same clearing job.
 
 ### Hook 5 · A favor for the temple
 
