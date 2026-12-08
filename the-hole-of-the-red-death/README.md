@@ -4,7 +4,9 @@
 
 ## Calder’s Knoll
 
-Calder’s Knoll grew up around an old mission, much as a village might grow around a manse. The mission became the town temple and still stands on the rounded hill that gives the settlement its name. Locals call the town the Knoll. The trade company’s wagon yard lies at the foot of the hill, and the road west leads to Hob’s Forest.
+The town grew up around a hilltop mission to Etereya, the Sun Goddess, before the Calders held the region. The old name, **Treya’s Knoll**, uses the familiar form of the goddess’s name. The Calders took the town into their holdings with a promise to protect it from the local hobgoblin clans. It became **Calder’s Knoll**, though the temple still thinks of it as Treya’s Knoll. Locals shorten either name to the Knoll.
+
+The old mission is now the town temple. The trade company’s wagon yard lies at the foot of the hill, and the road west leads to Hob’s Forest.
 
 ## Adventure cast
 
@@ -30,7 +32,7 @@ Calder’s Knoll grew up around an old mission, much as a village might grow aro
 
 **15 years ago.** A new shaft came close to an outer wall of Floor 1. A curious miner broke through the stonework and discovered the dunjon. Work stopped. The foreman and miners kept the find secret and put together their own delving team, expecting treasure in a tunnel system alongside the silver vein. Ancient undead from the prison and more recent hobgoblin undead killed the team and overran the mine. The surviving miners closed it in haste and tried to cover up the incident. The Red Death followed the undead outbreak.
 
-The main branch of the temple sent inquisitors to investigate the undead. The noble backing the mine barred them from the site and had the shaft bricked over.
+The main branch of the temple sent inquisitors promptly when word of the undead reached it. The temple still regarded Treya’s Knoll as one of its own mission towns. Lord Calder, who backed the mine, barred the inquisitors and had the shaft bricked over. His refusal carried particular weight in a town founded around the Sun Goddess’s mission and now under the Calders’ protection.
 
 **Last year.** The noble died. Lady Calder inherited his shares in the mining interest. Before ruling on whether to reopen the vein, she sent a surveyor to assess the property.
 
