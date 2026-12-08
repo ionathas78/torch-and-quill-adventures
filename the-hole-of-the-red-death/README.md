@@ -34,13 +34,13 @@ The main branch of the temple sent inquisitors to investigate the undead. The no
 
 **Now.** About forty of the town’s three to four hundred people are now sick, and guards are posted at the temple quarantine. Pale, cottony mold with dark spore heads is widespread on Floor 3. Its spores cause the current illness. Creatures there now can survive exposure.
 
-Most townsfolk already avoid Hob’s Forest. They have heard of undead wandering there and wonder whether the sightings are new or simply more of Grandfather Death’s brood. Avice saw the undead in the forest and made no connection to the mine. The fresh undead adventurers the party can find in the mine are the people she hired. Their presence in the mine is a clue for the party to follow. Avice’s whereabouts and fate are open.
+Most townsfolk already avoid Hob’s Forest. They have heard of undead wandering there and wonder whether the sightings are new or simply more of Grandfather Death’s brood. Avice saw the undead in the forest and made no connection to the mine. The fresh undead adventurers the party can find in the mine are the people she hired. Their presence in the mine is a clue for the party to follow.
 
 ### The legend of Dragan the Dirk
 
 During the Age of Wheat, Dragan the Dirk stalked and murdered road wardens. One of his victims, the story goes, was an avatar of Satine, mistress of the hunt. Once Dragan was imprisoned, Satine demanded that the righteous gaoler surrender him for divine retribution. He refused. In a fit of rage, Satine cursed him and all his charges.
 
-Whether that happened is open. Satine was generally remembered as a fair, if flighty, demigod, carefree and ambivalent toward men. Several stories also have her fighting to rescue her champions from mortal peril. People can know those stories and still disagree about whether she cursed the Gaol.
+Satine was generally remembered as a fair, if flighty, demigod, carefree and ambivalent toward men. Several stories also have her fighting to rescue her champions from mortal peril. People can know those stories and still disagree about whether she cursed the Gaol.
 
 ## Dunjon inhabitants
 
@@ -52,9 +52,9 @@ Whether that happened is open. Satine was generally remembered as a fair, if fli
 | **Lesser undead prisoners** | Remnants of the original inmates. |
 | **Undead hobgoblin leader** | The leader who took the name Hob’s Close as an omen and occupied the prison. |
 | **Undead hobgoblin mage** | She served alongside the hobgoblin leader during the occupation and remains in the dunjon as undead. |
-| **Mortemer’s minions** | Minions of Grandfather Death, the death druid who made his hovel in the old root cellar. Their nature is open. |
+| **Mortemer’s minions** | Minions of Grandfather Death, the death druid who made his hovel in the old root cellar. |
 | **Undead survey team** | Lady Calder’s missing surveyor, the local guide, and the strongman they hired. |
-| **Fresh undead adventurers** | The adventurers Warden Avice hired after her sighting in Hob’s Forest. Avice’s fate is open. |
+| **Fresh undead adventurers** | The adventurers Warden Avice hired after her sighting in Hob’s Forest. |
 
 ## Why are you in town?
 
