@@ -7,6 +7,7 @@
 - **Aldred** is a retired trade-company clerk and the town’s local historian. People bring him old deeds and boundary disputes because he can still read the handwriting. He has a grazing lease that calls the field *Gaol’s Close* and a later boundary survey that calls it *Hob’s Close*. The survey predates the hobgoblin occupation. He’s been correcting people about the name for twenty years and is quietly pleased when someone asks to see the papers.
 - **Lady Calder** inherited shares in the silver mine. She commissioned an assessment to decide whether the old vein was worth reopening.
 - **The missing survey party** consisted of Calder’s surveyor, a local guide, and a local strongman hired as muscle in case the rumors proved true.
+- **Warden Avice** patrols the road along Hob’s Forest. She saw two undead in the forest, one in old hobgoblin armor. She can show where she saw them and which way they were headed. She judged them too dangerous to fight alone and would hire adventurers to help. Since Lord Calder turned away the temple’s inquisitors, the town takes pride in handling its own trouble. Avice regards the sightings as a warden’s business and keeps the job local.
 - **Priestess Edith** runs the temple quarantine. A character who rolls Hook 5 knows her as an old friend.
 
 ## GM notes on the Gaol and its farm
@@ -32,6 +33,8 @@ The main branch of the temple sent inquisitors to investigate the undead. The no
 **One week before the current outbreak.** The surveyor hired a local guide and a local strongman. The three opened the mine’s main tunnel and went in. No one has heard from them since.
 
 **Now.** About forty of the town’s three to four hundred people are now sick, and guards are posted at the temple quarantine. Pale, cottony mold with dark spore heads is widespread on Floor 3. Its spores cause the current illness. Creatures there now can survive exposure.
+
+Most townsfolk already avoid Hob’s Forest. They have heard of undead wandering there and wonder whether the sightings are new or simply more of Grandfather Death’s brood. Avice has firsthand details and has yet to connect the undead to the mine. Use her account if the players seek it out during the delve or ask around later.
 
 ### The legend of Dragan the Dirk
 
