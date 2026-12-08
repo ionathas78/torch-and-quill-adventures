@@ -36,7 +36,7 @@ The main branch of the temple sent inquisitors promptly when word of the undead 
 
 **Last year.** The noble died. Lady Calder inherited his shares in the mining interest. Before ruling on whether to reopen the vein, she sent a surveyor to assess the property. With the old accusation still circulating, the missing survey mattered for more than the estate accounts. It was meant to give her a factual basis for a decision that both the town and the temple would read as a sign of her priorities.
 
-**One week before the current outbreak.** The surveyor hired a local guide and a local strongman. The three opened the mine’s main tunnel and went in. No one has heard from them since.
+**One week before the current outbreak.** Lady Calder instructed the surveyor to hire locally to ease relations with the Knoll. The surveyor hired a local guide and a local strongman, the latter as muscle in case the rumors proved true. The survey was already a subject of town gossip by the time the three opened the mine’s main tunnel and went in. No one has heard from them since.
 
 **Now.** About forty of the town’s three to four hundred people are now sick, and guards are posted at the temple quarantine. Pale, cottony mold with dark spore heads is widespread on Floor 3. Its spores cause the current illness. Creatures there now can survive exposure.
 
