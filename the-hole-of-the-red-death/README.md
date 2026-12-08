@@ -32,9 +32,9 @@ The old mission is now the town temple. The trade company’s wagon yard lies at
 
 **15 years ago.** A new shaft came close to an outer wall of Floor 1. A curious miner broke through the stonework and discovered the dunjon. Work stopped. The foreman and miners kept the find secret and put together their own delving team, expecting treasure in a tunnel system alongside the silver vein. Ancient undead from the prison and more recent hobgoblin undead killed the team and overran the mine. The surviving miners closed it in haste and tried to cover up the incident. The Red Death followed the undead outbreak.
 
-The main branch of the temple sent inquisitors promptly when word of the undead reached it. The temple still regarded Treya’s Knoll as one of its own mission towns. Lord Calder, who backed the mine, barred the inquisitors and had the shaft bricked over. His refusal carried particular weight in a town founded around the Sun Goddess’s mission and now under the Calders’ protection.
+The main branch of the temple sent inquisitors promptly when word of the undead reached it. The temple still regarded Treya’s Knoll as one of its own mission towns. Lord Calder, who backed the mine, barred the inquisitors and had the shaft bricked over. His refusal carried particular weight in a town founded around the Sun Goddess’s mission and now under the Calders’ protection. Some in the temple still claim the Calders care about the Knoll only for its silver. The Calders deny it and point out that they took the town under their protection twenty years before the mine opened.
 
-**Last year.** The noble died. Lady Calder inherited his shares in the mining interest. Before ruling on whether to reopen the vein, she sent a surveyor to assess the property.
+**Last year.** The noble died. Lady Calder inherited his shares in the mining interest. Before ruling on whether to reopen the vein, she sent a surveyor to assess the property. With the old accusation still circulating, the missing survey mattered for more than the estate accounts. It was meant to give her a factual basis for a decision that both the town and the temple would read as a sign of her priorities.
 
 **One week before the current outbreak.** The surveyor hired a local guide and a local strongman. The three opened the mine’s main tunnel and went in. No one has heard from them since.
 
