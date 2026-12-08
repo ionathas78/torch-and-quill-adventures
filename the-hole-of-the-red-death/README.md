@@ -51,7 +51,7 @@ Whether that happened is open. Satine was generally remembered as a fair, if fli
 | **Lesser undead guards** | Remnants of the original prison staff. |
 | **Lesser undead prisoners** | Remnants of the original inmates. |
 | **Undead hobgoblin leader** | The leader who took the name Hob’s Close as an omen and occupied the prison. |
-| **Undead hobgoblin mage (tentative)** | A possible second survivor of the hobgoblin occupation, now undead. |
+| **Undead hobgoblin mage** | She served alongside the hobgoblin leader during the occupation and remains in the dunjon as undead. |
 | **Mortemer’s minions** | Minions of Grandfather Death, the death druid who made his hovel in the old root cellar. Their nature is open. |
 | **Undead survey team** | Lady Calder’s missing surveyor, the local guide, and the strongman they hired. |
 | **Fresh undead adventurers** | The adventurers Warden Avice hired after her sighting in Hob’s Forest. Avice’s fate is open. |
