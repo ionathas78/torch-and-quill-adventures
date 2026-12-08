@@ -5,6 +5,8 @@
 ## Adventure cast
 
 - **Aldred** is a retired trade-company clerk and the town’s local historian. People bring him old deeds and boundary disputes because he can still read the handwriting. He has a grazing lease that calls the field *Gaol’s Close* and a later boundary survey that calls it *Hob’s Close*. The survey predates the hobgoblin occupation. He’s been correcting people about the name for twenty years and is quietly pleased when someone asks to see the papers.
+- **Lady Calder** inherited shares in the silver mine. She commissioned an assessment to decide whether the old vein was worth reopening.
+- **The missing survey party** consisted of Calder’s surveyor, a local guide, and a local strongman hired as muscle in case the rumors proved true.
 - **Priestess Edith** runs the temple quarantine. A character who rolls Hook 5 knows her as an old friend.
 
 ## GM notes on the Gaol and its farm
@@ -25,9 +27,11 @@
 
 The main branch of the temple sent inquisitors to investigate the undead. The noble backing the mine barred them from the site and had the shaft bricked over.
 
-**Last year.** The noble died. A woman who inherited shares in the mining interest now has a note on her desk asking whether the small company’s old vein merits an inquiry into reopening. To her it is a ruling on a marginal investment. The ruling is still pending.
+**Last year.** The noble died. Lady Calder inherited his shares in the mining interest. Before ruling on whether to reopen the vein, she sent a surveyor to assess the property.
 
-**A few weeks ago.** The dunjon was opened again. About forty of the town’s three to four hundred people are now sick, and guards are posted at the temple quarantine. Pale, cottony mold with dark spore heads is widespread on Floor 3. Its spores cause the current illness. Creatures there now can survive exposure.
+**One week before the current outbreak.** The surveyor hired a local guide and a local strongman. The three opened the mine’s main tunnel and went in. No one has heard from them since.
+
+**Now.** About forty of the town’s three to four hundred people are now sick, and guards are posted at the temple quarantine. Pale, cottony mold with dark spore heads is widespread on Floor 3. Its spores cause the current illness. Creatures there now can survive exposure.
 
 ### The legend of Dragan the Dirk
 
