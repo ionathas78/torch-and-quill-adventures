@@ -17,6 +17,7 @@ The old mission is now the town temple. The trade company’s wagon yard lies at
 - **Priestess Edith** runs the temple quarantine. A character who rolls Hook 5 knows her as an old friend.
 - **Archpriest Anselm** oversees the Sun Goddess’s temples in the region, including Edith’s mission. He still calls the town Treya’s Knoll. He wants a firsthand account from Edith before deciding whether to send inquisitors again.
 - **Elder Agnes** speaks for the Knoll’s households. She organizes the town’s guard shifts at the temple and keeps food going to households that need it. She deals directly with Edith and Lady Calder’s steward.
+- **Wulfric**, a retired road warden and **4th-level fighter**, is a local hero. During a hobgoblin raid, he held the west-road ford long enough for the wagoners to get their passengers across and back to the Knoll. He still knows the forest paths from his patrols.
 
 ## GM notes on the Gaol and its farm
 
