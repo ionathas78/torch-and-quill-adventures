@@ -53,7 +53,8 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 
 ## Dunjon layout
 
-- **Floor 1 — Guardroom.** A broad, barred viewing window overlooks the exercise yard one floor below. From the window, the warders could check the yard without opening the stair gate.
+- **Floor 0 — Hob’s Close.** The overgrown ruins of the walled prison farm lie in the western forest. The old work stair connects the farm to the dunjon, and a produce chute leads down to the root cellar on Floor 3.
+- **Floor 1 — Mine breach and guardroom.** The party starts on this floor at the breach where the silver mine broke through the dunjon’s outer wall. A broad, barred viewing window in the guardroom overlooks the exercise yard one floor below. From the window, the warders could check the yard without opening the stair gate.
 - **Floor 2 — Exercise yard and cellblocks.** The yard is a high, roofed hall with the cellblocks around it. The cellblock gates and movement across the yard are visible from the guardroom window. The overhang hides the cells from that vantage point.
 - **Floor 3 — Waterworks.** One chamber contains the underground well and its pumping station. The station draws water from the well and sends it into a separate chamber housing the large cistern. The cistern is the reservoir for the entire complex.
 
