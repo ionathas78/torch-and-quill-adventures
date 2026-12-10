@@ -33,7 +33,7 @@ The old mission is now the town temple. The trade company’s wagon yard lies at
 
 **About 25 years ago.** A small silver company began mining on the northwestern frontier. The vein never produced much. As the workings spread, they approached the old Gaol.
 
-**15 years ago.** A new shaft came close to an outer wall of Floor 1. A curious miner broke through the stonework and discovered the dunjon. Work stopped. The foreman and miners kept the find secret and put together their own delving team, expecting treasure in a tunnel system alongside the silver vein. Ancient undead from the prison and more recent hobgoblin undead killed the team and overran the mine. The surviving miners closed it in haste and tried to cover up the incident. The Red Death followed the undead outbreak.
+**15 years ago.** A new shaft came close to an outer wall of Floor 1. A curious miner broke through the stonework into the prisoners’ property store and discovered the dunjon. Work stopped. The foreman and miners kept the find secret and put together their own delving team, expecting treasure in a tunnel system alongside the silver vein. Ancient undead from the prison and more recent hobgoblin undead killed the team and overran the mine. The surviving miners closed it in haste and tried to cover up the incident. The Red Death followed the undead outbreak.
 
 The main branch of the temple sent inquisitors promptly when word of the undead reached it. The temple still regarded Treya’s Knoll as one of its own mission towns. Lord Calder, who backed the mine, barred the inquisitors and had the shaft bricked over. His refusal carried particular weight in a town founded around the Sun Goddess’s mission and now under the Calders’ protection. Some in the temple still claim the Calders care about the Knoll only for its silver. The Calders deny it and point out that they took the town under their protection twenty years before the mine opened.
 
@@ -54,7 +54,7 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 ## Dunjon layout
 
 - **Floor 0 — Hob’s Close.** The overgrown ruins of the walled prison farm lie in the western forest. The old work stair connects the farm to the dunjon, and a produce chute leads down to the root cellar on Floor 3.
-- **Floor 1 — Mine breach and guardroom.** The party starts on this floor at the breach where the silver mine broke through the dunjon’s outer wall. A broad, barred viewing window in the guardroom overlooks the exercise yard one floor below. From the window, the warders could check the yard without opening the stair gate.
+- **Floor 1 — Prison intake.** The party starts at the mine breach in the property store. The old entrance at the far end of the gate passage was blocked by a cave-in centuries ago. Grass has grown over it, and from the surface it looks like the side of a large hill. Ten-foot-square, ten-foot-high corridor sections link most rooms. A broad, barred viewing window in the guardroom overlooks the exercise yard one floor below.
 - **Floor 2 — Exercise yard and cellblocks.** The yard is a high, roofed hall with the cellblocks around it. The cellblock gates and movement across the yard are visible from the guardroom window. The overhang hides the cells from that vantage point.
 - **Floor 3 — Waterworks.** One chamber contains the underground well and its pumping station. The station draws water from the well and sends it into a separate chamber housing the large cistern. The cistern is the reservoir for the entire complex.
 
