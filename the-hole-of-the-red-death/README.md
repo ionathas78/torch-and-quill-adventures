@@ -72,9 +72,9 @@ The spores that established the mold on Floor 3 first came through the transmat.
 
 ### The Gaoler’s scroll
 
-The rakshasa mystic worked enchantments on the spores that came through the transmat, creating a strain of the Red Death capable of wiping out a town. He kept a failsafe on a scroll written in an obscure language. It records a grand necromantic ritual that targets and destroys the Red Death’s spores throughout an affected town. In Calder’s Knoll, the ritual ends further exposure. People who are already sick still need care.
+The rakshasa mystic worked enchantments on the spores that came through the transmat, creating a strain of the Red Death capable of wiping out a town. He kept a failsafe on a scroll written in an archaic dialect of Infernal. It records a grand necromantic ritual that targets and destroys the Red Death’s spores throughout an affected town. In Calder’s Knoll, the ritual ends further exposure. People who are already sick still need care.
 
-The Gaoler taught himself the language and translated the scroll. Understanding the ritual took years of studying necromancy. He finally grasped enough to work the magic after his death, when it was too late to save himself. He carries the original scroll and his translation on his person.
+The Gaoler taught himself the dialect and kept notes in a journal as he deciphered the scroll. Understanding the ritual took years of studying necromancy. He finally grasped enough to work the magic after his death, when it was too late to save himself. He carries the original Infernal scroll and his journal of translation notes.
 
 ### The ruby ring
 
@@ -86,7 +86,7 @@ The Gaoler taught himself the language and translated the scroll. Understanding 
 
 | Inhabitant | Origin |
 | --- | --- |
-| **The Gaoler** | Ancient undead. The gaoler who refused Satine in the local legend. He carries [the rakshasa’s ritual scroll and his translation](#the-gaolers-scroll). |
+| **The Gaoler** | Ancient undead. The gaoler who refused Satine in the local legend. He carries [the rakshasa’s ritual scroll and his translation journal](#the-gaolers-scroll). |
 | **The Gaoler’s otyugh** | Lives in the Floor 3 waste pit. The Gaoler keeps it fed, and it takes unfamiliar footsteps for a sign that supper is coming. It can speak into a visitor’s mind. |
 | **The Dirk** | Ancient undead prisoner. In life he was Dragan the Dirk, the killer of road wardens. |
 | **Lesser undead guards** | Remnants of the original prison staff. |
