@@ -80,7 +80,7 @@ The spores that established the mold on Floor 3 first came through the transmat.
 
 | Inhabitant | Origin |
 | --- | --- |
-| **The Gaoler** | Ancient undead. The gaoler who refused Satine in the local legend. |
+| **The Gaoler** | Ancient undead. The gaoler who refused Satine in the local legend. He discovered the remedy for the Red Death after his own death and carries it on his person. |
 | **The Gaoler’s otyugh** | Lives in the Floor 3 waste pit. The Gaoler keeps it fed, and it takes unfamiliar footsteps for a sign that supper is coming. It can speak into a visitor’s mind. |
 | **The Dirk** | Ancient undead prisoner. In life he was Dragan the Dirk, the killer of road wardens. |
 | **Lesser undead guards** | Remnants of the original prison staff. |
