@@ -302,7 +302,8 @@
             "description": "A giant flying insect with dusty gray wings flutters toward the nearest light. AC 12, HP 4 (1d6 + 1), speed 5 ft., fly 30 ft. Bite: +2 to hit, reach 5 ft., 1 piercing."
           }
         ]
-      }
+      },
+      "numberedLabels": true
     }
   ],
   "secrets": [],

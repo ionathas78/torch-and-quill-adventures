@@ -273,6 +273,28 @@ Open the adventure and read the opening slides. Roll 1d8 each during character c
 
 If a player rolls this hook, Edith offers her friend 10 gp for a concrete lead about how the first crew came down with the Red Death. A firsthand account, a written record, or a specific observation with a clear link to the first cases can earn it. They can report what they found in their own words. A lead is enough, even if the party leaves the dungeon without a way to stop the outbreak.
 
+### Floor 1 map key
+
+| Map number | Location |
+| ---: | --- |
+| 1 | Prisoners’ Property Store |
+| 2 | Old Silver Mine |
+| 3 | East Passage |
+| 4 | Gaoler’s Office |
+| 5 | Central Intake Hall |
+| 6 | Fortified Entrance Hall |
+| 7 | Buried West Entrance |
+| 8 | Visitors’ Receiving Room |
+| 9 | Entrance Guard Post |
+| 10 | Intake Gate |
+| 11 | Warders’ Gate |
+| 12 | North Warders’ Passage |
+| 13 | Guardroom and Overlook |
+| 14 | Stair to the Prison Wards |
+| 15 | Farmhouse Work Stair |
+| 16 | East Warders’ Branch |
+| 17 | Stripped Storeroom |
+
 ## Running Floor 1
 
 Open the [playable Floor 1 map](./adventure.json) in Torch & Quill. The party starts at the mine breach in the stripped storeroom. Follow the warders’ passage west to the barred overlook or head south through the interlocked gates to central intake. From intake, the public entrance rooms are to the west. The Gaoler’s office and prisoners’ property store are off the east passage. The west entrance is buried. The mine breach is the way back out. Run the farmhouse and prison-ward stair destinations from the GM key until those floors have playable maps.
