@@ -55,7 +55,7 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 
 | Part | Floor | Who holds it | What the party can accomplish |
 | --- | --- | --- | --- |
-| I | 1 · Prison intake | Murgol and the undead blamed on Grandfather Death | Find Moreden’s Cure and its recipe in the Gaoler’s desk, and Mortemer’s poisons among his belongings on this floor. |
+| I | 1 · Prison intake | Murgol and the undead blamed on Grandfather Death | Find Moreden’s Cure and its recipe in the Gaoler’s desk, and Mortemer’s poisons in his old pack beside the desk. |
 | II | 2 · Prison wards | The undead raiders and prisoners | Explore the wards, including the cell-block yard where the horde is concentrated. |
 | III | 3 · The rakshasa’s lair | The Gaoler and his strongest jailers. The Spore Mother holds the hidden transmat room. | Recover the Gaoler’s ritual to purge Calder’s Knoll. Destroy the Spore Mother to end the Red Death at its source. |
 
@@ -104,6 +104,8 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 **Layout.** The office is 30 by 25 feet, with the door near one corner. The gaoler’s 10-by-5-foot desk sits off-center toward the back, with space behind it. One tall bookshelf runs along the wall by the entrance. The other projects 5 feet from the opposite wall, leaving room for a beetle to hide behind it. A deep cabinet beside the desk holds crowd-control scrolls and potions. Leave a 10-foot-wide approach to the desk and a 5-foot route around either end.
 
 **Desk.** The desk holds a chipped inkpot, a stub of red sealing wax, a brass stamp for marking property receipts, loose twine, and a bone-handled penknife. In an upper drawer, two mismatched dice rattle around in a spare wool sock.
+
+**Mortemer’s pack.** Murgol brought Mortemer’s old pack here and set it on the floor beside the desk. Inside are stoppered vials of Mortemer’s poisons, which can seriously injure the Spore Mother.
 
 **Locked bottom drawer.** The bottom drawer has a brass lock. Picking it takes a DC 13 Dexterity (thieves’ tools) check. Inside, a felt-lined tray holds 11 stoppered vials of Moreden’s Cure. A folded sheet beneath the tray gives the recipe. Each vial cures one drinker of the Red Death.
 
@@ -160,9 +162,11 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 
 **Gaoler’s office, Floor 1.** Grandfather Death worked out the recipe for the potion known as Moreden’s Cure. The locked bottom drawer of the gaoler’s desk holds the recipe and 11 doses.
 
-**Grandfather Death’s belongings, Floor 1.** Mortemer left poisons that can seriously injure the Spore Mother. They give the party a way to weaken her before or during the fight.
+**Mortemer’s pack, Gaoler’s office.** The poisons in his pack can weaken the Spore Mother before or during the fight.
 
 ## Dunjon layout
+
+**Stripped storeroom, Floor 1.** At the east end of the North Warders’ Passage. Bare wooden shelves line the walls. A few splinters and the pale outlines of missing crates are all that’s left. The raiders took the contents.
 
 - **Floor 0 — Hob’s Close.** The overgrown ruins of the walled prison farm lie in the western forest. The old work stair in the ruined farmhouse descends to the north warders’ passage on Floor 1, and a produce chute leads down to the farm’s own root cellar on Floor 3.
 - **Floor 1 — Prison intake.** The party starts at the mine breach in the property store. The original west entrance was blocked by a cave-in centuries ago. Grass has grown over it, and from the surface it looks like the side of a large hill. Just inside the old entrance, a visitors’ receiving room and a small guard post open off the long entrance hall, which leads to the central intake hall. The Gaoler received patrons and petitioners in the visitors’ room. Secondary walls and overhead murder holes mark the entrance hall as the final line of defense against breakouts. A separate double-gated passage branches north from central intake to the warders’ passage. Ten-foot-square, ten-foot-high corridor sections link most rooms. A branch off the north warders’ passage turns toward the old work stair, which climbs to the farmhouse on Floor 0. A broad, barred viewing window in the guardroom’s north wall overlooks the exercise yard one floor below. The Gaoler’s office, property store, and farmhouse stair lie east of the tall hall, clear of the space it occupies on Floor 1. The Gaoler keeps a few crowd-control scrolls in his office for quelling disturbances in the general-population ward.
