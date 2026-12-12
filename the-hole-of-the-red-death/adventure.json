@@ -69,7 +69,9 @@
           ],
           "description": "Timber props and old rails lead back toward daylight. Ahead, the mine breaks through a wall of dressed stone.",
           "gmNotes": "Start in the mine on this side of the breach. The surveyor entered through here. The party can retreat toward daylight.",
-          "number": 2
+          "number": 2,
+          "image": "./art/floor-1/mine-approach.webp",
+          "imageAlt": "Timber props and ore-cart rails lead to a jagged breach in dressed prison stone."
         },
         {
           "id": "east-passage",
@@ -97,7 +99,9 @@
           ],
           "description": "A broad desk stands off-center. A tall bookcase hugs one wall and another juts out from the opposite side. A deep cabinet stands beside the desk.",
           "gmNotes": "The room is 30 by 25 feet. Its 10-by-5-foot desk is offset near the back, with a 10-foot approach and 5-foot routes around the ends. One tall bookcase stands by the entrance and one projects 5 feet from the opposite wall. The cabinet is beside the desk.\n\nThe desk holds a chipped inkpot, a stub of red sealing wax, a brass stamp for marking property receipts, loose twine, and a bone-handled penknife. In an upper drawer, two mismatched dice rattle around in a spare wool sock.\n\nMurgol brought Mortemer’s old pack here and set it on the floor beside the desk. Inside are stoppered vials of Mortemer’s poisons, which can seriously injure the Spore Mother.\n\nThe bottom drawer has a brass lock. Picking it takes a DC 13 Dexterity (thieves’ tools) check. Inside, a felt-lined tray holds 11 stoppered vials of Moreden’s Cure. A folded sheet beneath the tray gives the recipe. Each vial cures one drinker of the Red Death.\n\nMurgol starts by the desk. One beetle crowds the door and the other starts behind the projecting shelf. Boot Signal before the pick. Knock a PC prone within the ranger’s reach, or shove them into reach. Both beetles flee if Murgol falls. This is the big Floor 1 fight for two 1st-level PCs. Award Floor 1 XP here so they can reach level 2 before the cell-block gate.\n\nThe bookshelf by the entrance holds two primer grimoires. A Primer on Summoning Magic contains Find Familiar and Unseen Servant (1st-level conjuration). A Primer on Necromancy contains False Life and Ray of Sickness (1st-level necromancy).\n\nOther books on the shelves:\n- The Warder’s Manual of Keys, Locks, and Seals\n- A Register of Escapes and Attempts Thereat\n- The Custody and Return of Prisoners’ Effects\n- Accounts of the Gaol Farm, Volume III\n- Petitions for Mercy, With the Magistrates’ Replies\n- Practical Measures Against Riot and Fire\n- Forms of Address in Courtly Infernal\n- An Illustrated Guide to the Moths of the Western Woods\n- Verses for the Small Hours (poetry)\n- On Grain, Wages, and the Price of Bread (economic treatise)\n- A Lady’s Guide to Disgrace (a lurid court romance, with the author listed as ‘A Lady of Excellent Standing’)\n\nScrolls: 2 × Fireball, 1 × Stinking Cloud, 1 × Ice Knife, 1 × Catapult, and 1 × Snilloc’s Snowball Swarm. Potions: 1d6 + 2 Potions of Healing, 1d4 Potions of Greater Healing, and one each of Heroism, Hill Giant Strength, Climbing, and Water Breathing. Roll the healing quantities once when the cabinet is opened.",
-          "number": 4
+          "number": 4,
+          "image": "./art/floor-1/gaolers-office.webp",
+          "imageAlt": "An old writing desk, tall shelves, and a closed cabinet in the gaoler’s office."
         },
         {
           "id": "central-intake",
@@ -153,7 +157,9 @@
           ],
           "description": "Stone benches face a bare space where a writing table once stood. A figure in a flour-stained apron sits hunched on a bench. A dark beetle noses through a spilled basket at their feet.",
           "gmNotes": "The Gaoler received patrons and petitioners here.\n\nThe undead villager came from Calder’s Knoll. Their fingertips are visibly red. Start with the villager braced against the bench and the basket beetle at their feet. A second beetle waits beneath the far end of the bench. Two more scrape inside a gap behind the bench. Bring in the beetle under the bench first, then the two in the gap, one per round.\n\nAt the start of round 2 and each later round, bring in the next reserve if fewer than three enemies are still in play. Each reserve acts on its normal initiative after it joins. If the PCs drop every active foe, keep initiative and bring in the next reserve at the start of the next round. Players who spot or engage a reserve early can bring it into the fight.",
-          "number": 8
+          "number": 8,
+          "image": "./art/floor-1/visitors-room.webp",
+          "imageAlt": "Stone benches and an overturned basket in the receiving room."
         },
         {
           "id": "entrance-post",
@@ -195,7 +201,9 @@
           ],
           "description": "An iron portcullis stands open. A yellow pin hangs beside two holes through its track. Beyond the gate, a short crank juts from the stone.",
           "gmNotes": "Warders’ interlock. The two portcullises run on the same chain. A catch holds the north gate open, and a yellow iron service pin hangs beside a pair of holes in its track. Through the raised north gate, the PCs can see a shorter crank in the space between the gates.\n\nThe north gate starts open and the south gate starts shut. The middle crank raises the south gate as it lets the north gate drop. The drop rings the old warders’ bell and shuts off retreat until someone reverses the crank from inside the passage. The crank’s first quarter-turn takes the slack out of the chain, enough to slide the service pin through the two holes in the north track. With the pin in place, the north gate rests on it as the south gate rises, and the bell stays silent.\n\nReward a workable brace or a way to silence the bell as well. An iron spike or similarly sturdy tool can replace the pin. Describe the chain going taut and the north gate beginning to lower before the party commits. If the bell rings, make one immediate Floor 1 wandering monster check. Resolve any result after the party reaches its chosen side of the gates. Adjudicate the gates from these notes before moving the party token through.",
-          "number": 11
+          "number": 11,
+          "image": "./art/floor-1/warders-interlock.webp",
+          "imageAlt": "A raised iron portcullis frames a hand crank and a second, lowered gate."
         },
         {
           "id": "warders-passage",
@@ -223,7 +231,9 @@
           ],
           "description": "A broad barred window in the north wall overlooks the exercise yard below. A figure in a road cloak leans against the barred window. A centipede’s legs rattle against the iron pegs above a dropped bedroll.",
           "gmNotes": "The sill is 20 feet above the yard. About twenty undead are in sight. Most of the horde is still in the cells. The window is an overlook, with no map connection into the yard.\n\nThe undead traveler still has a bedroll, a broken walking stick, and road dust on their boots. They show no visible signs of the Red Death. Start with the traveler at the window and the centipede on the iron pegs. The second traveler lies beside the bedroll, with a broken walking stick within reach. Two more centipedes stir inside the rolled bedding. Bring in the second traveler first, then the two centipedes, one per round. Neither traveler shows visible red marks.\n\nAt the start of round 2 and each later round, bring in the next reserve if fewer than three enemies are still in play. Each reserve acts on its normal initiative after it joins. If the PCs drop every active foe, keep initiative and bring in the next reserve at the start of the next round. Players who spot or engage a reserve early can bring it into the fight.",
-          "number": 13
+          "number": 13,
+          "image": "./art/floor-1/guardroom-overlook.webp",
+          "imageAlt": "A barred window in the guardroom overlooks the two tiers of the exercise yard."
         },
         {
           "id": "warders-stair",
@@ -303,7 +313,8 @@
           }
         ]
       },
-      "numberedLabels": true
+      "numberedLabels": true,
+      "corridorImage": "./art/floor-1/stone-passage.webp"
     }
   ],
   "secrets": [],

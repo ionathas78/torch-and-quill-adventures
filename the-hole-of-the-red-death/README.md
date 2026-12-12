@@ -203,7 +203,13 @@ A few of the lesser devils still haunt the lower level. The bone devil that tuto
 
 The devil has a courtly voice and dry skin stretched taut over its bones. It was an exacting tutor who made the Gaoler repeat a single syllable until he got it right. The Gaoler understood a teacher who treated a misplaced vowel as a breach of discipline. When the devil hears anyone attempt archaic Infernal, it taps a claw against the stone. “Again. The vowel is longer.”
 
+### Floor 2 · The prison wards in ink
+
+![Two tiers of barred cells and an upper gallery surround the underground exercise yard.](./art/floor-2/cell-block-yard.webp)
+
 ### The rush at the cell-block gate
+
+![The ogre zombie, undead hobgoblin general, and One-eyed Moragh emerge through smoke at the gate.](./art/floor-2/cell-block-gate.webp)
 
 When the dead rush the south gate on Floor 2, skeletons pour out of cells on both tiers. There are far more than the party could see from the overlook. The general’s pet ogre zombie lumbers forward with them.
 
@@ -226,6 +232,8 @@ If the party drops a *Fireball* into the press, the blast can scatter the skelet
 **Floor 2 · Treasure.** Rulstra carries most of the floor’s magical treasure. Other cell stashes hold mostly coins, gems, and mundane items.
 
 **One-eyed Moragh’s cell.** Moragh wears a patch over her glass eye. The hobgoblin mage persists as a wight and can still cast the spells she learned in life. She wanders the prison wards, confronting the occasional beast or thief that finds the old passage from Hob’s Close and makes it this far. She carries a wand and returns to the stash of scrolls and potions in her cell. She and Rulstra found the scrolls together. Several are beyond her reading, and most of the potions have no effect on her. She guards the whole stash out of habit. If asked why she keeps it, she has no answer.
+
+![A stone bunk and a shelf of scrolls and bottles in Moragh’s cell.](./art/floor-2/moraghs-cell.webp)
 
 **Floor 3 · Corridor B.** The 12-foot-wide passage between the pumping station and the cistern is scrubbed clean to a height of eight feet. A skeletal arm drifts down the passage. The hand still clutches the vault key, and a big ruby ring of fire resistance sits on one finger. The old cube spreads to 12 feet wide, 12 feet long, and eight feet high, leaving 16 feet clear overhead. It sweeps back and forth along the corridor and stays on its route if the party backs away.
 
