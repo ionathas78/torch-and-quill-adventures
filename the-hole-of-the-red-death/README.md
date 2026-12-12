@@ -82,6 +82,8 @@ The Gaoler used a stripped chamber on Floor 3 to practice summoning rites in sec
 
 A few of the lesser devils still haunt the lower level. The bone devil that tutored the Gaoler is still bound inside the chamber’s summoning circle, centuries after the first lesson. A slate beside the circle carries a line from the rakshasa’s scroll. Under it, the Gaoler wrote out how it sounded, with the same word crossed out and corrected three times. The tutor recognizes the Gaoler’s journal on sight.
 
+The devil has a courtly voice and dry skin stretched taut over its bones. It was an exacting tutor who made the Gaoler repeat a single syllable until he got it right. The Gaoler understood a teacher who treated a misplaced vowel as a breach of discipline. When the devil hears anyone attempt archaic Infernal, it taps a claw against the stone. “Again. The vowel is longer.”
+
 ### The ruby ring
 
 **Floor 2 · Cell-block yard.** One of the skeletal lieutenants is a former raider who lost an arm to the gelatinous cube. He still wears several recognizable magic items. When the party later spots the severed arm and its ruby ring, they can tell the ring is magical too.
