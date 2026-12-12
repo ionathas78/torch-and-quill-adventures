@@ -247,13 +247,13 @@ The four skeleton tokens represent the opening rush. Move the ogre into the blas
 | 39 | Middle Separate Cell |
 | 40 | East Separate Cell |
 
-### Skrit’s kitchen patrol
+### Mazmord’s kitchen patrol
 
 ![A scrappy goblin wight conjures a flame in one hand.](./art/monsters/skrit.webp)
 
-Skrit and his four undead patrol the Kitchen, Mess Hall, and South Passage, then double back. Start them in the Kitchen so the party can catch the whole squad there. Skrit warms a coal in his palm at the worktable. Two skeletons are with him. The other two are at the scrap chute and service stair. If the party catches them flat-footed, those two join the fight at the start of round 2.
+Mazmord and his four undead patrol the Kitchen, Mess Hall, and South Passage, then double back. Start them in the Kitchen so the party can catch the whole squad there. Mazmord warms a coal in his palm at the worktable. Two skeletons are with him. The other two are at the scrap chute and service stair. If the party catches them flat-footed, those two join the fight at the start of round 2.
 
-**Skrit, goblin sorcerer wight.** Small undead. AC 12, HP 16 (3d8 + 3), Speed 30 ft.
+**Mazmord the Hearth-Eater, goblin sorcerer wight.** Small undead. AC 12, HP 16 (3d8 + 3), Speed 30 ft.
 
 **Ember Bolt.** Ranged spell attack, +4 to hit, range 60 ft., one target. Hit 5 (1d10) fire damage.
 
@@ -261,7 +261,7 @@ Skrit and his four undead patrol the Kitchen, Mess Hall, and South Passage, then
 
 **Four patrol skeletons.** Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage.
 
-The skeletons close with intruders while Skrit throws fire from behind the worktable. He uses Cinder Fan when he has a clear lane around his own patrol.
+The skeletons close with intruders while Mazmord throws fire from behind the worktable. He uses Cinder Fan when he has a clear lane around his own patrol.
 
 ### Floor 2 · The prison wards in ink
 
@@ -320,7 +320,7 @@ If the party drops a *Fireball* into the press, the blast can scatter the skelet
 | **Lesser undead prisoners** | The general-population cells on Floor 2 hold roughly 100 ordinary skeletons with 10 HP (2d8 + 1) each, along with about five undead lieutenants. |
 | **Undead hobgoblin general** | The raider leader took the name Hob’s Close as an omen and occupied the prison. In life he was a keen strategist. On Floor 2 he is a powerful undead with high Hit Dice and punishing attacks. His command has faded to animal cunning, with flashes of the old brilliance. He may spot a chance to cut someone off from their companions, then fall back to attacking whoever is closest. |
 | **Ogre zombie lieutenant** | **57 HP (6d10 + 24).** The general’s tough lackey on Floor 2. At full health, he survives one 3rd-level *Fireball* even on a failed save. In death he still lumbers after his old commander and swings at anyone who gets close to him. |
-| **Skrit, goblin sorcerer wight** | A scrappy fire-mage who leads four skeletons through the service rooms. The party can catch them in the kitchen. |
+| **Mazmord the Hearth-Eater, goblin sorcerer wight** | A scrappy fire-mage who leads four skeletons through the service rooms. The party can catch them in the kitchen. |
 | **Rulstra, undead bugbear lieutenant** | Found the vault key and became a legend among the raiders. She ambushes intruders from high on the cell-block wall. |
 | **One-eyed Moragh, hobgoblin wight mage** | She served alongside the hobgoblin leader during the occupation. She still casts spells and keeps a cell on Floor 2. |
 | **Grandfather Death** | Mortemer studied death magic in the old root cellar on Floor 3. Locals still report seeing his shade. |
