@@ -78,7 +78,7 @@ A phantasm bears the weight of anyone who believes in it. For someone who disbel
 
 **Transmat entrance.** A tiled sunrise arcs over a mountain at the foot of an apparently solid wall. Its inscription reads **1, 2, 3, 5, 7, …, 17, 19, 23, 29, 31**. The missing **11 and 13** would sit opposite the phantasm. The gaps mark where to doubt the wall.
 
-**Cistern stairs.** A draft comes through an apparently bricked-up arch. The arch hides a stair to a service ledge 12 feet above Corridor B. The ledge gives a clear view of the cube and the ruby ring as they pass below.
+**Cistern stairs.** A draft comes through an apparently bricked-up arch. The arch hides a stair to a service ledge 12 feet above Corridor B. The ledge gives a clear view of the cube and what it carries as it passes below.
 
 ### The transmat room
 
@@ -102,11 +102,11 @@ A few of the lesser devils still haunt the lower level. The bone devil that tuto
 
 The devil has a courtly voice and dry skin stretched taut over its bones. It was an exacting tutor who made the Gaoler repeat a single syllable until he got it right. The Gaoler understood a teacher who treated a misplaced vowel as a breach of discipline. When the devil hears anyone attempt archaic Infernal, it taps a claw against the stone. “Again. The vowel is longer.”
 
-### The ruby ring
+### The ruby ring and the vault key
 
-**Floor 2 · Cell-block yard.** One of the skeletal lieutenants is a former raider who lost an arm to the gelatinous cube. He still wears several recognizable magic items. When the party later spots the severed arm and its ruby ring, they can tell the ring is magical too.
+**Floor 2 · Cell-block yard.** One of the skeletal lieutenants is a one-armed raider who still wears several recognizable magic items. In life, she found the rakshasa’s vault key, which an illusion concealed in a recess behind a painted panel. The Gaoler searched for it in vain. She opened the vault and took enough magic gear to become a legend among the raiders. The cube took her arm while she was carrying the key. The Red Death claimed her soon after.
 
-**Floor 3 · Corridor B.** The 12-foot-wide passage between the pumping station and the cistern is scrubbed clean to a height of eight feet. A skeletal arm drifts down the passage, a big ruby ring still on one finger. The old cube spreads to 12 feet wide, 12 feet long, and eight feet high, leaving 16 feet clear overhead. It sweeps back and forth along the corridor and stays on its route if the party backs away.
+**Floor 3 · Corridor B.** The 12-foot-wide passage between the pumping station and the cistern is scrubbed clean to a height of eight feet. A skeletal arm drifts down the passage. The hand still clutches the vault key, and a big magical ruby ring sits on one finger. The old cube spreads to 12 feet wide, 12 feet long, and eight feet high, leaving 16 feet clear overhead. It sweeps back and forth along the corridor and stays on its route if the party backs away.
 
 ## Dunjon inhabitants
 
