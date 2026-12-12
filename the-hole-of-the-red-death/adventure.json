@@ -246,8 +246,11 @@
             3
           ],
           "description": "Stone steps descend deeper into the gaol.",
-          "gmNotes": "This leads toward Floor 2. The route continues in the GM key at the cell-block gate.",
-          "number": 14
+          "gmNotes": "The warders’ stair descends to the landing on Floor 2.",
+          "number": 14,
+          "links": [
+            "wards-landing"
+          ]
         },
         {
           "id": "farm-stair",
@@ -319,6 +322,354 @@
       },
       "numberedLabels": true,
       "corridorImage": "./art/floor-1/stone-passage.webp"
+    },
+    {
+      "id": "prison-wards",
+      "name": "Floor 2 · Prison Wards",
+      "size": [
+        57,
+        52
+      ],
+      "ingress": "wards-landing",
+      "numberedLabels": true,
+      "corridorImage": "./art/floor-1/stone-passage.webp",
+      "tiles": [
+        {
+          "id": "wards-landing",
+          "name": "Warders’ Stair Landing",
+          "kind": "corridor",
+          "bounds": [
+            7,
+            41,
+            2,
+            3
+          ],
+          "description": "The stair from intake reaches a narrow stone landing. A hall runs north and a grated passage lies south.",
+          "gmNotes": "The stair returns to Floor 1. North through the warders’ hall leads to the south passage and the yard gate. The gated side branch leads to three separate cells.",
+          "number": 18
+        },
+        {
+          "id": "wards-hall",
+          "name": "Warders’ Hall",
+          "kind": "corridor",
+          "bounds": [
+            7,
+            37,
+            3,
+            4
+          ],
+          "description": "A narrow hall connects the stair and the warders’ gate. A doorway to the north opens into a guardroom.",
+          "gmNotes": "The duty guardroom is a separate space away from the cell block.",
+          "number": 19
+        },
+        {
+          "id": "duty-guardroom",
+          "name": "Duty Guardroom",
+          "kind": "room",
+          "bounds": [
+            1,
+            31,
+            8,
+            6
+          ],
+          "description": "A scarred table and long benches stand by pegs and weapon racks.",
+          "gmNotes": "The 40-by-30-foot room served meals, breaks, and changes of the watch.",
+          "number": 20
+        },
+        {
+          "id": "wards-gate",
+          "name": "Warders’ Gate",
+          "kind": "corridor",
+          "bounds": [
+            10,
+            37,
+            2,
+            2
+          ],
+          "description": "A barred gate marks the end of the warders’ hall.",
+          "gmNotes": "The south passage lies just beyond the gate.",
+          "number": 21
+        },
+        {
+          "id": "south-ward-passage",
+          "name": "South Passage",
+          "kind": "corridor",
+          "bounds": [
+            12,
+            37,
+            29,
+            2
+          ],
+          "description": "Doorways lead south into service rooms. An approach branches north toward the cell-block yard.",
+          "gmNotes": "The route north is the sole entrance to the yard. The warders’ stair is to the west.",
+          "number": 22
+        },
+        {
+          "id": "yard-approach",
+          "name": "Yard Approach",
+          "kind": "corridor",
+          "bounds": [
+            25,
+            34,
+            2,
+            3
+          ],
+          "description": "A short approach ends at a broad iron gate. A wall torch burns on the approach side.",
+          "gmNotes": "This torch gives Moragh a mundane flame for Pyrotechnics if it stays lit. The party may see motion near the gate before the horde rushes.",
+          "number": 23
+        },
+        {
+          "id": "yard-south-gate",
+          "name": "Cell-Block Gate",
+          "kind": "corridor",
+          "bounds": [
+            25,
+            32,
+            2,
+            2
+          ],
+          "description": "A broad iron gate stands directly below the high barred overlook. You can see into cells on both tiers.",
+          "gmNotes": "At the gate, reveal the crowded cells. Use the GM key if the party backs away or takes another approach. The four skeleton tokens represent the initial rush. Move the ogre into the blast before resolving Fireball, then bring the general and Moragh forward as the smoke clears. Play the cutscene at that point. Leave Rulstra in reserve on the upper gallery until the party starts winning.",
+          "number": 24
+        },
+        {
+          "id": "cell-block-yard",
+          "name": "Exercise Yard",
+          "kind": "room",
+          "bounds": [
+            10,
+            8,
+            32,
+            24
+          ],
+          "description": "Four massive pillars break up a broad court. Iron-barred cells and an upper gallery run along three walls.",
+          "gmNotes": "The yard is 160 by 120 feet. It lies 50 feet below ground and its ceiling reaches 30 feet high at the south end. About twenty skeletons are out in the yard at first. Most are in the cells. The four rush tokens represent the opening attackers. Add more only as needed for the scene.",
+          "image": "./art/floor-2/cell-block-yard.webp",
+          "imageAlt": "A broad underground exercise yard surrounded by two tiers of barred cells and an upper gallery.",
+          "links": [
+            "yard-lower-north",
+            "yard-lower-west",
+            "yard-lower-east",
+            "yard-upper-gallery"
+          ],
+          "number": 25
+        },
+        {
+          "id": "yard-lower-north",
+          "name": "North Lower Cells",
+          "kind": "room",
+          "bounds": [
+            10,
+            1,
+            32,
+            4
+          ],
+          "description": "A long row of bars separates the yard from the cells along the north wall.",
+          "gmNotes": "These cells open onto the yard. Many prisoners are still inside.",
+          "number": 26
+        },
+        {
+          "id": "yard-lower-west",
+          "name": "West Lower Cells",
+          "kind": "room",
+          "bounds": [
+            1,
+            8,
+            5,
+            21
+          ],
+          "description": "Old bunks and chain loops sit behind the lower bars along the west wall.",
+          "gmNotes": "These cells open onto the yard. Keep the bulk of the horde in narration until it comes forward.",
+          "number": 27
+        },
+        {
+          "id": "yard-lower-east",
+          "name": "East Lower Cells",
+          "kind": "room",
+          "bounds": [
+            47,
+            8,
+            5,
+            24
+          ],
+          "description": "The lower cell doors along the east wall open straight onto the yard.",
+          "gmNotes": "The general, his ogre, and Moragh stage here for the rush at the south gate. The mage’s own cell lies off this row.",
+          "links": [
+            "moraghs-prison-cell"
+          ],
+          "number": 28
+        },
+        {
+          "id": "yard-upper-gallery",
+          "name": "Upper Gallery",
+          "kind": "corridor",
+          "bounds": [
+            44,
+            2,
+            6,
+            4
+          ],
+          "description": "A high gallery runs above the yard. The upper cells open onto it along the north, east, and west walls.",
+          "gmNotes": "This represents the upper tier, 10 feet above the yard floor. Rulstra waits high on the wall just below the ceiling. Start her ambush when the party gains the upper hand.",
+          "number": 29
+        },
+        {
+          "id": "moraghs-prison-cell",
+          "name": "Moragh’s Cell",
+          "kind": "room",
+          "bounds": [
+            53,
+            14,
+            4,
+            4
+          ],
+          "description": "A stone bunk and a shelf of scrolls and potion bottles occupy a cell off the east row.",
+          "gmNotes": "Moragh returns here to watch over her stash. Several scrolls are beyond her reading, and most of the potions have no effect on her.",
+          "image": "./art/floor-2/moraghs-cell.webp",
+          "imageAlt": "A stone bunk and a shelf with scrolls and bottles inside a prison cell.",
+          "number": 30
+        },
+        {
+          "id": "wards-mess",
+          "name": "Mess Hall",
+          "kind": "room",
+          "bounds": [
+            13,
+            39,
+            8,
+            5
+          ],
+          "description": "Long benches and scarred tables fill the old mess hall. A door leads into the kitchen.",
+          "gmNotes": "The kitchen adjoins the mess hall on the south side.",
+          "number": 31
+        },
+        {
+          "id": "wards-kitchen",
+          "name": "Kitchen",
+          "kind": "room",
+          "bounds": [
+            13,
+            44,
+            8,
+            4
+          ],
+          "description": "A cold hearth faces a stone worktable. A scrap chute and a short service stair are set into the back of the room.",
+          "gmNotes": "The chute drops into the Floor 3 waste pit. The service stair leads to the separate provisions cellar.",
+          "number": 32
+        },
+        {
+          "id": "provisions-stair",
+          "name": "Provisions Stair",
+          "kind": "corridor",
+          "bounds": [
+            15,
+            48,
+            2,
+            2
+          ],
+          "description": "A short service stair goes down into cooler air.",
+          "gmNotes": "This descends to the separate provisions cellar. Continue from the GM key when exploring the cellar.",
+          "number": 33
+        },
+        {
+          "id": "wards-shrine",
+          "name": "Prison Shrine",
+          "kind": "room",
+          "bounds": [
+            29,
+            39,
+            6,
+            5
+          ],
+          "description": "A plain stone altar stands against the far wall.",
+          "gmNotes": "A shrine for the general-population ward.",
+          "number": 34
+        },
+        {
+          "id": "lower-wards-stair",
+          "name": "Gated Lower Stair",
+          "kind": "corridor",
+          "bounds": [
+            37,
+            39,
+            2,
+            6
+          ],
+          "description": "A gate bars the stair down to the gaol’s lowest level.",
+          "gmNotes": "This is the main descent to Floor 3. Continue from the GM key on that floor.",
+          "number": 35
+        },
+        {
+          "id": "separate-ward-gate",
+          "name": "Separate Ward Gate",
+          "kind": "corridor",
+          "bounds": [
+            7,
+            44,
+            2,
+            2
+          ],
+          "description": "A barred door separates this passage from the warders’ stair.",
+          "gmNotes": "The passage beyond serves three ordinary cells kept apart from the general population.",
+          "number": 36
+        },
+        {
+          "id": "separate-ward-hall",
+          "name": "Separate Ward Hall",
+          "kind": "corridor",
+          "bounds": [
+            4,
+            46,
+            8,
+            2
+          ],
+          "description": "Three cells stand apart from the main yard.",
+          "gmNotes": "These are ordinary cells for prisoners housed separately. Isolation and maximum security are on Floor 3.",
+          "number": 37
+        },
+        {
+          "id": "separate-cell-1",
+          "name": "West Separate Cell",
+          "kind": "room",
+          "bounds": [
+            4,
+            48,
+            2,
+            4
+          ],
+          "description": "A narrow cell holds a bare bunk and a barred door.",
+          "gmNotes": "One of the three cells in the separate ward.",
+          "number": 38
+        },
+        {
+          "id": "separate-cell-2",
+          "name": "Middle Separate Cell",
+          "kind": "room",
+          "bounds": [
+            7,
+            48,
+            2,
+            4
+          ],
+          "description": "A narrow cell holds a bare bunk and a barred door.",
+          "gmNotes": "One of the three cells in the separate ward.",
+          "number": 39
+        },
+        {
+          "id": "separate-cell-3",
+          "name": "East Separate Cell",
+          "kind": "room",
+          "bounds": [
+            10,
+            48,
+            2,
+            4
+          ],
+          "description": "A narrow cell holds a bare bunk and a barred door.",
+          "gmNotes": "One of the three cells in the separate ward.",
+          "number": 40
+        }
+      ]
     }
   ],
   "secrets": [],
@@ -578,6 +929,179 @@
       "type": "feature",
       "fixed": true,
       "image": "./art/features/barred-overlook.webp"
+    },
+    {
+      "id": "ward-skeleton-1",
+      "name": "Prisoner Skeleton · Lead Rank",
+      "type": "monster",
+      "tile": "cell-block-yard",
+      "description": "A skeleton in prisoner’s rags with a broken chain at its wrist.",
+      "gmNotes": "Opening rush. 10 HP (2d8 + 1). Use the ordinary skeleton attack. Bring more forward from the cells as needed.",
+      "image": "./art/monsters/prisoner-skeleton.webp",
+      "imageAlt": "A skeleton in prisoner’s rags with a broken chain at its wrist."
+    },
+    {
+      "id": "ward-skeleton-2",
+      "name": "Prisoner Skeleton · Second Rank",
+      "type": "monster",
+      "tile": "cell-block-yard",
+      "description": "A skeleton in prisoner’s rags with a broken chain at its wrist.",
+      "gmNotes": "Opening rush. 10 HP (2d8 + 1). Use the ordinary skeleton attack. Bring more forward from the cells as needed.",
+      "image": "./art/monsters/prisoner-skeleton.webp",
+      "imageAlt": "A skeleton in prisoner’s rags with a broken chain at its wrist."
+    },
+    {
+      "id": "ward-skeleton-3",
+      "name": "Prisoner Skeleton · Third Rank",
+      "type": "monster",
+      "tile": "cell-block-yard",
+      "description": "A skeleton in prisoner’s rags with a broken chain at its wrist.",
+      "gmNotes": "Opening rush. 10 HP (2d8 + 1). Use the ordinary skeleton attack. Bring more forward from the cells as needed.",
+      "image": "./art/monsters/prisoner-skeleton.webp",
+      "imageAlt": "A skeleton in prisoner’s rags with a broken chain at its wrist."
+    },
+    {
+      "id": "ward-skeleton-4",
+      "name": "Prisoner Skeleton · Fourth Rank",
+      "type": "monster",
+      "tile": "cell-block-yard",
+      "description": "A skeleton in prisoner’s rags with a broken chain at its wrist.",
+      "gmNotes": "Opening rush. 10 HP (2d8 + 1). Use the ordinary skeleton attack. Bring more forward from the cells as needed.",
+      "image": "./art/monsters/prisoner-skeleton.webp",
+      "imageAlt": "A skeleton in prisoner’s rags with a broken chain at its wrist."
+    },
+    {
+      "id": "undead-hobgoblin-general",
+      "name": "Undead Hobgoblin General",
+      "type": "monster",
+      "tile": "yard-lower-east",
+      "description": "A tall undead hobgoblin in battered plate commands the advance.",
+      "gmNotes": "He is immune to flanking. Twice per encounter, after an attack against him is rolled but before it resolves, he can spend a reaction to impose disadvantage. On a straight roll, roll a second d20 and use the lower result. He looks for a chance to cut off a PC from their companions, then attacks whoever is closest.",
+      "image": "./art/monsters/undead-general.webp",
+      "imageAlt": "A tall undead hobgoblin in battered plate commands the advance."
+    },
+    {
+      "id": "old-ogre-zombie",
+      "name": "Old Ogre Zombie",
+      "type": "monster",
+      "tile": "yard-lower-east",
+      "description": "An old ogre zombie lurches forward, scarred and missing chunks of flesh.",
+      "gmNotes": "57 HP (6d10 + 24). Fails its save against the opening Fireball. First move: shove a front-liner 5 feet back on a failed save, no damage. Later turns: Slam +4 to hit for 6 (1d8 + 2) bludgeoning.",
+      "image": "./art/monsters/ogre-zombie.webp",
+      "imageAlt": "An old ogre zombie lurches forward, scarred and missing chunks of flesh."
+    },
+    {
+      "id": "one-eyed-moragh",
+      "name": "One-eyed Moragh",
+      "type": "monster",
+      "tile": "yard-lower-east",
+      "description": "A hooded hobgoblin wight wears a patch over a glass eye.",
+      "gmNotes": "Moragh casts *Pyrotechnics* on a mundane flame near the party, such as the wall torch on their side of the gate. Creatures within 10 feet of the flame make a Constitution save or are blinded until the end of her next turn. Moragh spends one charge from her Wand of Magic Missiles to fire three unerring darts for 3 (1d4 + 1) force damage apiece. Spread the darts among visible PCs where possible. The wand begins at 5 of 7 charges, has 4 after the first volley, and regains 1d6 + 1 at dawn, up to 7.",
+      "image": "./art/monsters/moragh.webp",
+      "imageAlt": "A hooded hobgoblin wight wears a patch over a glass eye."
+    },
+    {
+      "id": "rulstra",
+      "name": "Rulstra",
+      "type": "monster",
+      "tile": "yard-upper-gallery",
+      "description": "A one-armed undead bugbear carries a spear.",
+      "gmNotes": "Rulstra waits just below the ceiling on the cell-block wall, held there by her spider-climb boots. Characters watching that high spot can see her. Once the party has gained the upper hand, such as by dropping the ogre or taking Moragh out of the fight, she drops spear-first toward a standing PC beneath her. Resolve the strike as her normal +1 spear attack on her turn. She wears spider-climb boots and a +1 ring of protection, and wields a +1 spear.",
+      "image": "./art/monsters/rulstra.webp",
+      "imageAlt": "A one-armed undead bugbear carries a spear."
+    },
+    {
+      "id": "through-the-smoke",
+      "name": "Through the Smoke",
+      "type": "cutscene",
+      "tile": "yard-south-gate",
+      "description": "A scene the GM can show at the cell-block gate.",
+      "gmNotes": "Play after the rush and Fireball, when the general, ogre, and Moragh emerge. If the party takes another approach, show the scene only if the fiction fits.",
+      "slides": [
+        {
+          "text": "Through the smoke step three figures: a commander in battered plate, the scorched ogre still on its feet, and a one-eyed witch.",
+          "image": "./art/floor-2/cell-block-gate.webp",
+          "imageAlt": "The general, ogre zombie, and Moragh come through the smoke at the cell-block gate."
+        }
+      ]
+    },
+    {
+      "id": "yard-wall-torch",
+      "name": "Wall Torch",
+      "type": "feature",
+      "tile": "yard-approach",
+      "description": "A torch burns in an iron bracket on the approach side of the gate.",
+      "gmNotes": "Moragh can use this mundane flame for the fireworks option of Pyrotechnics.",
+      "fixed": true
+    },
+    {
+      "id": "moraghs-cell-stash",
+      "name": "Scroll and Potion Shelf",
+      "type": "feature",
+      "tile": "moraghs-prison-cell",
+      "description": "Rolled scrolls and small stoppered bottles rest on a rough shelf.",
+      "gmNotes": "Moragh guards this stash out of habit. Contents beyond the authored scrolls-and-potions description are unspecified.",
+      "fixed": true,
+      "image": "./art/features/moraghs-stash.webp",
+      "imageAlt": "Rolled scrolls and small stoppered bottles on a shelf.",
+      "discovery": "The shelf holds several rolled scrolls and a collection of unmarked potions."
+    },
+    {
+      "id": "kitchen-scrap-chute",
+      "name": "Scrap Chute",
+      "type": "feature",
+      "tile": "wards-kitchen",
+      "description": "A dark chute opens beyond the old kitchen worktable.",
+      "gmNotes": "The chute drops into the Floor 3 waste pit, where the Gaoler’s otyugh lives.",
+      "fixed": true,
+      "discovery": "The chute falls away steeply into the dark."
+    },
+    {
+      "id": "wards-shrine-altar",
+      "name": "Stone Altar",
+      "type": "feature",
+      "tile": "wards-shrine",
+      "description": "A low stone altar stands in the prison shrine.",
+      "gmNotes": "The general-population ward’s shrine is otherwise unkeyed.",
+      "fixed": true
+    }
+  ],
+  "connections": [
+    {
+      "between": [
+        "wards-hall",
+        "wards-gate"
+      ],
+      "kind": "portcullis",
+      "name": "Warders’ Portcullis",
+      "state": "open"
+    },
+    {
+      "between": [
+        "yard-south-gate",
+        "cell-block-yard"
+      ],
+      "kind": "portcullis",
+      "name": "Cell-Block Gate",
+      "state": "open"
+    },
+    {
+      "between": [
+        "separate-ward-gate",
+        "separate-ward-hall"
+      ],
+      "kind": "door",
+      "name": "Separate Ward Door",
+      "state": "closed"
+    },
+    {
+      "between": [
+        "south-ward-passage",
+        "lower-wards-stair"
+      ],
+      "kind": "portcullis",
+      "name": "Lower Stair Gate",
+      "state": "closed"
     }
   ]
 }

@@ -215,6 +215,38 @@ A few of the lesser devils still haunt the lower level. The bone devil that tuto
 
 The devil has a courtly voice and dry skin stretched taut over its bones. It was an exacting tutor who made the Gaoler repeat a single syllable until he got it right. The Gaoler understood a teacher who treated a misplaced vowel as a breach of discipline. When the devil hears anyone attempt archaic Infernal, it taps a claw against the stone. “Again. The vowel is longer.”
 
+### Floor 2 map key
+
+The warders’ stair on Floor 1 connects to the landing on Floor 2. Approach the yard through the south passage. The upper gallery and the three bands of cells are shown separately from the yard so the GM can select them.
+
+The four skeleton tokens represent the opening rush. Move the ogre into the blast before resolving Fireball. Bring the general and Moragh forward from the east cells and play **Through the Smoke** from the gate when they appear. Bring Rulstra down from the upper gallery when the party starts winning. The torch bracket is selectable for Moragh’s opening spell, and her scroll and potion shelf is in her cell.
+
+| Map number | Location |
+| ---: | --- |
+| 18 | Warders’ Stair Landing |
+| 19 | Warders’ Hall |
+| 20 | Duty Guardroom |
+| 21 | Warders’ Gate |
+| 22 | South Passage |
+| 23 | Yard Approach |
+| 24 | Cell-Block Gate |
+| 25 | Exercise Yard |
+| 26 | North Lower Cells |
+| 27 | West Lower Cells |
+| 28 | East Lower Cells |
+| 29 | Upper Gallery |
+| 30 | Moragh’s Cell |
+| 31 | Mess Hall |
+| 32 | Kitchen |
+| 33 | Provisions Stair |
+| 34 | Prison Shrine |
+| 35 | Gated Lower Stair |
+| 36 | Separate Ward Gate |
+| 37 | Separate Ward Hall |
+| 38 | West Separate Cell |
+| 39 | Middle Separate Cell |
+| 40 | East Separate Cell |
+
 ### Floor 2 · The prison wards in ink
 
 ![Two tiers of barred cells and an upper gallery surround the underground exercise yard.](./art/floor-2/cell-block-yard.webp)
@@ -329,4 +361,4 @@ If a player rolls this hook, Edith offers her friend 10 gp for a concrete lead a
 
 ## Running Floor 1
 
-Open the [playable Floor 1 map](./adventure.json) in Torch & Quill. The party starts in the Old Silver Mine (2). Cross the breach into the Stripped Storeroom (17), then follow the warders’ passage west to the barred overlook or head south through the interlocked gates to central intake. From intake, the public entrance rooms are to the west. The Gaoler’s office and prisoners’ property store are off the east passage. The west entrance is buried. The mine breach is the way back out. Run the farmhouse and prison-ward stair destinations from the GM key until those floors have playable maps.
+Open the [playable Floor 1 map](./adventure.json) in Torch & Quill. The party starts in the Old Silver Mine (2). Cross the breach into the Stripped Storeroom (17), then follow the warders’ passage west to the barred overlook or head south through the interlocked gates to central intake. From intake, the public entrance rooms are to the west. The Gaoler’s office and prisoners’ property store are off the east passage. The west entrance is buried. The mine breach is the way back out. The warders’ stair connects to the playable prison wards on Floor 2. Continue from the GM key at the farmhouse or beyond Floor 2’s lower stairs.
