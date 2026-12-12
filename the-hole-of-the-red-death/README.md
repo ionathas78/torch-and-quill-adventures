@@ -70,6 +70,12 @@ A phantasm bears the weight of anyone who believes in it. For someone who disbel
 
 The spores that established the mold on Floor 3 first came through the transmat. The dais is dead now. The ward around it still works. The stone just inside the ring is scorched with paw prints. Stepping onto the dais summons a coal-black hell hound that growls and puts itself between the intruder and the dais. It attacks anyone who presses forward and guards the room without pursuing beyond the phantasm. When the last intruder leaves, the hound vanishes and the ward resets.
 
+### The Gaoler’s scroll
+
+The rakshasa mystic worked enchantments on the spores that came through the transmat, creating a strain of the Red Death capable of wiping out a town. He kept a failsafe on a scroll written in an obscure language. It records a grand necromantic ritual that targets and destroys the Red Death’s spores throughout an affected town. In Calder’s Knoll, the ritual ends further exposure. People who are already sick still need care.
+
+The Gaoler taught himself the language and translated the scroll. Understanding the ritual took years of studying necromancy. He finally grasped enough to work the magic after his death, when it was too late to save himself. He carries the original scroll and his translation on his person.
+
 ### The ruby ring
 
 **Floor 2 · Cell-block yard.** One of the skeletal lieutenants is a former raider who lost an arm to the gelatinous cube. He still wears several recognizable magic items. When the party later spots the severed arm and its ruby ring, they can tell the ring is magical too.
@@ -80,7 +86,7 @@ The spores that established the mold on Floor 3 first came through the transmat.
 
 | Inhabitant | Origin |
 | --- | --- |
-| **The Gaoler** | Ancient undead. The gaoler who refused Satine in the local legend. He discovered the remedy for the Red Death after his own death and carries it on his person. |
+| **The Gaoler** | Ancient undead. The gaoler who refused Satine in the local legend. He carries [the rakshasa’s ritual scroll and his translation](#the-gaolers-scroll). |
 | **The Gaoler’s otyugh** | Lives in the Floor 3 waste pit. The Gaoler keeps it fed, and it takes unfamiliar footsteps for a sign that supper is coming. It can speak into a visitor’s mind. |
 | **The Dirk** | Ancient undead prisoner. In life he was Dragan the Dirk, the killer of road wardens. |
 | **Lesser undead guards** | Remnants of the original prison staff. |
@@ -108,7 +114,7 @@ Open the adventure and read the opening slides. Roll 1d8 each during character c
 
 ### Hook 5 · A favor for the temple
 
-If a player rolls this hook, Edith offers her friend 10 gp for a concrete lead about how the first crew came down with the Red Death. A firsthand account, a written record, or a specific observation with a clear link to the first cases can earn it. They can report what they found in their own words. A lead is enough, even if the party leaves the dungeon without a cure.
+If a player rolls this hook, Edith offers her friend 10 gp for a concrete lead about how the first crew came down with the Red Death. A firsthand account, a written record, or a specific observation with a clear link to the first cases can earn it. They can report what they found in their own words. A lead is enough, even if the party leaves the dungeon without a way to stop the outbreak.
 
 ## Set up
 
