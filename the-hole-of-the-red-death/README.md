@@ -110,7 +110,7 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 
 **Floor 2 · Treasure.** The one-armed lieutenant carries most of the floor’s magical treasure. Other cell stashes hold mostly coins, gems, and mundane items.
 
-**The hobgoblin mage’s cell.** The hobgoblin mage persists as a wight and can still cast the spells she learned in life. She carries a wand and keeps a stash of scrolls and potions in her cell.
+**The hobgoblin mage’s cell.** The hobgoblin mage persists as a wight and can still cast the spells she learned in life. She carries a wand and keeps a stash of scrolls and potions in her cell. She and the one-armed lieutenant found the scrolls together. Several are beyond her reading, and most of the potions have no effect on her. She guards the whole stash out of habit. If asked why she keeps it, she has no answer.
 
 **Floor 3 · Corridor B.** The 12-foot-wide passage between the pumping station and the cistern is scrubbed clean to a height of eight feet. A skeletal arm drifts down the passage. The hand still clutches the vault key, and a big ruby ring of fire resistance sits on one finger. The old cube spreads to 12 feet wide, 12 feet long, and eight feet high, leaving 16 feet clear overhead. It sweeps back and forth along the corridor and stays on its route if the party backs away.
 
