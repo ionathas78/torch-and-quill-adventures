@@ -96,6 +96,20 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 
 **Office bookshelf.** The bookshelf by the entrance holds two primer grimoires. *A Primer on Summoning Magic* contains *Find Familiar* and *Unseen Servant* (1st-level conjuration). *A Primer on Necromancy* contains *False Life* and *Ray of Sickness* (1st-level necromancy).
 
+**Other books on the shelves**
+
+- *The Warder’s Manual of Keys, Locks, and Seals*
+- *A Register of Escapes and Attempts Thereat*
+- *The Custody and Return of Prisoners’ Effects*
+- *Accounts of the Gaol Farm, Volume III*
+- *Petitions for Mercy, With the Magistrates’ Replies*
+- *Practical Measures Against Riot and Fire*
+- *Forms of Address in Courtly Infernal*
+- *An Illustrated Guide to the Moths of the Western Woods*
+- *Verses for the Small Hours* (poetry)
+- *On Grain, Wages, and the Price of Bread* (economic treatise)
+- *A Lady’s Guide to Disgrace* (a lurid court romance, with the author listed as “A Lady of Excellent Standing”)
+
 **Office cabinet.** Scrolls: 2 × Fireball, 1 × Stinking Cloud, 1 × Ice Knife, 1 × Catapult, and 1 × Snilloc’s Snowball Swarm. Potions: 1d6 + 2 Potions of Healing, 1d4 Potions of Greater Healing, and one each of Heroism, Hill Giant Strength, Climbing, and Water Breathing. Roll the healing quantities once when the cabinet is opened.
 
 ### Mortemer’s remedies and poisons
