@@ -59,6 +59,18 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 | II | 2 · Prison wards | The undead raiders and prisoners | Explore the wards, including the cell-block yard where the horde is concentrated. |
 | III | 3 · The rakshasa’s lair | The Gaoler and his strongest jailers. The Spore Mother holds the hidden transmat room. | Recover the Gaoler’s ritual to purge Calder’s Knoll. Destroy the Spore Mother to end the Red Death at its source. |
 
+### Floor 1 standing encounters
+
+**Visitors’ Receiving Room.** A figure in a flour-stained apron sits hunched on a bench. A dark beetle noses through a spilled basket at their feet. The undead villager came from Calder’s Knoll. Their fingertips are visibly red. The beetle stays with the spilled basket until someone approaches. The villager gets up and reaches for anyone who comes near the bench.
+
+- **Undead Villager.** Medium undead. AC 10, HP 5, speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 1d4 slashing.
+- **Carrion Beetle.** Small beast. AC 12, HP 3, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
+
+**Guardroom and Overlook.** A figure in a road cloak leans against the barred window. A centipede’s legs rattle against the iron pegs above a dropped bedroll. The undead traveler still has a bedroll, a broken walking stick, and road dust on their boots. They show no visible signs of the Red Death. They turn when someone steps toward the window. The centipede comes down from the pegs if disturbed.
+
+- **Undead Traveler.** Medium undead. AC 10, HP 5, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning.
+- **Cave Centipede.** Small beast. AC 11, HP 3, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
+
 ### Gaoler’s office · Floor 1
 
 **Layout.** The office is 30 by 25 feet, with the door near one corner. The gaoler’s 10-by-5-foot desk sits off-center toward the back, with space behind it. One tall bookshelf runs along the wall by the entrance. The other projects 5 feet from the opposite wall, leaving room for a beetle to hide behind it. A deep cabinet beside the desk holds crowd-control scrolls and potions. Mortemer’s cure recipe is among the office papers. Leave a 10-foot-wide approach to the desk and a 5-foot route around either end.
