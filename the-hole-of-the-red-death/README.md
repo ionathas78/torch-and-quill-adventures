@@ -94,7 +94,7 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 
 **GM tactics.** Murgol starts beside the desk. One beetle crowds the doorway and the other starts behind the projecting shelf. Murgol uses Boot Signal before his pick attack. Have the beetle topple a PC already within Murgol’s reach so he can swing with advantage, or push a PC into range if the beetle has the angle. If Murgol falls, both beetles try to flee.
 
-**Office bookshelf.** The bookshelf by the entrance holds two primer grimoires: *A Primer on Summoning Magic* and *A Primer on Necromancy*.
+**Office bookshelf.** The bookshelf by the entrance holds two primer grimoires. *A Primer on Summoning Magic* contains *Find Familiar* and *Unseen Servant* (1st-level conjuration). *A Primer on Necromancy* contains *False Life* and *Ray of Sickness* (1st-level necromancy).
 
 **Office cabinet.** Scrolls: 2 × Fireball, 1 × Stinking Cloud, 1 × Ice Knife, 1 × Catapult, and 1 × Snilloc’s Snowball Swarm. Potions: 1d6 + 2 Potions of Healing, 1d4 Potions of Greater Healing, and one each of Heroism, Hill Giant Strength, Climbing, and Water Breathing. Roll the healing quantities once when the cabinet is opened.
 
