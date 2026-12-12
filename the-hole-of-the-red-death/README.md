@@ -113,6 +113,8 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 
 #### Murgol, undead duergar ranger
 
+![Murgol, an undead duergar ranger holding a war pick.](./art/monsters/murgol.webp)
+
 *Medium undead*
 
 | AC | HP | Speed |
@@ -206,6 +208,16 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 ### Floor 2 · The prison wards in ink
 
 ![Two tiers of barred cells and an upper gallery surround the underground exercise yard.](./art/floor-2/cell-block-yard.webp)
+
+#### Floor 2 monster portraits
+
+| Undead hobgoblin general | Old ogre zombie | One-eyed Moragh |
+| --- | --- | --- |
+| ![The undead hobgoblin general in battered plate and a tattered mantle.](./art/monsters/undead-general.webp) | ![A hulking ogre zombie in a ragged coat.](./art/monsters/ogre-zombie.webp) | ![One-eyed Moragh in a hood and eyepatch with her wand raised.](./art/monsters/moragh.webp) |
+
+| Rulstra | Prisoner skeleton |
+| --- | --- |
+| ![Rulstra, a one-armed undead bugbear holding a spear.](./art/monsters/rulstra.webp) | ![A skeleton in prisoner’s rags with a broken wrist chain.](./art/monsters/prisoner-skeleton.webp) |
 
 ### The rush at the cell-block gate
 
