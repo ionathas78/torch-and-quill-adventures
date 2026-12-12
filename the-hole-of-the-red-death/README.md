@@ -104,13 +104,13 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 
 ### The ruby ring and the vault key
 
-**Floor 2 · Cell-block yard.** One of the skeletal lieutenants is a one-armed undead bugbear wearing spider-climb boots and a ring of protection +1 on her remaining hand. She fights with a spear +1. When an attack misses her, the ring flashes. In life, she found the rakshasa’s vault key, which an illusion concealed in a recess behind a painted panel. The Gaoler searched for it in vain. She opened the vault and took enough magic gear to become a legend among the raiders. The cube took her arm while she was carrying the key. The Red Death claimed her soon after.
+**Floor 2 · Cell-block yard.** Rulstra, one of the skeletal lieutenants, is a one-armed undead bugbear wearing spider-climb boots and a ring of protection +1 on her remaining hand. She fights with a spear +1. When an attack misses her, the ring flashes. In life, she found the rakshasa’s vault key, which an illusion concealed in a recess behind a painted panel. The Gaoler searched for it in vain. She opened the vault and took enough magic gear to become a legend among the raiders. The cube took her arm while she was carrying the key. The Red Death claimed her soon after.
 
-**The lieutenant’s ambush.** The raider waits high on a wall of the cell-block hall, just below the ceiling, held there by her spider-climb boots. Only characters watching the ceiling and the stone just below it notice her before she strikes. Her old hunting habits survive her death. The commotion of a fight draws her down from the wall onto a character below, spear first.
+**Rulstra’s ambush.** She waits high on a wall of the cell-block hall, just below the ceiling, held there by her spider-climb boots. Only characters watching the ceiling and the stone just below it notice her before she strikes. Her old hunting habits survive her death. The commotion of a fight draws her down from the wall onto a character below, spear first.
 
 **Floor 2 · Treasure.** The one-armed lieutenant carries most of the floor’s magical treasure. Other cell stashes hold mostly coins, gems, and mundane items.
 
-**The hobgoblin mage’s cell.** The hobgoblin mage persists as a wight and can still cast the spells she learned in life. She wanders the prison wards, confronting the occasional beast or thief that finds the old passage from Hob’s Close and makes it this far. She carries a wand and returns to the stash of scrolls and potions in her cell. She and the one-armed lieutenant found the scrolls together. Several are beyond her reading, and most of the potions have no effect on her. She guards the whole stash out of habit. If asked why she keeps it, she has no answer.
+**Moragh’s cell.** The hobgoblin mage persists as a wight and can still cast the spells she learned in life. She wanders the prison wards, confronting the occasional beast or thief that finds the old passage from Hob’s Close and makes it this far. She carries a wand and returns to the stash of scrolls and potions in her cell. She and Rulstra found the scrolls together. Several are beyond her reading, and most of the potions have no effect on her. She guards the whole stash out of habit. If asked why she keeps it, she has no answer.
 
 **Floor 3 · Corridor B.** The 12-foot-wide passage between the pumping station and the cistern is scrubbed clean to a height of eight feet. A skeletal arm drifts down the passage. The hand still clutches the vault key, and a big ruby ring of fire resistance sits on one finger. The old cube spreads to 12 feet wide, 12 feet long, and eight feet high, leaving 16 feet clear overhead. It sweeps back and forth along the corridor and stays on its route if the party backs away.
 
@@ -124,7 +124,8 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 | **Lesser undead guards** | Remnants of the original prison staff. |
 | **Lesser undead prisoners** | The general-population cells on Floor 2 hold roughly 100 ordinary skeletons with 10 HP each, along with about five undead lieutenants. |
 | **Undead hobgoblin leader** | The leader who took the name Hob’s Close as an omen and occupied the prison. |
-| **Hobgoblin wight mage** | She served alongside the hobgoblin leader during the occupation. She still casts spells and keeps a cell on Floor 2. |
+| **Rulstra, undead bugbear lieutenant** | One-armed raider who found the vault key. She ambushes intruders from high on the cell-block wall. |
+| **Moragh, hobgoblin wight mage** | She served alongside the hobgoblin leader during the occupation. She still casts spells and keeps a cell on Floor 2. |
 | **Grandfather Death and his minions** | Mortemer’s shade and his followers are the main threat on Floor 1. In life, he made his hovel in the old root cellar on Floor 3. |
 | **The Spore Mother and her brood** | The Spore Mother holds the hidden transmat room on Floor 3 with her brood and creatures summoned through the rakshasa’s circles. |
 | **Undead survey team** | Lady Calder’s missing surveyor, the local guide, and the strongman they hired. |
