@@ -108,13 +108,19 @@ When the dead rush the south gate on Floor 2, skeletons pour out of cells on bot
 
 If the party drops a *Fireball* into the press, the blast can scatter the skeletons at the gate like chaff. At full health the ogre is still standing after one blast. As the smoke thins, the undead general, his ogre, and One-eyed Moragh advance through it to face the party.
 
-Rulstra waits high on the cell-block wall. The commotion gives her a chance to drop into the fight spear first.
+**GM tactics · Floor 2 south gate (level 2 party)**
+
+- **Skeleton rush.** Let the skeletons mass at the gate. If the party uses *Fireball*, resolve it normally. The ogre fails the save. As the smoke thins, reveal the general, the scorched ogre, and One-eyed Moragh.
+- **Opening round.** Moragh casts *Pyrotechnics* on a mundane flame near the party, such as the wall torch on their side of the gate. Creatures within 10 feet of the flame make a Constitution save or are blinded until the end of her next turn. The ogre shoves the nearest front-liner 5 feet back on a failed save, deals no damage, and fills the doorway. Describe the missing slab of muscle, split cheek, and exposed ribs. The old wounds have never closed.
+- **Follow-up.** The ogre starts using Slam (+4 to hit, 1d8 + 2 bludgeoning). Moragh spends one charge from her Wand of Magic Missiles to fire three unerring darts for 1d4 + 1 force damage apiece. Spread the darts among visible PCs where possible. The wand begins at 5 of 7 charges, has 4 after the first volley, and regains 1d6 + 1 at dawn, up to 7.
+- **General’s defense.** He is immune to flanking. Twice per encounter, after an attack against him is rolled but before it resolves, he can spend a reaction to impose disadvantage. On a straight roll, roll a second d20 and use the lower result.
+- **When the party starts winning.** Rulstra waits just below the ceiling on the cell-block wall, held there by her spider-climb boots. Characters watching that high spot can see her. Once the party has gained the upper hand, such as by dropping the ogre or taking Moragh out of the fight, she drops spear-first toward a standing PC beneath her. Resolve the strike as her normal +1 spear attack on her turn.
 
 ### The ruby ring and the vault key
 
 **Floor 2 · Cell-block yard.** Rulstra, one of the skeletal lieutenants, is an undead bugbear. She wears spider-climb boots and a ring of protection +1 on the hand she still has. She fights with a spear +1. When an attack misses her, the ring flashes. In life, she found the rakshasa’s vault key, which an illusion concealed in a recess behind a painted panel. The Gaoler searched for it in vain. She opened the vault and took enough magic gear to become a legend among the raiders. The cube took her arm while she was carrying the key. The Red Death claimed her soon after.
 
-**Rulstra’s ambush.** She waits high on a wall of the cell-block hall, just below the ceiling, held there by her spider-climb boots. Only characters watching the ceiling and the stone just below it notice her before she strikes. Her old hunting habits survive her death. The commotion of a fight draws her down from the wall onto a character below, spear first.
+**Rulstra’s ambush.** She waits high on a wall of the cell-block hall, just below the ceiling, held there by her spider-climb boots. Only characters watching the ceiling and the stone just below it notice her before she strikes. Her old hunting habits survive her death. She holds her perch until the party starts winning the fight at the south gate, then drops spear first.
 
 **Floor 2 · Treasure.** Rulstra carries most of the floor’s magical treasure. Other cell stashes hold mostly coins, gems, and mundane items.
 
@@ -132,7 +138,7 @@ Rulstra waits high on the cell-block wall. The commotion gives her a chance to d
 | **Lesser undead guards** | Remnants of the original prison staff. |
 | **Lesser undead prisoners** | The general-population cells on Floor 2 hold roughly 100 ordinary skeletons with 10 HP each, along with about five undead lieutenants. |
 | **Undead hobgoblin general** | The raider leader took the name Hob’s Close as an omen and occupied the prison. In life he was a keen strategist. On Floor 2 he is a powerful undead with high Hit Dice and punishing attacks. His command has faded to animal cunning, with flashes of the old brilliance. He may spot a chance to cut someone off from their companions, then fall back to attacking whoever is closest. |
-| **Ogre zombie lieutenant** | **50 HP.** The general’s tough lackey on Floor 2. At full health, he survives one 3rd-level *Fireball* even on a failed save. In death he still lumbers after his old commander and swings at anyone who gets close to him. |
+| **Ogre zombie lieutenant** | **57 HP (6d10 + 24).** The general’s tough lackey on Floor 2. At full health, he survives one 3rd-level *Fireball* even on a failed save. In death he still lumbers after his old commander and swings at anyone who gets close to him. |
 | **Rulstra, undead bugbear lieutenant** | Found the vault key and became a legend among the raiders. She ambushes intruders from high on the cell-block wall. |
 | **One-eyed Moragh, hobgoblin wight mage** | She served alongside the hobgoblin leader during the occupation. She still casts spells and keeps a cell on Floor 2. |
 | **Grandfather Death and his minions** | Mortemer’s shade and his followers are the main threat on Floor 1. In life, he made his hovel in the old root cellar on Floor 3. |
