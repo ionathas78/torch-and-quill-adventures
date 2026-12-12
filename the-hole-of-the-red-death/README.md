@@ -105,7 +105,7 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 
 **Desk.** The desk holds a chipped inkpot, a stub of red sealing wax, a brass stamp for marking property receipts, loose twine, and a bone-handled penknife. In an upper drawer, two mismatched dice rattle around in a spare wool sock.
 
-**Locked bottom drawer.** The bottom drawer has a brass lock. Picking it takes a DC 13 Dexterity check with thieves’ tools. Inside, a felt-lined tray holds 11 stoppered vials of Moreden’s Cure. A folded sheet beneath the tray gives the recipe. Each vial cures one drinker of the Red Death.
+**Locked bottom drawer.** The bottom drawer has a brass lock. Picking it takes a DC 13 Dexterity (thieves’ tools) check. Inside, a felt-lined tray holds 11 stoppered vials of Moreden’s Cure. A folded sheet beneath the tray gives the recipe. Each vial cures one drinker of the Red Death.
 
 **Encounter.** Murgol and his two living cave beetles guard the office. This is the Floor 1 boss fight for two 1st-level PCs. The Floor 1 fights, culminating here, are meant to give the party enough XP to reach level 2 before the Floor 2 gate encounter.
 
