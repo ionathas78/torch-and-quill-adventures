@@ -131,6 +131,10 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 | **Undead survey team** | Lady Calder’s missing surveyor, the local guide, and the strongman they hired. |
 | **Fresh undead adventurers** | The adventurers Warden Avice hired after her sighting in Hob’s Forest. |
 
+### The general’s defensive maneuver
+
+The undead general is immune to flanking. Once per encounter, after an enemy rolls an attack against him and before the hit or miss is resolved, he can spend his reaction to impose disadvantage on that attack. For a straight roll, the attacker rolls one more d20 and uses the lower of the two.
+
 ## Why are you in town?
 
 Open the adventure and read the opening slides. Roll 1d8 each during character creation. Fill in names and relationships together.
