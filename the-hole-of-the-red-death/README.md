@@ -67,13 +67,13 @@ These are the two main fights on the approach to Murgol. Each begins with two en
 
 **Visitors’ Receiving Room.** A villager in a flour-stained apron has red fingertips. A dark beetle roots in a spilled basket. Start with the villager braced against the bench and the basket beetle at their feet. A second beetle waits beneath the far end of the bench. Two more scrape inside a gap behind the bench. Bring in the beetle under the bench first, then the two in the gap, one per round.
 
-- **Undead villager (brute).** Medium undead. AC 10, HP 12, speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 1d4 slashing.
-- **Four carrion beetles (minions).** Small beast. AC 12, HP 4, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
+- **Undead villager (brute).** Medium undead. AC 10, HP 2d8 + 3 (12), speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 1d4 (2) slashing.
+- **Four carrion beetles (minions).** Small beast. AC 12, HP 1d6 + 1 (4), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
 
 **Guardroom and Overlook.** The travelers wear road cloaks and still carry their gear. Neither shows visible signs of the Red Death. Start with the traveler at the window and the centipede on the iron pegs. The second traveler lies beside the bedroll, with a broken walking stick within reach. Two more centipedes stir inside the rolled bedding. Bring in the second traveler first, then the two centipedes, one per round.
 
-- **Two undead travelers (brutes).** Medium undead. AC 10, HP 12, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning.
-- **Three cave centipedes (minions).** Small beast. AC 11, HP 4, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
+- **Two undead travelers (brutes).** Medium undead. AC 10, HP 2d8 + 3 (12), speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 (2) bludgeoning.
+- **Three cave centipedes (minions).** Small beast. AC 11, HP 1d6 + 1 (4), speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
 
 ### Floor 1 wandering monsters
 
@@ -81,10 +81,10 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 
 | d4 | Encounter | GM stats |
 | --- | --- | --- |
-| 1 | 1 local undead | An undead villager or traveler. AC 10, HP 6 (1d10 + 1), speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 slashing or bludgeoning. |
-| 2 | 2 local undead | Two undead villagers or travelers. Each: AC 10, HP 4 (1d10 − 1, minimum 1 if rolled), speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 slashing or bludgeoning. |
-| 3 | 1 giant stag beetle | A stag beetle with jaws like antlers roots along the wall. AC 13, HP 10, speed 20 ft., climb 20 ft. Mandibles: +3 to hit, reach 5 ft., 1d6 piercing. |
-| 4 | 1 cave moth | A giant flying insect with dusty gray wings flutters toward the nearest light. AC 12, HP 4, speed 5 ft., fly 30 ft. Bite: +2 to hit, reach 5 ft., 1 piercing. |
+| 1 | 1 local undead | An undead villager or traveler. AC 10, HP 1d10 + 1 (6), speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 (2) slashing or bludgeoning. |
+| 2 | 2 local undead | Two undead villagers or travelers. Each: AC 10, HP 1d10 − 1 (4), minimum 1 if rolled, speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 (2) slashing or bludgeoning. |
+| 3 | 1 giant stag beetle | A stag beetle with jaws like antlers roots along the wall. AC 13, HP 3d6 (10), speed 20 ft., climb 20 ft. Mandibles: +3 to hit, reach 5 ft., 1d6 (3) piercing. |
+| 4 | 1 cave moth | A giant flying insect with dusty gray wings flutters toward the nearest light. AC 12, HP 1d6 + 1 (4), speed 5 ft., fly 30 ft. Bite: +2 to hit, reach 5 ft., 1 piercing. |
 
 ### Gaoler’s office · Floor 1
 
@@ -98,7 +98,7 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 
 | AC | HP | Speed |
 | --- | --- | --- |
-| 14 (natural armor) | 13 (2d8 + 4) | 25 ft. |
+| 14 (natural armor) | 2d8 + 4 (13) | 25 ft. |
 
 | STR | DEX | CON | INT | WIS | CHA |
 | --- | --- | --- | --- | --- | --- |
@@ -113,11 +113,11 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 
 **Evasion.** When an effect allows Murgol to make a Dexterity or Constitution saving throw for half damage, he takes no damage on a success and full damage on a failure.
 
-**War Pick.** Melee weapon attack, +4 to hit, reach 5 ft., one target. Hit 1d6 + 1 piercing damage.
+**War Pick.** Melee weapon attack, +4 to hit, reach 5 ft., one target. Hit 1d6 + 1 (4) piercing damage.
 
 **Boot Signal (bonus action).** One trained beetle within 30 feet that can hear Murgol can use its reaction to move up to half its speed, then shove one creature within 5 feet of it. On a failed DC 12 Strength save, the target is pushed 5 feet or knocked prone, Murgol’s choice. The shove deals no damage.
 
-**Two trained cave beetles.** Each is a Small beast with AC 12, 4 HP, walking and climbing speeds of 20 feet, and darkvision 60 feet. Each can use its action to shove a target within 5 feet using the same save as Boot Signal. The beetles’ shoves deal no damage.
+**Two trained cave beetles.** Each is a Small beast with AC 12, HP 1d6 + 1 (4), walking and climbing speeds of 20 feet, and darkvision 60 feet. Each can use its action to shove a target within 5 feet using the same save as Boot Signal. The beetles’ shoves deal no damage.
 
 **GM tactics.** Murgol starts beside the desk. One beetle crowds the doorway and the other starts behind the projecting shelf. Murgol uses Boot Signal before his pick attack. Have the beetle topple a PC already within Murgol’s reach so he can swing with advantage, or push a PC into range if the beetle has the angle. If Murgol falls, both beetles try to flee.
 
@@ -192,7 +192,7 @@ If the party drops a *Fireball* into the press, the blast can scatter the skelet
 
 - **Skeleton rush.** Let the skeletons mass at the gate. If the party uses *Fireball*, resolve it normally. The ogre fails the save. As the smoke thins, reveal the general, the scorched ogre, and One-eyed Moragh.
 - **Opening round.** Moragh casts *Pyrotechnics* on a mundane flame near the party, such as the wall torch on their side of the gate. Creatures within 10 feet of the flame make a Constitution save or are blinded until the end of her next turn. The ogre shoves the nearest front-liner 5 feet back on a failed save, deals no damage, and fills the doorway. Describe the missing slab of muscle, split cheek, and exposed ribs. The old wounds have never closed.
-- **Follow-up.** The ogre starts using Slam (+4 to hit, 1d8 + 2 bludgeoning). Moragh spends one charge from her Wand of Magic Missiles to fire three unerring darts for 1d4 + 1 force damage apiece. Spread the darts among visible PCs where possible. The wand begins at 5 of 7 charges, has 4 after the first volley, and regains 1d6 + 1 at dawn, up to 7.
+- **Follow-up.** The ogre starts using Slam (+4 to hit, 1d8 + 2 (6) bludgeoning). Moragh spends one charge from her Wand of Magic Missiles to fire three unerring darts for 1d4 + 1 (3) force damage apiece. Spread the darts among visible PCs where possible. The wand begins at 5 of 7 charges, has 4 after the first volley, and regains 1d6 + 1 at dawn, up to 7.
 - **General’s defense.** He is immune to flanking. Twice per encounter, after an attack against him is rolled but before it resolves, he can spend a reaction to impose disadvantage. On a straight roll, roll a second d20 and use the lower result.
 - **When the party starts winning.** Rulstra waits just below the ceiling on the cell-block wall, held there by her spider-climb boots. Characters watching that high spot can see her. Once the party has gained the upper hand, such as by dropping the ogre or taking Moragh out of the fight, she drops spear-first toward a standing PC beneath her. Resolve the strike as her normal +1 spear attack on her turn.
 
@@ -216,9 +216,9 @@ If the party drops a *Fireball* into the press, the blast can scatter the skelet
 | **The Gaoler’s otyugh** | Lives in the Floor 3 waste pit. The Gaoler keeps it fed, and it takes unfamiliar footsteps for a sign that supper is coming. It can speak into a visitor’s mind. |
 | **The Dirk** | Ancient undead prisoner. In life he was Dragan the Dirk, the killer of road wardens. |
 | **Lesser undead guards** | Remnants of the original prison staff. |
-| **Lesser undead prisoners** | The general-population cells on Floor 2 hold roughly 100 ordinary skeletons with 10 HP each, along with about five undead lieutenants. |
+| **Lesser undead prisoners** | The general-population cells on Floor 2 hold roughly 100 ordinary skeletons with 2d8 + 1 (10 HP) each, along with about five undead lieutenants. |
 | **Undead hobgoblin general** | The raider leader took the name Hob’s Close as an omen and occupied the prison. In life he was a keen strategist. On Floor 2 he is a powerful undead with high Hit Dice and punishing attacks. His command has faded to animal cunning, with flashes of the old brilliance. He may spot a chance to cut someone off from their companions, then fall back to attacking whoever is closest. |
-| **Ogre zombie lieutenant** | **57 HP (6d10 + 24).** The general’s tough lackey on Floor 2. At full health, he survives one 3rd-level *Fireball* even on a failed save. In death he still lumbers after his old commander and swings at anyone who gets close to him. |
+| **Ogre zombie lieutenant** | **6d10 + 24 (57 HP).** The general’s tough lackey on Floor 2. At full health, he survives one 3rd-level *Fireball* even on a failed save. In death he still lumbers after his old commander and swings at anyone who gets close to him. |
 | **Rulstra, undead bugbear lieutenant** | Found the vault key and became a legend among the raiders. She ambushes intruders from high on the cell-block wall. |
 | **One-eyed Moragh, hobgoblin wight mage** | She served alongside the hobgoblin leader during the occupation. She still casts spells and keeps a cell on Floor 2. |
 | **Grandfather Death** | Mortemer studied death magic in the old root cellar on Floor 3. Locals still report seeing his shade. |
