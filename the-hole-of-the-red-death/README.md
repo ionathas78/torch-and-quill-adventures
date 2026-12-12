@@ -108,7 +108,9 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 
 **The lieutenant’s ambush.** The raider waits high on a wall of the cell-block hall, just below the ceiling, held there by her spider-climb boots. Only characters watching the ceiling and the stone just below it notice her before she strikes. She prefers to wait until the party is already fighting, then drops from the wall onto a character below, spear first.
 
-**Floor 2 · Treasure.** The one-armed lieutenant carries most of the floor’s magical treasure. The cells contain stashes of mostly coins, gems, and mundane items.
+**Floor 2 · Treasure.** The one-armed lieutenant carries most of the floor’s magical treasure. Other cell stashes hold mostly coins, gems, and mundane items.
+
+**The hobgoblin mage’s cell.** The hobgoblin mage persists as a wight and can still cast the spells she learned in life. She carries a wand and keeps a stash of scrolls and potions in her cell.
 
 **Floor 3 · Corridor B.** The 12-foot-wide passage between the pumping station and the cistern is scrubbed clean to a height of eight feet. A skeletal arm drifts down the passage. The hand still clutches the vault key, and a big ruby ring of fire resistance sits on one finger. The old cube spreads to 12 feet wide, 12 feet long, and eight feet high, leaving 16 feet clear overhead. It sweeps back and forth along the corridor and stays on its route if the party backs away.
 
@@ -122,7 +124,7 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 | **Lesser undead guards** | Remnants of the original prison staff. |
 | **Lesser undead prisoners** | The general-population cells on Floor 2 hold roughly 100 ordinary skeletons with 10 HP each, along with about five undead lieutenants. |
 | **Undead hobgoblin leader** | The leader who took the name Hob’s Close as an omen and occupied the prison. |
-| **Undead hobgoblin mage** | She served alongside the hobgoblin leader during the occupation and remains in the dunjon as undead. |
+| **Hobgoblin wight mage** | She served alongside the hobgoblin leader during the occupation. She still casts spells and keeps a cell on Floor 2. |
 | **Grandfather Death and his minions** | Mortemer’s shade and his followers are the main threat on Floor 1. In life, he made his hovel in the old root cellar on Floor 3. |
 | **The Spore Mother and her brood** | The Spore Mother holds the hidden transmat room on Floor 3 with her brood and creatures summoned through the rakshasa’s circles. |
 | **Undead survey team** | Lady Calder’s missing surveyor, the local guide, and the strongman they hired. |
