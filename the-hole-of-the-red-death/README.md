@@ -123,7 +123,7 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 | **The Dirk** | Ancient undead prisoner. In life he was Dragan the Dirk, the killer of road wardens. |
 | **Lesser undead guards** | Remnants of the original prison staff. |
 | **Lesser undead prisoners** | The general-population cells on Floor 2 hold roughly 100 ordinary skeletons with 10 HP each, along with about five undead lieutenants. |
-| **Undead hobgoblin leader** | The leader who took the name Hob’s Close as an omen and occupied the prison. |
+| **Undead hobgoblin general** | The raider leader took the name Hob’s Close as an omen and occupied the prison. In life he was a keen strategist. On Floor 2 he is a powerful undead with high Hit Dice and punishing attacks. His command has faded to animal cunning, with flashes of the old brilliance. He may spot a chance to cut someone off from their companions, then fall back to attacking whoever is closest. |
 | **Rulstra, undead bugbear lieutenant** | Found the vault key and became a legend among the raiders. She ambushes intruders from high on the cell-block wall. |
 | **One-eyed Moragh, hobgoblin wight mage** | She served alongside the hobgoblin leader during the occupation. She still casts spells and keeps a cell on Floor 2. |
 | **Grandfather Death and his minions** | Mortemer’s shade and his followers are the main threat on Floor 1. In life, he made his hovel in the old root cellar on Floor 3. |
