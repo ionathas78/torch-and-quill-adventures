@@ -193,8 +193,8 @@
             2,
             2
           ],
-          "description": "A second portcullis bars the way. Its chain runs back to the first gate. A thin rod disappears into a bell-shaped housing above the passage.",
-          "gmNotes": "The middle crank opens this gate and lowers the south gate unless the south gate has been pinned or braced. The return crank on the warders’ side reverses the mechanism. Apply the bell check only when the south gate drops.",
+          "description": "A second portcullis bars the way. Its chain runs back to the first gate. A thin rod disappears into a bell-shaped housing above the passage. Something scrapes against the stone beyond the bars, then goes still.",
+          "gmNotes": "The middle crank opens this gate and lowers the south gate unless the south gate has been pinned or braced. The return crank on the warders’ side reverses the mechanism. Apply the bell check only when the south gate drops.\n\nThe lower bars also close off a shallow holding recess beside the far gatepost. When the north gate opens, it frees one skeleton in an old warder’s coat and two carrion beetles. The beetles come out low, one on either side of the gate, and the skeleton follows. PCs listening at the bars hear the scrape before they open it. If the south gate is still open, the party has a clear line of retreat into intake.",
           "number": 11
         },
         {
@@ -433,6 +433,30 @@
       "tile": "overlook",
       "description": "A second pale centipede wriggles out of the bedding.",
       "gmNotes": "Small beast. AC 11, HP 4 (1d6 + 1), speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+    },
+    {
+      "id": "interlock-skeleton",
+      "type": "monster",
+      "name": "Trapped Warder Skeleton",
+      "tile": "north-gate",
+      "description": "A skeleton in an old warder’s coat steps out with a rusted shortsword.",
+      "gmNotes": "Medium undead. AC 12, HP 10 (2d8 + 1), speed 25 ft. Rusted shortsword: +3 to hit, reach 5 ft., one target, 3 (1d6) piercing damage."
+    },
+    {
+      "id": "interlock-beetle-left",
+      "type": "monster",
+      "name": "Trapped Carrion Beetle (left)",
+      "tile": "north-gate",
+      "description": "A carrion beetle scuttles out of the holding recess.",
+      "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+    },
+    {
+      "id": "interlock-beetle-right",
+      "type": "monster",
+      "name": "Trapped Carrion Beetle (right)",
+      "tile": "north-gate",
+      "description": "A carrion beetle scuttles out of the holding recess.",
+      "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     }
   ]
 }

@@ -67,6 +67,11 @@ The south gate starts open and the north gate starts shut. The middle crank rais
 
 Reward a workable brace or a way to silence the bell as well. An iron spike or similarly sturdy tool can replace the pin. Describe the chain going taut and the south gate beginning to lower before the party commits. If the bell rings, make one immediate Floor 1 wandering monster check. Resolve any result after the party reaches its chosen side of the gates. There is a matching return crank on the warders’ side. The GM handles the gate state in play.
 
+**Behind the north gate.** The lower bars also close off a shallow holding recess beside the far gatepost. When the north gate opens, it frees one skeleton in an old warder’s coat and two carrion beetles. The beetles come out low, one on either side of the gate, and the skeleton follows. PCs listening at the bars hear the scrape before they open it. If the south gate is still open, the party has a clear line of retreat into intake.
+
+- **Trapped warder skeleton.** Medium undead. AC 12, HP 10 (2d8 + 1), speed 25 ft. Rusted shortsword: +3 to hit, reach 5 ft., one target, 3 (1d6) piercing damage.
+- **Two carrion beetles.** Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
+
 ### Floor 1 standing encounters
 
 These are the two main fights on the approach to Murgol. Each begins with two enemies active. In the display, keep track of the reserves in the room notes so they wait for their cue before taking turns.
