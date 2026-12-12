@@ -152,7 +152,7 @@
             4
           ],
           "description": "Stone benches face a bare space where a writing table once stood. A figure in a flour-stained apron sits hunched on a bench. A dark beetle noses through a spilled basket at their feet.",
-          "gmNotes": "The Gaoler received patrons and petitioners here.\n\nThe undead villager came from Calder’s Knoll. Their fingertips are visibly red. The beetle stays with the spilled basket until someone approaches. The villager gets up and reaches for anyone who comes near the bench.",
+          "gmNotes": "The Gaoler received patrons and petitioners here.\n\nThe undead villager came from Calder’s Knoll. Their fingertips are visibly red. The beetle stays with the spilled basket until someone approaches. The villager gets up and reaches for anyone who comes near the bench. The second beetle scrambles out from the far end of the bench when the fight starts.",
           "number": 8
         },
         {
@@ -222,7 +222,7 @@
             4
           ],
           "description": "A broad barred window in the north wall overlooks the exercise yard below. A figure in a road cloak leans against the barred window. A centipede’s legs rattle against the iron pegs above a dropped bedroll.",
-          "gmNotes": "The sill is 20 feet above the yard. About twenty undead are in sight. Most of the horde is still in the cells. The window is an overlook, with no map connection into the yard.\n\nThe undead traveler still has a bedroll, a broken walking stick, and road dust on their boots. They show no visible signs of the Red Death. They turn when someone steps toward the window. The centipede comes down from the pegs if disturbed.",
+          "gmNotes": "The sill is 20 feet above the yard. About twenty undead are in sight. Most of the horde is still in the cells. The window is an overlook, with no map connection into the yard.\n\nThe undead traveler still has a bedroll, a broken walking stick, and road dust on their boots. They show no visible signs of the Red Death. They turn when someone steps toward the window. The centipede comes down from the pegs if disturbed. A second undead traveler rises beside the bedroll when the fight starts. The traveler grips the broken walking stick and shows no visible red marks.",
           "number": 13
         },
         {
@@ -364,6 +364,22 @@
       "tile": "overlook",
       "description": "A long, pale centipede skitters along the iron pegs.",
       "gmNotes": "Small beast. AC 11, HP 3, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+    },
+    {
+      "id": "receiving-beetle-2",
+      "type": "monster",
+      "name": "Carrion Beetle Under the Bench",
+      "tile": "visitors-room",
+      "description": "A second carrion beetle tucks itself under the far end of the bench.",
+      "gmNotes": "Small beast. AC 12, HP 3, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+    },
+    {
+      "id": "undead-traveler-2",
+      "type": "monster",
+      "name": "Undead Traveler by the Bedroll",
+      "tile": "overlook",
+      "description": "A second traveler slumps beside the bedroll, still wearing a mud-caked traveling cloak.",
+      "gmNotes": "Medium undead. AC 10, HP 5, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning."
     }
   ]
 }

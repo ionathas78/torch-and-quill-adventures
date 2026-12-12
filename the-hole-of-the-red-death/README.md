@@ -61,15 +61,19 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 
 ### Floor 1 standing encounters
 
-**Visitors’ Receiving Room.** A figure in a flour-stained apron sits hunched on a bench. A dark beetle noses through a spilled basket at their feet. The undead villager came from Calder’s Knoll. Their fingertips are visibly red. The beetle stays with the spilled basket until someone approaches. The villager gets up and reaches for anyone who comes near the bench.
+The receiving room and overlook are the main fights on the approach to Murgol. Run all three creatures in each room from the first round.
+
+**Visitors’ Receiving Room.** A figure in a flour-stained apron sits hunched on a bench. A dark beetle noses through a spilled basket at their feet. The undead villager came from Calder’s Knoll. Their fingertips are visibly red. The beetle stays with the spilled basket until someone approaches. The villager gets up and reaches for anyone who comes near the bench. The second beetle scrambles out from the far end of the bench when the fight starts.
 
 - **Undead Villager.** Medium undead. AC 10, HP 5, speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 1d4 slashing.
 - **Carrion Beetle.** Small beast. AC 12, HP 3, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
+- **Second Carrion Beetle.** Same statistics. Starts beneath the far end of the bench.
 
-**Guardroom and Overlook.** A figure in a road cloak leans against the barred window. A centipede’s legs rattle against the iron pegs above a dropped bedroll. The undead traveler still has a bedroll, a broken walking stick, and road dust on their boots. They show no visible signs of the Red Death. They turn when someone steps toward the window. The centipede comes down from the pegs if disturbed.
+**Guardroom and Overlook.** A figure in a road cloak leans against the barred window. A centipede’s legs rattle against the iron pegs above a dropped bedroll. The undead traveler still has a bedroll, a broken walking stick, and road dust on their boots. They show no visible signs of the Red Death. They turn when someone steps toward the window. The centipede comes down from the pegs if disturbed. A second undead traveler rises beside the bedroll when the fight starts. The traveler grips the broken walking stick and shows no visible red marks.
 
 - **Undead Traveler.** Medium undead. AC 10, HP 5, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning.
 - **Cave Centipede.** Small beast. AC 11, HP 3, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
+- **Second Undead Traveler.** Same statistics. Starts next to the bedroll with a broken walking stick.
 
 ### Gaoler’s office · Floor 1
 
