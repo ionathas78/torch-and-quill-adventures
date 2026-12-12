@@ -564,7 +564,7 @@
             5
           ],
           "description": "Long benches and scarred tables fill the old mess hall. A door leads into the kitchen.",
-          "gmNotes": "The kitchen adjoins the mess hall on the south side.",
+          "gmNotes": "The kitchen adjoins the mess hall on the south side. Skrit’s patrol passes through here between the kitchen and the south passage.",
           "number": 31,
           "image": "./art/floor-2/wards-mess.webp",
           "imageAlt": "Long tables and benches in the underground mess hall."
@@ -580,7 +580,7 @@
             4
           ],
           "description": "A cold hearth faces a stone worktable. A scrap chute and a short service stair are set into the back of the room.",
-          "gmNotes": "The chute drops into the Floor 3 waste pit. The service stair leads to the separate provisions cellar.",
+          "gmNotes": "The chute drops into the Floor 3 waste pit. The service stair leads to the separate provisions cellar.\n\nSkrit and his four undead patrol the Kitchen, Mess Hall, and South Passage, then double back. Start them in the Kitchen so the party can catch the whole squad there.\n\nSkrit warms a coal in his palm at the worktable. Two skeletons are with him. The other two are at the scrap chute and service stair. If the party catches them flat-footed, those two join the fight at the start of round 2. The skeletons close with intruders while Skrit throws fire from behind the worktable. He uses Cinder Fan when he has a clear lane around his own patrol.",
           "number": 32,
           "image": "./art/floor-2/wards-kitchen.webp",
           "imageAlt": "A cold hearth, a stone table, a dark scrap chute, and service steps."
@@ -1146,6 +1146,61 @@
       "description": "Connects to Floor 1 · Prison Intake.",
       "image": "./art/features/warders-stairway.webp",
       "imageAlt": "Uneven stone steps between worn prison walls."
+    },
+    {
+      "id": "skrit",
+      "name": "Skrit",
+      "type": "monster",
+      "tile": "wards-kitchen",
+      "description": "A scrappy little goblin wight in scorched leathers cups a coal in one hand.",
+      "gmNotes": "Small undead. AC 12, HP 16 (3d8 + 3), Speed 30 ft.\n\nEmber Bolt. Ranged spell attack, +4 to hit, range 60 ft., one target. Hit 5 (1d10) fire damage.\n\nCinder Fan (1/day). Each creature in a 10-foot cone makes a DC 12 Dexterity saving throw, taking 7 (2d6) fire damage on a failed save or half as much on a success.\n\nThe skeletons close with intruders while Skrit throws fire from behind the worktable. He uses Cinder Fan when he has a clear lane around his own patrol.",
+      "maxHitPoints": 16,
+      "image": "./art/monsters/skrit.webp",
+      "imageAlt": "A wiry undead goblin in patched clothing holds a small flame above one hand."
+    },
+    {
+      "id": "skrit-patrol-1",
+      "name": "Patrol Skeleton 1",
+      "type": "monster",
+      "tile": "wards-kitchen",
+      "description": "A skeleton in prison rags stands by the worktable.",
+      "gmNotes": "Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts by the worktable.",
+      "maxHitPoints": 5,
+      "image": "./art/monsters/prisoner-skeleton.webp",
+      "imageAlt": "A skeleton in prison rags with a broken wrist chain."
+    },
+    {
+      "id": "skrit-patrol-2",
+      "name": "Patrol Skeleton 2",
+      "type": "monster",
+      "tile": "wards-kitchen",
+      "description": "A skeleton in prison rags stands at the hearth end of the worktable.",
+      "gmNotes": "Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts at the hearth end of the worktable.",
+      "maxHitPoints": 5,
+      "image": "./art/monsters/prisoner-skeleton.webp",
+      "imageAlt": "A skeleton in prison rags with a broken wrist chain."
+    },
+    {
+      "id": "skrit-patrol-3",
+      "name": "Patrol Skeleton 3",
+      "type": "monster",
+      "tile": "wards-kitchen",
+      "description": "A skeleton in prison rags stands at the scrap chute.",
+      "gmNotes": "Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts at the scrap chute. If the party catches the squad flat-footed, it joins at the start of round 2.",
+      "maxHitPoints": 5,
+      "image": "./art/monsters/prisoner-skeleton.webp",
+      "imageAlt": "A skeleton in prison rags with a broken wrist chain."
+    },
+    {
+      "id": "skrit-patrol-4",
+      "name": "Patrol Skeleton 4",
+      "type": "monster",
+      "tile": "wards-kitchen",
+      "description": "A skeleton in prison rags stands at the service stair.",
+      "gmNotes": "Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts at the service stair. If the party catches the squad flat-footed, it joins at the start of round 2.",
+      "maxHitPoints": 5,
+      "image": "./art/monsters/prisoner-skeleton.webp",
+      "imageAlt": "A skeleton in prison rags with a broken wrist chain."
     }
   ],
   "connections": [
