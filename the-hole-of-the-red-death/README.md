@@ -78,7 +78,7 @@ The Gaoler taught himself the dialect and kept notes in a journal as he decipher
 
 ### The Gaoler’s summoning chamber
 
-The Gaoler turned one of the rakshasa’s out-of-the-way stripped chambers on Floor 3 into a private summoning chamber. Its door is locked. The Gaoler carries the only key. He summoned minor devils and bargained with a bone devil for lessons in archaic Infernal. He kept the lessons below the prison so his warders would never hear what he was studying.
+The Gaoler turned one of the rakshasa’s out-of-the-way stripped chambers on Floor 3 into a private summoning chamber. He sealed the door with an Infernal abjuration. The door opens only when its own key is turned in the lock. The ward holds against lockpicks and lesser opening spells such as *Knock*. The Gaoler carries the only key. He summoned minor devils and bargained with a bone devil for lessons in archaic Infernal. He kept the lessons below the prison so his warders would never hear what he was studying.
 
 A few of the lesser devils still haunt the lower level. The bone devil that tutored the Gaoler is still bound inside the chamber’s summoning circle, centuries after the first lesson. A slate beside the circle carries a line from the rakshasa’s scroll. Under it, the Gaoler wrote out how it sounded, with the same word crossed out and corrected three times. The tutor recognizes the Gaoler’s journal on sight.
 
