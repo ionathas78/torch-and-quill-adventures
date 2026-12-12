@@ -106,6 +106,8 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 
 **Floor 2 · Cell-block yard.** One of the skeletal lieutenants is a one-armed raider wearing spider-climb boots and a ring of protection +1 on her remaining hand. She fights with a spear +1. When an attack misses her, the ring flashes. In life, she found the rakshasa’s vault key, which an illusion concealed in a recess behind a painted panel. The Gaoler searched for it in vain. She opened the vault and took enough magic gear to become a legend among the raiders. The cube took her arm while she was carrying the key. The Red Death claimed her soon after.
 
+**The lieutenant’s ambush.** The raider waits high on a wall of the cell-block hall, just below the ceiling, held there by her spider-climb boots. Only characters watching the ceiling and the stone just below it notice her before she strikes. She prefers to wait until the party is already fighting, then drops from the wall onto a character below, spear first.
+
 **Floor 3 · Corridor B.** The 12-foot-wide passage between the pumping station and the cistern is scrubbed clean to a height of eight feet. A skeletal arm drifts down the passage. The hand still clutches the vault key, and a big ruby ring of fire resistance sits on one finger. The old cube spreads to 12 feet wide, 12 feet long, and eight feet high, leaving 16 feet clear overhead. It sweeps back and forth along the corridor and stays on its route if the party backs away.
 
 ## Dunjon inhabitants
