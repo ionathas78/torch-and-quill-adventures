@@ -27,7 +27,7 @@ The old mission is now the town temple. The trade company’s wagon yard lies at
 
 **About 120 years ago.** The farm was originally called **Gaol’s Close**. After it was deserted, locals called it **Hob’s Close** after the curse. A hobgoblin leader heard the newer name, took it as an omen, and occupied the place. The Red Death eventually drove the hobgoblins out. They told people a magical curse had cost them their stronghold. This became the best-known version of the plague, and locals generally assume Hob’s Close was named for the hobgoblins. Another local tale warns children away from the western forest, where red monsters come out at night to eat them.
 
-**After the hobgoblins left.** The death druid **Mortemer** made his hovel in the old root cellar on Floor 3. Locals called him **Grandfather Death** and kept their distance. They said he would curse your cows if he disliked the way you looked at him. He used decay magic to keep the mold alive and strengthen it. The old stories about the place may already have given the curse some power of its own. Mortemer died **50 years ago**, but people still report seeing his shade in the western forest.
+**After the hobgoblins left.** The death druid **Mortemer** made his hovel in the old root cellar on Floor 3. Locals called him **Grandfather Death** and kept their distance. They said he would curse your cows if he disliked the way you looked at him. He studied death magic and the mold. His companion, the duergar ranger Murgol, knew the old underground passages and guided him through them. Murgol’s presence added to the locals’ unease. Mortemer died **50 years ago**, but people still report seeing his shade in the western forest. Murgol died of the Red Death and rose undead. He now directs ordinary undead on Floor 1, some with visible signs of the Red Death and some without. Murgol is responsible for much of the recent trouble the locals blame on Grandfather Death.
 
 ### The silver mine
 
@@ -55,9 +55,44 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 
 | Part | Floor | Who holds it | What the party can accomplish |
 | --- | --- | --- | --- |
-| I | 1 · Prison intake | Grandfather Death and his minions | Find Mortemer’s potion recipe in the Gaoler’s office and his poisons among his belongings on this floor. |
+| I | 1 · Prison intake | Murgol and the undead blamed on Grandfather Death | Find Mortemer’s potion recipe in the Gaoler’s office and his poisons among his belongings on this floor. |
 | II | 2 · Prison wards | The undead raiders and prisoners | Explore the wards, including the cell-block yard where the horde is concentrated. |
 | III | 3 · The rakshasa’s lair | The Gaoler and his strongest jailers. The Spore Mother holds the hidden transmat room. | Recover the Gaoler’s ritual to purge Calder’s Knoll. Destroy the Spore Mother to end the Red Death at its source. |
+
+### Gaoler’s office · Floor 1
+
+**Layout.** The office is 30 by 25 feet, with the door near one corner. The gaoler’s 10-by-5-foot desk sits off-center toward the back, with space behind it. One tall bookshelf runs along the wall by the entrance. The other projects 5 feet from the opposite wall, leaving room for a beetle to hide behind it. A deep cabinet beside the desk holds crowd-control scrolls and potions. Mortemer’s cure recipe is among the office papers. Leave a 10-foot-wide approach to the desk and a 5-foot route around either end.
+
+**Encounter.** Murgol and his two living cave beetles guard the office. This is the Floor 1 boss fight for two 1st-level PCs. The Floor 1 fights, culminating here, are meant to give the party enough XP to reach level 2 before the Floor 2 gate encounter.
+
+#### Murgol, undead duergar ranger
+
+*Medium undead*
+
+| AC | HP | Speed |
+| --- | --- | --- |
+| 14 (natural armor) | 13 (2d8 + 4) | 25 ft. |
+
+| STR | DEX | CON | INT | WIS | CHA |
+| --- | --- | --- | --- | --- | --- |
+| 14 (+2) | 12 (+1) | 14 (+2) | 10 (+0) | 14 (+2) | 8 (−1) |
+
+- **Saving throws** Dex +3, Con +4
+- **Skills** Perception +4, Survival +4
+- **Damage resistances** Piercing and slashing from weapon attacks, including magical weapons
+- **Immunities** Poison damage and the poisoned condition
+- **Senses** Darkvision 120 ft., passive Perception 14
+- **Languages** Common, Dwarvish, Undercommon
+
+**Evasion.** When an effect allows Murgol to make a Dexterity or Constitution saving throw for half damage, he takes no damage on a success and full damage on a failure.
+
+**War Pick.** Melee weapon attack, +4 to hit, reach 5 ft., one target. Hit 1d6 + 1 piercing damage.
+
+**Boot Signal (bonus action).** One trained beetle within 30 feet that can hear Murgol can use its reaction to move up to half its speed, then shove one creature within 5 feet of it. On a failed DC 12 Strength save, the target is pushed 5 feet or knocked prone, Murgol’s choice. The shove deals no damage.
+
+**Two trained cave beetles.** Each is a Small beast with AC 12, 4 HP, walking and climbing speeds of 20 feet, and darkvision 60 feet. Each can use its action to shove a target within 5 feet using the same save as Boot Signal. The beetles’ shoves deal no damage.
+
+**GM tactics.** Murgol starts beside the desk. One beetle crowds the doorway and the other starts behind the projecting shelf. Murgol uses Boot Signal before his pick attack. Have the beetle topple a PC already within Murgol’s reach so he can swing with advantage, or push a PC into range if the beetle has the angle. If Murgol falls, both beetles try to flee.
 
 ### Mortemer’s remedies and poisons
 
@@ -141,7 +176,8 @@ If the party drops a *Fireball* into the press, the blast can scatter the skelet
 | **Ogre zombie lieutenant** | **57 HP (6d10 + 24).** The general’s tough lackey on Floor 2. At full health, he survives one 3rd-level *Fireball* even on a failed save. In death he still lumbers after his old commander and swings at anyone who gets close to him. |
 | **Rulstra, undead bugbear lieutenant** | Found the vault key and became a legend among the raiders. She ambushes intruders from high on the cell-block wall. |
 | **One-eyed Moragh, hobgoblin wight mage** | She served alongside the hobgoblin leader during the occupation. She still casts spells and keeps a cell on Floor 2. |
-| **Grandfather Death and his minions** | Mortemer’s shade and his followers are the main threat on Floor 1. In life, he made his hovel in the old root cellar on Floor 3. |
+| **Grandfather Death** | Mortemer studied death magic in the old root cellar on Floor 3. Locals still report seeing his shade. |
+| **Murgol and the Floor 1 undead** | Mortemer’s former companion now directs ordinary undead and is the main threat on Floor 1. He and his two cave beetles hold the [Gaoler’s office](#gaolers-office--floor-1). |
 | **The Spore Mother and her brood** | The Spore Mother holds the hidden transmat room on Floor 3 with her brood and creatures summoned through the rakshasa’s circles. |
 | **Undead survey team** | Lady Calder’s missing surveyor, the local guide, and the strongman they hired. |
 | **Fresh undead adventurers** | The adventurers Warden Avice hired after her sighting in Hob’s Forest. |
