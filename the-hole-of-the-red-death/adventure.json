@@ -41,7 +41,7 @@
         33,
         23
       ],
-      "ingress": "mortemers-belongings",
+      "ingress": "mine-tunnel",
       "tiles": [
         {
           "id": "property-store",
@@ -67,8 +67,8 @@
             3,
             2
           ],
-          "description": "Timber props and old rails lead back toward daylight.",
-          "gmNotes": "The surveyor entered through this mine. The party can retreat this way.",
+          "description": "Timber props and old rails lead back toward daylight. Ahead, the mine breaks through a wall of dressed stone.",
+          "gmNotes": "Start in the mine on this side of the breach. The surveyor entered through here. The party can retreat toward daylight.",
           "number": 2
         },
         {
@@ -278,7 +278,7 @@
             4
           ],
           "description": "Bare wooden shelves line the walls. A few splinters and the pale outlines of missing crates are all that’s left. A jagged breach in the east wall opens into the old mine.",
-          "gmNotes": "Start at the breach. The tunnel back through the mine stays open. The raiders took everything from the shelves.",
+          "gmNotes": "The breach leads back into the mine. The raiders took everything from the shelves.",
           "number": 17
         }
       ],
@@ -312,7 +312,7 @@
       "id": "delvers",
       "type": "party",
       "name": "The Delvers",
-      "tile": "mortemers-belongings",
+      "tile": "mine-tunnel",
       "description": "Two lanterns at the breach in the old mine."
     },
     {
