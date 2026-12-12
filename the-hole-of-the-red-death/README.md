@@ -108,6 +108,8 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 
 **The lieutenant’s ambush.** The raider waits high on a wall of the cell-block hall, just below the ceiling, held there by her spider-climb boots. Only characters watching the ceiling and the stone just below it notice her before she strikes. She prefers to wait until the party is already fighting, then drops from the wall onto a character below, spear first.
 
+**Floor 2 · Treasure.** The one-armed lieutenant carries most of the floor’s magical treasure. The cells contain stashes of mostly coins, gems, and mundane items.
+
 **Floor 3 · Corridor B.** The 12-foot-wide passage between the pumping station and the cistern is scrubbed clean to a height of eight feet. A skeletal arm drifts down the passage. The hand still clutches the vault key, and a big ruby ring of fire resistance sits on one finger. The old cube spreads to 12 feet wide, 12 feet long, and eight feet high, leaving 16 feet clear overhead. It sweeps back and forth along the corridor and stays on its route if the party backs away.
 
 ## Dunjon inhabitants
