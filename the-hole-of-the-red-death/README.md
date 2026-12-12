@@ -78,9 +78,9 @@ The Gaoler taught himself the dialect and kept notes in a journal as he decipher
 
 ### The Gaoler’s summoning chamber
 
-The Gaoler used a stripped chamber on Floor 3 to practice summoning rites in secret. He called up minor demons and bargained for lessons in archaic Infernal. He kept the lessons below the prison so his warders would never hear what he was studying.
+The Gaoler used a stripped chamber on Floor 3 to practice summoning rites in secret. He summoned minor devils and bargained with a bone devil for lessons in archaic Infernal. He kept the lessons below the prison so his warders would never hear what he was studying.
 
-A few of those demons still haunt the lower level. One of his tutors remains bound inside the chamber’s summoning circle. A slate beside the circle carries a line from the rakshasa’s scroll. Under it, the Gaoler wrote out how it sounded, with the same word crossed out and corrected three times. The tutor recognizes the Gaoler’s journal on sight.
+A few of the lesser devils still haunt the lower level. The bone devil that tutored the Gaoler is still bound inside the chamber’s summoning circle, centuries after the first lesson. A slate beside the circle carries a line from the rakshasa’s scroll. Under it, the Gaoler wrote out how it sounded, with the same word crossed out and corrected three times. The tutor recognizes the Gaoler’s journal on sight.
 
 ### The ruby ring
 
