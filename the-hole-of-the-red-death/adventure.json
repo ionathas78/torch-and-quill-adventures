@@ -55,7 +55,9 @@
           ],
           "description": "Warped property racks hold rusted buckles, tags, and scraps of cloth.",
           "gmNotes": "The red-marked zombie has been among the abandoned property racks.",
-          "number": 1
+          "number": 1,
+          "image": "./art/floor-1/property-store.webp",
+          "imageAlt": "Warped shelving and old property racks inside the gaol."
         },
         {
           "id": "mine-tunnel",
@@ -115,7 +117,9 @@
           ],
           "description": "Worn lines in the floor lead to an intake counter. A gated passage branches north.",
           "gmNotes": "The east passage leads to the property store and office. The west hall leads to the old entrance. The north route passes two gates.",
-          "number": 5
+          "number": 5,
+          "image": "./art/floor-1/central-intake.webp",
+          "imageAlt": "A worn intake counter and a barred passage in the prison intake hall."
         },
         {
           "id": "entrance-hall",
@@ -143,7 +147,9 @@
           ],
           "description": "A spill of earth and splintered stone fills the old entrance.",
           "gmNotes": "Sealed by the centuries-old cave-in. The mine breach is the usable route out.",
-          "number": 7
+          "number": 7,
+          "image": "./art/floor-1/buried-west-entrance.webp",
+          "imageAlt": "Earth and broken stone fill the ancient west entrance from floor to lintel."
         },
         {
           "id": "visitors-room",
@@ -173,7 +179,9 @@
           ],
           "description": "Iron pegs and a worn bench line a narrow room off the entrance hall.",
           "gmNotes": "This post watched the public approach.",
-          "number": 9
+          "number": 9,
+          "image": "./art/floor-1/entrance-guard-post.webp",
+          "imageAlt": "A bench and iron wall pegs in the cramped old guard post."
         },
         {
           "id": "south-gate",
@@ -250,7 +258,9 @@
           "number": 14,
           "links": [
             "wards-landing"
-          ]
+          ],
+          "image": "./art/features/warders-stairway.webp",
+          "imageAlt": "Uneven stone steps between worn prison walls."
         },
         {
           "id": "farm-stair",
@@ -264,7 +274,9 @@
           ],
           "description": "Worn steps climb toward the old farm.",
           "gmNotes": "The work stair leads up to the ruined farmhouse at Hob’s Close.",
-          "number": 15
+          "number": 15,
+          "image": "./art/features/warders-stairway.webp",
+          "imageAlt": "Uneven stone steps between worn prison walls."
         },
         {
           "id": "warders-east",
@@ -292,7 +304,9 @@
           ],
           "description": "Bare wooden shelves line the walls. A few splinters and the pale outlines of missing crates are all that’s left. A jagged breach in the east wall opens into the old mine.",
           "gmNotes": "The breach leads back into the mine. The raiders took everything from the shelves.",
-          "number": 17
+          "number": 17,
+          "image": "./art/floor-1/stripped-storeroom.webp",
+          "imageAlt": "Bare shelves line a storeroom with a jagged mine breach in the far wall."
         }
       ],
       "wanderingMonsters": {
@@ -346,7 +360,9 @@
           ],
           "description": "The stair from intake reaches a narrow stone landing. A hall runs north and a grated passage lies south.",
           "gmNotes": "The stair returns to Floor 1. North through the warders’ hall leads to the south passage and the yard gate. The gated side branch leads to three separate cells.",
-          "number": 18
+          "number": 18,
+          "image": "./art/features/warders-stairway.webp",
+          "imageAlt": "Uneven stone steps between worn prison walls."
         },
         {
           "id": "wards-hall",
@@ -374,7 +390,9 @@
           ],
           "description": "A scarred table and long benches stand by pegs and weapon racks.",
           "gmNotes": "The 40-by-30-foot room served meals, breaks, and changes of the watch.",
-          "number": 20
+          "number": 20,
+          "image": "./art/floor-2/duty-guardroom.webp",
+          "imageAlt": "Long benches and weapon racks around a scarred duty-room table."
         },
         {
           "id": "wards-gate",
@@ -466,7 +484,9 @@
           ],
           "description": "A long row of bars separates the yard from the cells along the north wall.",
           "gmNotes": "These cells open onto the yard. Many prisoners are still inside.",
-          "number": 26
+          "number": 26,
+          "image": "./art/floor-2/lower-cell-row.webp",
+          "imageAlt": "A row of barred cells with stone bunks, seen from the exercise yard."
         },
         {
           "id": "yard-lower-west",
@@ -480,7 +500,9 @@
           ],
           "description": "Old bunks and chain loops sit behind the lower bars along the west wall.",
           "gmNotes": "These cells open onto the yard. Keep the bulk of the horde in narration until it comes forward.",
-          "number": 27
+          "number": 27,
+          "image": "./art/floor-2/lower-cell-row.webp",
+          "imageAlt": "A row of barred cells with stone bunks, seen from the exercise yard."
         },
         {
           "id": "yard-lower-east",
@@ -497,7 +519,9 @@
           "links": [
             "moraghs-prison-cell"
           ],
-          "number": 28
+          "number": 28,
+          "image": "./art/floor-2/lower-cell-row.webp",
+          "imageAlt": "A row of barred cells with stone bunks, seen from the exercise yard."
         },
         {
           "id": "yard-upper-gallery",
@@ -541,7 +565,9 @@
           ],
           "description": "Long benches and scarred tables fill the old mess hall. A door leads into the kitchen.",
           "gmNotes": "The kitchen adjoins the mess hall on the south side.",
-          "number": 31
+          "number": 31,
+          "image": "./art/floor-2/wards-mess.webp",
+          "imageAlt": "Long tables and benches in the underground mess hall."
         },
         {
           "id": "wards-kitchen",
@@ -555,7 +581,9 @@
           ],
           "description": "A cold hearth faces a stone worktable. A scrap chute and a short service stair are set into the back of the room.",
           "gmNotes": "The chute drops into the Floor 3 waste pit. The service stair leads to the separate provisions cellar.",
-          "number": 32
+          "number": 32,
+          "image": "./art/floor-2/wards-kitchen.webp",
+          "imageAlt": "A cold hearth, a stone table, a dark scrap chute, and service steps."
         },
         {
           "id": "provisions-stair",
@@ -569,7 +597,9 @@
           ],
           "description": "A short service stair goes down into cooler air.",
           "gmNotes": "This descends to the separate provisions cellar. Continue from the GM key when exploring the cellar.",
-          "number": 33
+          "number": 33,
+          "image": "./art/features/warders-stairway.webp",
+          "imageAlt": "Uneven stone steps between worn prison walls."
         },
         {
           "id": "wards-shrine",
@@ -583,7 +613,9 @@
           ],
           "description": "A plain stone altar stands against the far wall.",
           "gmNotes": "A shrine for the general-population ward.",
-          "number": 34
+          "number": 34,
+          "image": "./art/floor-2/wards-shrine.webp",
+          "imageAlt": "A plain altar at the back of a small stone prison shrine."
         },
         {
           "id": "lower-wards-stair",
@@ -597,7 +629,9 @@
           ],
           "description": "A gate bars the stair down to the gaol’s lowest level.",
           "gmNotes": "This is the main descent to Floor 3. Continue from the GM key on that floor.",
-          "number": 35
+          "number": 35,
+          "image": "./art/features/warders-stairway.webp",
+          "imageAlt": "Uneven stone steps between worn prison walls."
         },
         {
           "id": "separate-ward-gate",
@@ -639,7 +673,9 @@
           ],
           "description": "A narrow cell holds a bare bunk and a barred door.",
           "gmNotes": "One of the three cells in the separate ward.",
-          "number": 38
+          "number": 38,
+          "image": "./art/floor-2/separate-cell.webp",
+          "imageAlt": "A bare bunk behind the iron bars of a separate prison cell."
         },
         {
           "id": "separate-cell-2",
@@ -653,7 +689,9 @@
           ],
           "description": "A narrow cell holds a bare bunk and a barred door.",
           "gmNotes": "One of the three cells in the separate ward.",
-          "number": 39
+          "number": 39,
+          "image": "./art/floor-2/separate-cell.webp",
+          "imageAlt": "A bare bunk behind the iron bars of a separate prison cell."
         },
         {
           "id": "separate-cell-3",
@@ -667,7 +705,9 @@
           ],
           "description": "A narrow cell holds a bare bunk and a barred door.",
           "gmNotes": "One of the three cells in the separate ward.",
-          "number": 40
+          "number": 40,
+          "image": "./art/floor-2/separate-cell.webp",
+          "imageAlt": "A bare bunk behind the iron bars of a separate prison cell."
         }
       ]
     }
@@ -679,7 +719,9 @@
       "type": "party",
       "name": "The Delvers",
       "tile": "mine-tunnel",
-      "description": "Two lanterns at the breach in the old mine."
+      "description": "Two lanterns at the breach in the old mine.",
+      "image": "./art/features/delvers.webp",
+      "imageAlt": "Two lanterns at rest on a patch of mine floor."
     },
     {
       "id": "murgol",
@@ -1023,7 +1065,9 @@
           "image": "./art/floor-2/cell-block-gate.webp",
           "imageAlt": "The general, ogre zombie, and Moragh come through the smoke at the cell-block gate."
         }
-      ]
+      ],
+      "image": "./art/features/smoke-scene-token.webp",
+      "imageAlt": "An iron gate set into old prison masonry."
     },
     {
       "id": "yard-wall-torch",
@@ -1032,7 +1076,9 @@
       "tile": "yard-approach",
       "description": "A torch burns in an iron bracket on the approach side of the gate.",
       "gmNotes": "Moragh can use this mundane flame for the fireworks option of Pyrotechnics.",
-      "fixed": true
+      "fixed": true,
+      "image": "./art/features/wall-torch.webp",
+      "imageAlt": "A lit torch in a wall-mounted iron bracket."
     },
     {
       "id": "moraghs-cell-stash",
@@ -1054,7 +1100,9 @@
       "description": "A dark chute opens beyond the old kitchen worktable.",
       "gmNotes": "The chute drops into the Floor 3 waste pit, where the Gaoler’s otyugh lives.",
       "fixed": true,
-      "discovery": "The chute falls away steeply into the dark."
+      "discovery": "The chute falls away steeply into the dark.",
+      "image": "./art/features/scrap-chute.webp",
+      "imageAlt": "The dark square mouth of a stone scrap chute."
     },
     {
       "id": "wards-shrine-altar",
@@ -1063,7 +1111,41 @@
       "tile": "wards-shrine",
       "description": "A low stone altar stands in the prison shrine.",
       "gmNotes": "The general-population ward’s shrine is otherwise unkeyed.",
-      "fixed": true
+      "fixed": true,
+      "image": "./art/features/stone-altar.webp",
+      "imageAlt": "A plain stone altar on two low supports."
+    },
+    {
+      "id": "egress-entrance-mine-tunnel",
+      "name": "Dungeon Entrance / Exit",
+      "type": "entrance",
+      "tile": "mine-tunnel",
+      "fixed": true,
+      "description": "The way in and out of the dungeon.",
+      "image": "./art/floor-1/mine-approach.webp",
+      "imageAlt": "Mine props and rails near the breakthrough into the gaol."
+    },
+    {
+      "id": "egress-stairway-warders-stair",
+      "name": "Stairway down",
+      "type": "stairway",
+      "tile": "warders-stair",
+      "fixed": true,
+      "icon": "↓",
+      "description": "Connects to Floor 2 · Prison Wards.",
+      "image": "./art/features/warders-stairway.webp",
+      "imageAlt": "Uneven stone steps between worn prison walls."
+    },
+    {
+      "id": "egress-stairway-wards-landing",
+      "name": "Stairway up",
+      "type": "stairway",
+      "tile": "wards-landing",
+      "fixed": true,
+      "icon": "↑",
+      "description": "Connects to Floor 1 · Prison Intake.",
+      "image": "./art/features/warders-stairway.webp",
+      "imageAlt": "Uneven stone steps between worn prison walls."
     }
   ],
   "connections": [
