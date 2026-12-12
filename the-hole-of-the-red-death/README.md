@@ -259,7 +259,7 @@ Mazmord and his four undead patrol the Kitchen, Mess Hall, and South Passage, th
 
 **Cinder Fan (1/day).** Each creature in a 10-foot cone makes a DC 12 Dexterity saving throw, taking 7 (2d6) fire damage on a failed save or half as much on a success.
 
-**Four patrol skeletons.** Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage.
+**Four patrol skeletons.** Medium undead. AC 13, HP 12 (2d8 + 3), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage.
 
 The skeletons close with intruders while Mazmord throws fire from behind the worktable. He uses Cinder Fan when he has a clear lane around his own patrol.
 

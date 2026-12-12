@@ -1164,8 +1164,8 @@
       "type": "monster",
       "tile": "wards-kitchen",
       "description": "A skeleton in prison rags stands by the worktable.",
-      "gmNotes": "Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts by the worktable.",
-      "maxHitPoints": 5,
+      "gmNotes": "Medium undead. AC 13, HP 12 (2d8 + 3), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts by the worktable.",
+      "maxHitPoints": 12,
       "image": "./art/monsters/prisoner-skeleton.webp",
       "imageAlt": "A skeleton in prison rags with a broken wrist chain."
     },
@@ -1175,8 +1175,8 @@
       "type": "monster",
       "tile": "wards-kitchen",
       "description": "A skeleton in prison rags stands at the hearth end of the worktable.",
-      "gmNotes": "Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts at the hearth end of the worktable.",
-      "maxHitPoints": 5,
+      "gmNotes": "Medium undead. AC 13, HP 12 (2d8 + 3), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts at the hearth end of the worktable.",
+      "maxHitPoints": 12,
       "image": "./art/monsters/prisoner-skeleton.webp",
       "imageAlt": "A skeleton in prison rags with a broken wrist chain."
     },
@@ -1186,8 +1186,8 @@
       "type": "monster",
       "tile": "wards-kitchen",
       "description": "A skeleton in prison rags stands at the scrap chute.",
-      "gmNotes": "Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts at the scrap chute. If the party catches the squad flat-footed, it joins at the start of round 2.",
-      "maxHitPoints": 5,
+      "gmNotes": "Medium undead. AC 13, HP 12 (2d8 + 3), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts at the scrap chute. If the party catches the squad flat-footed, it joins at the start of round 2.",
+      "maxHitPoints": 12,
       "image": "./art/monsters/prisoner-skeleton.webp",
       "imageAlt": "A skeleton in prison rags with a broken wrist chain."
     },
@@ -1197,8 +1197,8 @@
       "type": "monster",
       "tile": "wards-kitchen",
       "description": "A skeleton in prison rags stands at the service stair.",
-      "gmNotes": "Medium undead. AC 12, HP 5 (1d8 + 1), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts at the service stair. If the party catches the squad flat-footed, it joins at the start of round 2.",
-      "maxHitPoints": 5,
+      "gmNotes": "Medium undead. AC 13, HP 12 (2d8 + 3), Speed 25 ft. Shortsword: +3 to hit, reach 5 ft., one target. Hit 3 (1d6) piercing damage. It starts at the service stair. If the party catches the squad flat-footed, it joins at the start of round 2.",
+      "maxHitPoints": 12,
       "image": "./art/monsters/prisoner-skeleton.webp",
       "imageAlt": "A skeleton in prison rags with a broken wrist chain."
     }
