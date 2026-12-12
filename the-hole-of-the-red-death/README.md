@@ -55,7 +55,7 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 
 | Part | Floor | Who holds it | What the party can accomplish |
 | --- | --- | --- | --- |
-| I | 1 · Prison intake | Murgol and the undead blamed on Grandfather Death | Find Mortemer’s potion recipe in the Gaoler’s office and his poisons among his belongings on this floor. |
+| I | 1 · Prison intake | Murgol and the undead blamed on Grandfather Death | Find Moreden’s Cure and its recipe in the Gaoler’s desk, and Mortemer’s poisons among his belongings on this floor. |
 | II | 2 · Prison wards | The undead raiders and prisoners | Explore the wards, including the cell-block yard where the horde is concentrated. |
 | III | 3 · The rakshasa’s lair | The Gaoler and his strongest jailers. The Spore Mother holds the hidden transmat room. | Recover the Gaoler’s ritual to purge Calder’s Knoll. Destroy the Spore Mother to end the Red Death at its source. |
 
@@ -101,7 +101,11 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 
 ### Gaoler’s office · Floor 1
 
-**Layout.** The office is 30 by 25 feet, with the door near one corner. The gaoler’s 10-by-5-foot desk sits off-center toward the back, with space behind it. One tall bookshelf runs along the wall by the entrance. The other projects 5 feet from the opposite wall, leaving room for a beetle to hide behind it. A deep cabinet beside the desk holds crowd-control scrolls and potions. Mortemer’s cure recipe is among the office papers. Leave a 10-foot-wide approach to the desk and a 5-foot route around either end.
+**Layout.** The office is 30 by 25 feet, with the door near one corner. The gaoler’s 10-by-5-foot desk sits off-center toward the back, with space behind it. One tall bookshelf runs along the wall by the entrance. The other projects 5 feet from the opposite wall, leaving room for a beetle to hide behind it. A deep cabinet beside the desk holds crowd-control scrolls and potions. Leave a 10-foot-wide approach to the desk and a 5-foot route around either end.
+
+**Desk.** The desk holds a chipped inkpot, a stub of red sealing wax, a brass stamp for marking property receipts, loose twine, and a bone-handled penknife. In an upper drawer, two mismatched dice rattle around in a spare wool sock.
+
+**Locked bottom drawer.** The bottom drawer has a brass lock. Picking it takes a DC 13 Dexterity check with thieves’ tools. Inside, a felt-lined tray holds 11 stoppered vials of Moreden’s Cure. A folded sheet beneath the tray gives the recipe. Each vial cures one drinker of the Red Death.
 
 **Encounter.** Murgol and his two living cave beetles guard the office. This is the Floor 1 boss fight for two 1st-level PCs. The Floor 1 fights, culminating here, are meant to give the party enough XP to reach level 2 before the Floor 2 gate encounter.
 
@@ -154,7 +158,7 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 
 ### Mortemer’s remedies and poisons
 
-**Gaoler’s office, Floor 1.** Grandfather Death worked out the recipe for a simple magical potion. A dose kills the infection in one drinker and cures that person of the Red Death. The recipe is among the papers in the Gaoler’s office.
+**Gaoler’s office, Floor 1.** Grandfather Death worked out the recipe for the potion known as Moreden’s Cure. The locked bottom drawer of the gaoler’s desk holds the recipe and 11 doses.
 
 **Grandfather Death’s belongings, Floor 1.** Mortemer left poisons that can seriously injure the Spore Mother. They give the party a way to weaken her before or during the fight.
 
