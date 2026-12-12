@@ -303,6 +303,8 @@ If the party drops a *Fireball* into the press, the blast can scatter the skelet
 
 **One-eyed Moragh’s cell.** Moragh wears a patch over her glass eye. The hobgoblin mage persists as a wight and can still cast the spells she learned in life. She wanders the prison wards, confronting the occasional beast or thief that finds the old passage from Hob’s Close and makes it this far. She carries a wand and returns to the stash of scrolls and potions in her cell. She and Rulstra found the scrolls together. Several are beyond her reading, and most of the potions have no effect on her. She guards the whole stash out of habit. If asked why she keeps it, she has no answer.
 
+A handwritten sign in loopy Goblin script reads, “STAY OUT! Don’t touch my stuff.” Across the bottom, double-underlined, it says, “MAZMORD! This means YOU!!!”
+
 ![A stone bunk and a shelf of scrolls and bottles in Moragh’s cell.](./art/floor-2/moraghs-cell.webp)
 
 ![A close-up of the rolled scrolls and stoppered bottles on Moragh’s cell shelf.](./art/features/moraghs-stash.webp)
