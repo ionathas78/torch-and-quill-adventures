@@ -51,6 +51,20 @@ During the Age of Wheat, Dragan the Dirk stalked and murdered road wardens. One 
 
 Satine was generally remembered as a fair, if flighty, demigod, carefree and ambivalent toward men. Several stories also have her fighting to rescue her champions from mortal peril. People can know those stories and still disagree about whether she cursed the Gaol.
 
+## The three parts of the dunjon
+
+| Part | Floor | Who holds it | What the party can accomplish |
+| --- | --- | --- | --- |
+| I | 1 · Prison intake | Grandfather Death and his minions | Find Mortemer’s potion recipe in the Gaoler’s office and his poisons among his belongings on this floor. |
+| II | 2 · Prison wards | The undead raiders and prisoners | Explore the wards, including the cell-block yard where the horde is concentrated. |
+| III | 3 · The rakshasa’s lair | The Gaoler and his strongest jailers. The Spore Mother holds the hidden transmat room. | Recover the Gaoler’s ritual to purge Calder’s Knoll. Destroy the Spore Mother to end the Red Death at its source. |
+
+### Mortemer’s remedies and poisons
+
+**Gaoler’s office, Floor 1.** Grandfather Death worked out the recipe for a simple magical potion. A dose kills the infection in one drinker and cures that person of the Red Death. The recipe is among the papers in the Gaoler’s office.
+
+**Grandfather Death’s belongings, Floor 1.** Mortemer left poisons that can seriously injure the Spore Mother. They give the party a way to weaken her before or during the fight.
+
 ## Dunjon layout
 
 - **Floor 0 — Hob’s Close.** The overgrown ruins of the walled prison farm lie in the western forest. The old work stair in the ruined farmhouse descends to the north warders’ passage on Floor 1, and a produce chute leads down to the farm’s own root cellar on Floor 3.
@@ -69,6 +83,10 @@ A phantasm bears the weight of anyone who believes in it. For someone who disbel
 ### The transmat room
 
 The spores that established the mold on Floor 3 first came through the transmat. The dais is dead now. The ward around it still works. The stone just inside the ring is scorched with paw prints. Stepping onto the dais summons a coal-black hell hound that growls and puts itself between the intruder and the dais. It attacks anyone who presses forward and guards the room without pursuing beyond the phantasm. When the last intruder leaves, the hound vanishes and the ward resets.
+
+**The Spore Mother.** She is a boss in her own right. She gives the Red Death its magical strength and makes new outbreaks possible while she lives. Her brood protects her, and creatures summoned through the rakshasa’s old circles reinforce the brood. She uses elevated platforms as cover to cast spells and direct her minions. Destroying her ends the threat at its source. Mortemer’s potion treats individual cases, and the Gaoler’s ritual purges the spores already in town.
+
+**The platform device.** A stone lever beside the chamber entrance controls the raised platforms. A relief beside it shows the platforms both raised and flush with the floor. Pulling the lever lowers them and takes away the Spore Mother’s high ground and cover.
 
 ### The Gaoler’s scroll
 
@@ -101,7 +119,8 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 | **Lesser undead prisoners** | The general-population cells on Floor 2 hold roughly 100 ordinary skeletons with 10 HP each, along with about five undead lieutenants. |
 | **Undead hobgoblin leader** | The leader who took the name Hob’s Close as an omen and occupied the prison. |
 | **Undead hobgoblin mage** | She served alongside the hobgoblin leader during the occupation and remains in the dunjon as undead. |
-| **Mortemer’s minions** | Minions of Grandfather Death, the death druid who made his hovel in the old root cellar. |
+| **Grandfather Death and his minions** | Mortemer’s shade and his followers are the main threat on Floor 1. In life, he made his hovel in the old root cellar on Floor 3. |
+| **The Spore Mother and her brood** | The Spore Mother holds the hidden transmat room on Floor 3 with her brood and creatures summoned through the rakshasa’s circles. |
 | **Undead survey team** | Lady Calder’s missing surveyor, the local guide, and the strongman they hired. |
 | **Fresh undead adventurers** | The adventurers Warden Avice hired after her sighting in Hob’s Forest. |
 
