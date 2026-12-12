@@ -72,6 +72,10 @@ Reward a workable brace or a way to silence the bell as well. An iron spike or s
 - **Trapped warder skeleton.** Medium undead. AC 12, HP 10 (2d8 + 1), speed 25 ft. Rusted shortsword: +3 to hit, reach 5 ft., one target, 3 (1d6) piercing damage.
 - **Two carrion beetles.** Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
 
+| Warders’ crank | Barred overlook |
+| --- | --- |
+| ![A hand crank and portcullis chain, with an iron pin hanging alongside.](./art/features/warders-crank.webp) | ![Iron bars set into a deep stone sill above the distant prison yard.](./art/features/barred-overlook.webp) |
+
 ### Floor 1 standing encounters
 
 These are the two main fights on the approach to Murgol. Each begins with two enemies active. In the display, keep track of the reserves in the room notes so they wait for their cue before taking turns.
@@ -108,6 +112,12 @@ Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in
 **Mortemer’s pack.** Murgol brought Mortemer’s old pack here and set it on the floor beside the desk. Inside are stoppered vials of Mortemer’s poisons, which can seriously injure the Spore Mother.
 
 **Locked bottom drawer.** The bottom drawer has a brass lock. Picking it takes a DC 13 Dexterity (thieves’ tools) check. Inside, a felt-lined tray holds 11 stoppered vials of Moreden’s Cure. A folded sheet beneath the tray gives the recipe. Each vial cures one drinker of the Red Death.
+
+#### Office interaction portraits
+
+| Desk | Cabinet | Entrance bookshelf | Travel pack |
+| --- | --- | --- | --- |
+| ![A wooden writing table with a chair, an open knee space, and two drawers to one side.](./art/features/gaolers-desk.webp) | ![A closed oak cabinet with iron strap hinges and two ring pulls.](./art/features/office-cabinet.webp) | ![A narrow bookshelf crowded with bound volumes and rolled papers.](./art/features/office-bookshelf.webp) | ![A closed leather travel pack with patched straps and a buckled flap.](./art/features/mortemers-pack.webp) |
 
 **Encounter.** Murgol and his two living cave beetles guard the office. This is the Floor 1 boss fight for two 1st-level PCs. The Floor 1 fights, culminating here, are meant to give the party enough XP to reach level 2 before the Floor 2 gate encounter.
 
@@ -246,6 +256,8 @@ If the party drops a *Fireball* into the press, the blast can scatter the skelet
 **One-eyed Moragh’s cell.** Moragh wears a patch over her glass eye. The hobgoblin mage persists as a wight and can still cast the spells she learned in life. She wanders the prison wards, confronting the occasional beast or thief that finds the old passage from Hob’s Close and makes it this far. She carries a wand and returns to the stash of scrolls and potions in her cell. She and Rulstra found the scrolls together. Several are beyond her reading, and most of the potions have no effect on her. She guards the whole stash out of habit. If asked why she keeps it, she has no answer.
 
 ![A stone bunk and a shelf of scrolls and bottles in Moragh’s cell.](./art/floor-2/moraghs-cell.webp)
+
+![A close-up of the rolled scrolls and stoppered bottles on Moragh’s cell shelf.](./art/features/moraghs-stash.webp)
 
 **Floor 3 · Corridor B.** The 12-foot-wide passage between the pumping station and the cistern is scrubbed clean to a height of eight feet. A skeletal arm drifts down the passage. The hand still clutches the vault key, and a big ruby ring of fire resistance sits on one finger. The old cube spreads to 12 feet wide, 12 feet long, and eight feet high, leaving 16 feet clear overhead. It sweeps back and forth along the corridor and stays on its route if the party backs away.
 

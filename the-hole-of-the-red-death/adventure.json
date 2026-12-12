@@ -499,6 +499,85 @@
       "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.",
       "image": "./art/monsters/cave-beetle.webp",
       "imageAlt": "A broad, dark cave beetle with a ridged shell."
+    },
+    {
+      "id": "gaolers-desk",
+      "name": "Gaoler’s Desk",
+      "tile": "gaolers-office",
+      "description": "A broad writing desk with room to sit and a chair pulled back from it. An inkpot, sealing wax, brass stamp, twine, and penknife lie on top.",
+      "imageAlt": "A wooden writing table with a chair, an open knee space, and two drawers to one side.",
+      "gmNotes": "The bottom drawer has a brass lock. Picking it takes a DC 13 Dexterity (thieves’ tools) check. Inside, a felt-lined tray holds 11 stoppered vials of Moreden’s Cure. A folded sheet beneath the tray gives the recipe. Each vial cures one drinker of the Red Death.",
+      "investigation": [
+        {
+          "skill": "Dexterity (thieves’ tools)",
+          "difficulty": 13,
+          "finding": "In the bottom drawer, a felt-lined tray holds 11 vials of Moreden’s Cure. The recipe is folded beneath it."
+        }
+      ],
+      "discovery": "The upper drawer holds a spare wool sock with two mismatched dice. The lower drawer has a brass lock.",
+      "type": "feature",
+      "fixed": true,
+      "image": "./art/features/gaolers-desk.webp"
+    },
+    {
+      "id": "office-cabinet",
+      "name": "Office Cabinet",
+      "tile": "gaolers-office",
+      "description": "A deep oak cabinet with plain double doors and iron pulls.",
+      "imageAlt": "A closed oak cabinet with iron strap hinges and two ring pulls.",
+      "gmNotes": "Scrolls: 2 × Fireball, 1 × Stinking Cloud, 1 × Ice Knife, 1 × Catapult, and 1 × Snilloc’s Snowball Swarm. Potions: 1d6 + 2 Potions of Healing, 1d4 Potions of Greater Healing, and one each of Heroism, Hill Giant Strength, Climbing, and Water Breathing. Roll the healing quantities once when the cabinet is opened.",
+      "discovery": "The cabinet holds rolled spell scrolls and rows of stoppered potions.",
+      "type": "feature",
+      "fixed": true,
+      "image": "./art/features/office-cabinet.webp"
+    },
+    {
+      "id": "office-bookshelf",
+      "name": "Entrance Bookshelf",
+      "tile": "gaolers-office",
+      "description": "A tall shelf packed with records, manuals, and a few well-thumbed books.",
+      "imageAlt": "A narrow bookshelf crowded with bound volumes and rolled papers.",
+      "gmNotes": "The bookshelf by the entrance holds two primer grimoires. A Primer on Summoning Magic contains Find Familiar and Unseen Servant (1st-level conjuration). A Primer on Necromancy contains False Life and Ray of Sickness (1st-level necromancy).",
+      "discovery": "The bookshelf by the entrance holds two primer grimoires. A Primer on Summoning Magic contains Find Familiar and Unseen Servant (1st-level conjuration). A Primer on Necromancy contains False Life and Ray of Sickness (1st-level necromancy).",
+      "type": "feature",
+      "fixed": true,
+      "image": "./art/features/office-bookshelf.webp"
+    },
+    {
+      "id": "mortemers-pack",
+      "name": "Worn Travel Pack",
+      "tile": "gaolers-office",
+      "description": "A worn leather pack sits beside the desk. Someone has repaired its straps by hand.",
+      "imageAlt": "A closed leather travel pack with patched straps and a buckled flap.",
+      "gmNotes": "Murgol brought Mortemer’s old pack here and set it on the floor beside the desk. Inside are stoppered vials of Mortemer’s poisons, which can seriously injure the Spore Mother.",
+      "discovery": "Inside the pack are stoppered vials wrapped for travel.",
+      "type": "feature",
+      "fixed": true,
+      "image": "./art/features/mortemers-pack.webp"
+    },
+    {
+      "id": "warders-crank",
+      "name": "Warders’ Crank",
+      "tile": "north-gate",
+      "description": "A short iron crank draws on the portcullis chain. An iron service pin hangs beside the gate rail.",
+      "imageAlt": "A hand crank and portcullis chain, with an iron pin hanging alongside.",
+      "gmNotes": "The north gate starts open and the south gate starts shut. The middle crank raises the south gate as it lets the north gate drop. The drop rings the old warders’ bell and shuts off retreat until someone reverses the crank from inside the passage. The crank’s first quarter-turn takes the slack out of the chain, enough to slide the service pin through the two holes in the north track. With the pin in place, the north gate rests on it as the south gate rises, and the bell stays silent.",
+      "discovery": "A slight turn takes the slack out of the chain. The service pin fits the two holes in the north gate’s track.",
+      "type": "feature",
+      "fixed": true,
+      "image": "./art/features/warders-crank.webp"
+    },
+    {
+      "id": "barred-overlook",
+      "name": "Barred Overlook",
+      "tile": "overlook",
+      "description": "Heavy iron bars are seated deep in the stone sill over the exercise yard.",
+      "imageAlt": "Iron bars set into a deep stone sill above the distant prison yard.",
+      "gmNotes": "The sill is 20 feet above the yard. About twenty undead are visible. Most of the horde is still in the cells.",
+      "discovery": "Through the bars, you can make out about twenty undead in the yard. The deeper cells are hard to see from here.",
+      "type": "feature",
+      "fixed": true,
+      "image": "./art/features/barred-overlook.webp"
     }
   ]
 }
