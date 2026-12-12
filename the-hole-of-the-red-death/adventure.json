@@ -38,10 +38,10 @@
       "id": "prison-intake",
       "name": "Floor 1 · Prison Intake",
       "size": [
-        30,
+        33,
         23
       ],
-      "ingress": "property-store",
+      "ingress": "mortemers-belongings",
       "tiles": [
         {
           "id": "property-store",
@@ -53,8 +53,8 @@
             3,
             4
           ],
-          "description": "The mine breaks through a wall of dressed stone. Warped shelves hold rusted buckles, tags, and scraps of cloth.",
-          "gmNotes": "Start at the breach. The tunnel back through the mine stays open. The red-marked zombie has been among the abandoned property racks.",
+          "description": "Warped property racks hold rusted buckles, tags, and scraps of cloth.",
+          "gmNotes": "The red-marked zombie has been among the abandoned property racks.",
           "number": 1
         },
         {
@@ -62,10 +62,10 @@
           "name": "Old Silver Mine",
           "kind": "corridor",
           "bounds": [
-            19,
-            20,
-            2,
-            3
+            30,
+            6,
+            3,
+            2
           ],
           "description": "Timber props and old rails lead back toward daylight.",
           "gmNotes": "The surveyor entered through this mine. The party can retreat this way.",
@@ -179,8 +179,8 @@
             2,
             2
           ],
-          "description": "An iron portcullis stands open. A yellow pin hangs beside two holes through its track. Beyond the gate, a short crank juts from the stone.",
-          "gmNotes": "Warders’ interlock. The two portcullises run on the same chain. A catch holds the south gate open, and a yellow iron service pin hangs beside a pair of holes in its track. Through the raised south gate, the PCs can see a shorter crank in the space between the gates.\n\nThe south gate starts open and the north gate starts shut. The middle crank raises the north gate as it lets the south gate drop. The drop rings the old warders’ bell and shuts off retreat until someone reverses the crank from inside the passage. The crank’s first quarter-turn takes the slack out of the chain, enough to slide the service pin through the two holes in the south track. With the pin in place, the south gate rests on it as the north gate rises, and the bell stays silent.\n\nReward a workable brace or a way to silence the bell as well. An iron spike or similarly sturdy tool can replace the pin. Describe the chain going taut and the south gate beginning to lower before the party commits. If the bell rings, make one immediate Floor 1 wandering monster check. Resolve any result after the party reaches its chosen side of the gates. Adjudicate the gates from these notes before moving the party token through.",
+          "description": "A second portcullis bars the way. Its chain runs back to the first gate. A thin rod disappears into a bell-shaped housing above the passage. Something scrapes against the stone beyond the bars, then goes still.",
+          "gmNotes": "The middle crank opens this gate and lowers the north gate unless the north gate has been pinned or braced. The return crank on the intake side reverses the mechanism. Apply the bell check only when the north gate drops.\n\nThe lower bars also close off a shallow holding recess beside the far gatepost. When the south gate opens, it frees one skeleton in an old warder’s coat and two carrion beetles. The beetles come out low, one on either side of the gate, and the skeleton follows. PCs listening at the bars hear the scrape before they open it. If the north gate is still open, the party has a clear line of retreat toward the mine.",
           "number": 10
         },
         {
@@ -193,8 +193,8 @@
             2,
             2
           ],
-          "description": "A second portcullis bars the way. Its chain runs back to the first gate. A thin rod disappears into a bell-shaped housing above the passage. Something scrapes against the stone beyond the bars, then goes still.",
-          "gmNotes": "The middle crank opens this gate and lowers the south gate unless the south gate has been pinned or braced. The return crank on the warders’ side reverses the mechanism. Apply the bell check only when the south gate drops.\n\nThe lower bars also close off a shallow holding recess beside the far gatepost. When the north gate opens, it frees one skeleton in an old warder’s coat and two carrion beetles. The beetles come out low, one on either side of the gate, and the skeleton follows. PCs listening at the bars hear the scrape before they open it. If the south gate is still open, the party has a clear line of retreat into intake.",
+          "description": "An iron portcullis stands open. A yellow pin hangs beside two holes through its track. Beyond the gate, a short crank juts from the stone.",
+          "gmNotes": "Warders’ interlock. The two portcullises run on the same chain. A catch holds the north gate open, and a yellow iron service pin hangs beside a pair of holes in its track. Through the raised north gate, the PCs can see a shorter crank in the space between the gates.\n\nThe north gate starts open and the south gate starts shut. The middle crank raises the south gate as it lets the north gate drop. The drop rings the old warders’ bell and shuts off retreat until someone reverses the crank from inside the passage. The crank’s first quarter-turn takes the slack out of the chain, enough to slide the service pin through the two holes in the north track. With the pin in place, the north gate rests on it as the south gate rises, and the bell stays silent.\n\nReward a workable brace or a way to silence the bell as well. An iron spike or similarly sturdy tool can replace the pin. Describe the chain going taut and the north gate beginning to lower before the party commits. If the bell rings, make one immediate Floor 1 wandering monster check. Resolve any result after the party reaches its chosen side of the gates. Adjudicate the gates from these notes before moving the party token through.",
           "number": 11
         },
         {
@@ -263,8 +263,8 @@
             2,
             2
           ],
-          "description": "A short branch leads to an old storeroom.",
-          "gmNotes": "The raiders cleared out the storeroom beyond.",
+          "description": "A short branch links the storeroom to the warders’ passage.",
+          "gmNotes": "West leads toward the warders’ passage. East leads back to the stripped storeroom and mine breach.",
           "number": 16
         },
         {
@@ -277,8 +277,8 @@
             4,
             4
           ],
-          "description": "Bare wooden shelves line the walls. A few splinters and the pale outlines of missing crates are all that’s left.",
-          "gmNotes": "The raiders stripped this storeroom. There is nothing left on the shelves.",
+          "description": "Bare wooden shelves line the walls. A few splinters and the pale outlines of missing crates are all that’s left. A jagged breach in the east wall opens into the old mine.",
+          "gmNotes": "Start at the breach. The tunnel back through the mine stays open. The raiders took everything from the shelves.",
           "number": 17
         }
       ],
@@ -311,7 +311,7 @@
       "id": "delvers",
       "type": "party",
       "name": "The Delvers",
-      "tile": "property-store",
+      "tile": "mortemers-belongings",
       "description": "Two lanterns at the breach in the old mine."
     },
     {
@@ -430,7 +430,7 @@
       "id": "interlock-skeleton",
       "type": "monster",
       "name": "Trapped Warder Skeleton",
-      "tile": "north-gate",
+      "tile": "south-gate",
       "description": "A skeleton in an old warder’s coat steps out with a rusted shortsword.",
       "gmNotes": "Medium undead. AC 12, HP 10 (2d8 + 1), speed 25 ft. Rusted shortsword: +3 to hit, reach 5 ft., one target, 3 (1d6) piercing damage."
     },
@@ -438,7 +438,7 @@
       "id": "interlock-beetle-left",
       "type": "monster",
       "name": "Trapped Carrion Beetle (left)",
-      "tile": "north-gate",
+      "tile": "south-gate",
       "description": "A carrion beetle scuttles out of the holding recess.",
       "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
@@ -446,7 +446,7 @@
       "id": "interlock-beetle-right",
       "type": "monster",
       "name": "Trapped Carrion Beetle (right)",
-      "tile": "north-gate",
+      "tile": "south-gate",
       "description": "A carrion beetle scuttles out of the holding recess.",
       "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     }
