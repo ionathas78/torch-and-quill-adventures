@@ -287,19 +287,19 @@
         "table": [
           {
             "name": "1 local undead",
-            "description": "An undead villager or traveler. AC 10, HP 1d10 + 1 (6), speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 (2) slashing or bludgeoning."
+            "description": "An undead villager or traveler. AC 10, HP 6 (1d10 + 1), speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 2 (1d4) slashing or bludgeoning."
           },
           {
             "name": "2 local undead",
-            "description": "Two undead villagers or travelers. Each: AC 10, HP 1d10 − 1 (4), minimum 1 if rolled, speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 (2) slashing or bludgeoning."
+            "description": "Two undead villagers or travelers. Each: AC 10, HP 4 (1d10 − 1), minimum 1 if rolled, speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 2 (1d4) slashing or bludgeoning."
           },
           {
             "name": "1 giant stag beetle",
-            "description": "A stag beetle with jaws like antlers roots along the wall. AC 13, HP 3d6 (10), speed 20 ft., climb 20 ft. Mandibles: +3 to hit, reach 5 ft., 1d6 (3) piercing."
+            "description": "A stag beetle with jaws like antlers roots along the wall. AC 13, HP 10 (3d6), speed 20 ft., climb 20 ft. Mandibles: +3 to hit, reach 5 ft., 3 (1d6) piercing."
           },
           {
             "name": "1 cave moth",
-            "description": "A giant flying insect with dusty gray wings flutters toward the nearest light. AC 12, HP 1d6 + 1 (4), speed 5 ft., fly 30 ft. Bite: +2 to hit, reach 5 ft., 1 piercing."
+            "description": "A giant flying insect with dusty gray wings flutters toward the nearest light. AC 12, HP 4 (1d6 + 1), speed 5 ft., fly 30 ft. Bite: +2 to hit, reach 5 ft., 1 piercing."
           }
         ]
       }
@@ -320,7 +320,7 @@
       "name": "Murgol",
       "tile": "gaolers-office",
       "description": "A deep dwarf beside the desk levels a war pick.",
-      "gmNotes": "Medium undead. AC 14 (natural armor), HP 2d8 + 4 (13), speed 25 ft. STR 14, DEX 12, CON 14, INT 10, WIS 14, CHA 8.\n- Saving throws Dex +3, Con +4\n- Skills Perception +4, Survival +4\n- Damage resistances Piercing and slashing from weapon attacks, including magical weapons\n- Immunities Poison damage and the poisoned condition\n- Senses Darkvision 120 ft., passive Perception 14\n- Languages Common, Dwarvish, Undercommon\nEvasion. When an effect allows Murgol to make a Dexterity or Constitution saving throw for half damage, he takes no damage on a success and full damage on a failure.\nWar Pick. Melee weapon attack, +4 to hit, reach 5 ft., one target. Hit 1d6 + 1 (4) piercing damage.\nBoot Signal (bonus action). One trained beetle within 30 feet that can hear Murgol can use its reaction to move up to half its speed, then shove one creature within 5 feet of it. On a failed DC 12 Strength save, the target is pushed 5 feet or knocked prone, Murgol’s choice. The shove deals no damage."
+      "gmNotes": "Medium undead. AC 14 (natural armor), HP 13 (2d8 + 4), speed 25 ft. STR 14, DEX 12, CON 14, INT 10, WIS 14, CHA 8.\n- Saving throws Dex +3, Con +4\n- Skills Perception +4, Survival +4\n- Damage resistances Piercing and slashing from weapon attacks, including magical weapons\n- Immunities Poison damage and the poisoned condition\n- Senses Darkvision 120 ft., passive Perception 14\n- Languages Common, Dwarvish, Undercommon\nEvasion. When an effect allows Murgol to make a Dexterity or Constitution saving throw for half damage, he takes no damage on a success and full damage on a failure.\nWar Pick. Melee weapon attack, +4 to hit, reach 5 ft., one target. Hit 4 (1d6 + 1) piercing damage.\nBoot Signal (bonus action). One trained beetle within 30 feet that can hear Murgol can use its reaction to move up to half its speed, then shove one creature within 5 feet of it. On a failed DC 12 Strength save, the target is pushed 5 feet or knocked prone, Murgol’s choice. The shove deals no damage."
     },
     {
       "id": "door-beetle",
@@ -328,7 +328,7 @@
       "name": "Cave Beetle at the Door",
       "tile": "gaolers-office",
       "description": "A broad cave beetle crowds the doorway.",
-      "gmNotes": "Small beast. AC 12, HP 1d6 + 1 (4). Speed 20 ft., climb 20 ft., darkvision 60 ft. Shove (action): one target within 5 ft. makes a DC 12 Strength save or is pushed 5 ft. or knocked prone, no damage. Boot Signal lets it use its reaction to move up to 10 ft., then shove."
+      "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1). Speed 20 ft., climb 20 ft., darkvision 60 ft. Shove (action): one target within 5 ft. makes a DC 12 Strength save or is pushed 5 ft. or knocked prone, no damage. Boot Signal lets it use its reaction to move up to 10 ft., then shove."
     },
     {
       "id": "shelf-beetle",
@@ -336,7 +336,7 @@
       "name": "Cave Beetle Behind the Shelf",
       "tile": "gaolers-office",
       "description": "A second cave beetle clicks against the stone.",
-      "gmNotes": "Small beast. AC 12, HP 1d6 + 1 (4). Speed 20 ft., climb 20 ft., darkvision 60 ft. Shove (action): one target within 5 ft. makes a DC 12 Strength save or is pushed 5 ft. or knocked prone, no damage. Boot Signal lets it use its reaction to move up to 10 ft., then shove. It starts behind the projecting bookcase. Reveal it in narration when spotted or when it moves."
+      "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1). Speed 20 ft., climb 20 ft., darkvision 60 ft. Shove (action): one target within 5 ft. makes a DC 12 Strength save or is pushed 5 ft. or knocked prone, no damage. Boot Signal lets it use its reaction to move up to 10 ft., then shove. It starts behind the projecting bookcase. Reveal it in narration when spotted or when it moves."
     },
     {
       "id": "red-zombie",
@@ -360,7 +360,7 @@
       "name": "Undead Villager",
       "tile": "visitors-room",
       "description": "A slumped figure in a flour-stained apron with red fingertips.",
-      "gmNotes": "Medium undead. AC 10, HP 2d8 + 3 (12), speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 1d4 (2) slashing."
+      "gmNotes": "Medium undead. AC 10, HP 12 (2d8 + 3), speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 2 (1d4) slashing."
     },
     {
       "id": "receiving-beetle",
@@ -368,7 +368,7 @@
       "name": "Carrion Beetle",
       "tile": "visitors-room",
       "description": "A dark beetle rooting through a spilled basket.",
-      "gmNotes": "Small beast. AC 12, HP 1d6 + 1 (4), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
     {
       "id": "undead-traveler",
@@ -376,7 +376,7 @@
       "name": "Undead Traveler",
       "tile": "overlook",
       "description": "A figure in a dusty road cloak with one hand on the bars.",
-      "gmNotes": "Medium undead. AC 10, HP 2d8 + 3 (12), speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 (2) bludgeoning."
+      "gmNotes": "Medium undead. AC 10, HP 12 (2d8 + 3), speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 2 (1d4) bludgeoning."
     },
     {
       "id": "overlook-centipede",
@@ -384,7 +384,7 @@
       "name": "Cave Centipede",
       "tile": "overlook",
       "description": "A long, pale centipede skitters along the iron pegs.",
-      "gmNotes": "Small beast. AC 11, HP 1d6 + 1 (4), speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 11, HP 4 (1d6 + 1), speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
     {
       "id": "receiving-beetle-2",
@@ -392,7 +392,7 @@
       "name": "Carrion Beetle Under the Bench",
       "tile": "visitors-room",
       "description": "A second carrion beetle tucks itself under the far end of the bench.",
-      "gmNotes": "Small beast. AC 12, HP 1d6 + 1 (4), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
     {
       "id": "undead-traveler-2",
@@ -400,7 +400,7 @@
       "name": "Undead Traveler by the Bedroll",
       "tile": "overlook",
       "description": "A second traveler slumps beside the bedroll, still wearing a mud-caked traveling cloak.",
-      "gmNotes": "Medium undead. AC 10, HP 2d8 + 3 (12), speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 (2) bludgeoning."
+      "gmNotes": "Medium undead. AC 10, HP 12 (2d8 + 3), speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 2 (1d4) bludgeoning."
     },
     {
       "id": "receiving-beetle-3",
@@ -408,7 +408,7 @@
       "name": "Carrion Beetle in the Wall Gap",
       "tile": "visitors-room",
       "description": "A carrion beetle scrapes out of the gap behind the bench.",
-      "gmNotes": "Small beast. AC 12, HP 1d6 + 1 (4), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
     {
       "id": "receiving-beetle-4",
@@ -416,7 +416,7 @@
       "name": "Second Carrion Beetle in the Wall Gap",
       "tile": "visitors-room",
       "description": "Another carrion beetle follows it out of the gap.",
-      "gmNotes": "Small beast. AC 12, HP 1d6 + 1 (4), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
     {
       "id": "overlook-centipede-2",
@@ -424,7 +424,7 @@
       "name": "Cave Centipede in the Bedroll",
       "tile": "overlook",
       "description": "A pale centipede spills from the dropped bedroll.",
-      "gmNotes": "Small beast. AC 11, HP 1d6 + 1 (4), speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 11, HP 4 (1d6 + 1), speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
     {
       "id": "overlook-centipede-3",
@@ -432,7 +432,7 @@
       "name": "Second Cave Centipede in the Bedroll",
       "tile": "overlook",
       "description": "A second pale centipede wriggles out of the bedding.",
-      "gmNotes": "Small beast. AC 11, HP 1d6 + 1 (4), speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 11, HP 4 (1d6 + 1), speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     }
   ]
 }
