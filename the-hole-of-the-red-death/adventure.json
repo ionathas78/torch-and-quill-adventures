@@ -152,7 +152,7 @@
             4
           ],
           "description": "Stone benches face a bare space where a writing table once stood. A figure in a flour-stained apron sits hunched on a bench. A dark beetle noses through a spilled basket at their feet.",
-          "gmNotes": "The Gaoler received patrons and petitioners here.\n\nThe undead villager came from Calder’s Knoll. Their fingertips are visibly red. The beetle stays with the spilled basket until someone approaches. The villager gets up and reaches for anyone who comes near the bench. The second beetle scrambles out from the far end of the bench when the fight starts.",
+          "gmNotes": "The Gaoler received patrons and petitioners here.\n\nThe undead villager came from Calder’s Knoll. Their fingertips are visibly red. Start with the villager braced against the bench and the basket beetle at their feet. A second beetle waits beneath the far end of the bench. Two more scrape inside a gap behind the bench. Bring in the beetle under the bench first, then the two in the gap, one per round.\n\nAt the start of round 2 and each later round, bring in the next reserve if fewer than three enemies are still in play. Each reserve acts on its normal initiative after it joins. If the PCs drop every active foe, keep initiative and bring in the next reserve at the start of the next round. Players who spot or engage a reserve early can bring it into the fight.",
           "number": 8
         },
         {
@@ -222,7 +222,7 @@
             4
           ],
           "description": "A broad barred window in the north wall overlooks the exercise yard below. A figure in a road cloak leans against the barred window. A centipede’s legs rattle against the iron pegs above a dropped bedroll.",
-          "gmNotes": "The sill is 20 feet above the yard. About twenty undead are in sight. Most of the horde is still in the cells. The window is an overlook, with no map connection into the yard.\n\nThe undead traveler still has a bedroll, a broken walking stick, and road dust on their boots. They show no visible signs of the Red Death. They turn when someone steps toward the window. The centipede comes down from the pegs if disturbed. A second undead traveler rises beside the bedroll when the fight starts. The traveler grips the broken walking stick and shows no visible red marks.",
+          "gmNotes": "The sill is 20 feet above the yard. About twenty undead are in sight. Most of the horde is still in the cells. The window is an overlook, with no map connection into the yard.\n\nThe undead traveler still has a bedroll, a broken walking stick, and road dust on their boots. They show no visible signs of the Red Death. Start with the traveler at the window and the centipede on the iron pegs. The second traveler lies beside the bedroll, with a broken walking stick within reach. Two more centipedes stir inside the rolled bedding. Bring in the second traveler first, then the two centipedes, one per round. Neither traveler shows visible red marks.\n\nAt the start of round 2 and each later round, bring in the next reserve if fewer than three enemies are still in play. Each reserve acts on its normal initiative after it joins. If the PCs drop every active foe, keep initiative and bring in the next reserve at the start of the next round. Players who spot or engage a reserve early can bring it into the fight.",
           "number": 13
         },
         {
@@ -339,7 +339,7 @@
       "name": "Undead Villager",
       "tile": "visitors-room",
       "description": "A slumped figure in a flour-stained apron with red fingertips.",
-      "gmNotes": "Medium undead. AC 10, HP 10, speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 1d4 slashing."
+      "gmNotes": "Medium undead. AC 10, HP 12, speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 1d4 slashing."
     },
     {
       "id": "receiving-beetle",
@@ -347,7 +347,7 @@
       "name": "Carrion Beetle",
       "tile": "visitors-room",
       "description": "A dark beetle rooting through a spilled basket.",
-      "gmNotes": "Small beast. AC 12, HP 9, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 12, HP 4, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
     {
       "id": "undead-traveler",
@@ -355,7 +355,7 @@
       "name": "Undead Traveler",
       "tile": "overlook",
       "description": "A figure in a dusty road cloak with one hand on the bars.",
-      "gmNotes": "Medium undead. AC 10, HP 10, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning."
+      "gmNotes": "Medium undead. AC 10, HP 12, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning."
     },
     {
       "id": "overlook-centipede",
@@ -363,7 +363,7 @@
       "name": "Cave Centipede",
       "tile": "overlook",
       "description": "A long, pale centipede skitters along the iron pegs.",
-      "gmNotes": "Small beast. AC 11, HP 8, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 11, HP 4, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
     {
       "id": "receiving-beetle-2",
@@ -371,7 +371,7 @@
       "name": "Carrion Beetle Under the Bench",
       "tile": "visitors-room",
       "description": "A second carrion beetle tucks itself under the far end of the bench.",
-      "gmNotes": "Small beast. AC 12, HP 9, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+      "gmNotes": "Small beast. AC 12, HP 4, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     },
     {
       "id": "undead-traveler-2",
@@ -379,7 +379,39 @@
       "name": "Undead Traveler by the Bedroll",
       "tile": "overlook",
       "description": "A second traveler slumps beside the bedroll, still wearing a mud-caked traveling cloak.",
-      "gmNotes": "Medium undead. AC 10, HP 10, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning."
+      "gmNotes": "Medium undead. AC 10, HP 12, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning."
+    },
+    {
+      "id": "receiving-beetle-3",
+      "type": "monster",
+      "name": "Carrion Beetle in the Wall Gap",
+      "tile": "visitors-room",
+      "description": "A carrion beetle scrapes out of the gap behind the bench.",
+      "gmNotes": "Small beast. AC 12, HP 4, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+    },
+    {
+      "id": "receiving-beetle-4",
+      "type": "monster",
+      "name": "Second Carrion Beetle in the Wall Gap",
+      "tile": "visitors-room",
+      "description": "Another carrion beetle follows it out of the gap.",
+      "gmNotes": "Small beast. AC 12, HP 4, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+    },
+    {
+      "id": "overlook-centipede-2",
+      "type": "monster",
+      "name": "Cave Centipede in the Bedroll",
+      "tile": "overlook",
+      "description": "A pale centipede spills from the dropped bedroll.",
+      "gmNotes": "Small beast. AC 11, HP 4, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
+    },
+    {
+      "id": "overlook-centipede-3",
+      "type": "monster",
+      "name": "Second Cave Centipede in the Bedroll",
+      "tile": "overlook",
+      "description": "A second pale centipede wriggles out of the bedding.",
+      "gmNotes": "Small beast. AC 11, HP 4, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing."
     }
   ]
 }

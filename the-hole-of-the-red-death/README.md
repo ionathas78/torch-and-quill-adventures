@@ -61,19 +61,19 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 
 ### Floor 1 standing encounters
 
-The receiving room and overlook are the main fights on the approach to Murgol. Run all three creatures in each room from the first round.
+These are the two main fights on the approach to Murgol. Each begins with two enemies active. In the display, keep track of the reserves in the room notes so they wait for their cue before taking turns.
 
-**Visitors’ Receiving Room.** A figure in a flour-stained apron sits hunched on a bench. A dark beetle noses through a spilled basket at their feet. The undead villager came from Calder’s Knoll. Their fingertips are visibly red. The beetle stays with the spilled basket until someone approaches. The villager gets up and reaches for anyone who comes near the bench. The second beetle scrambles out from the far end of the bench when the fight starts.
+**Reinforcements.** At the start of round 2 and each later round, bring in the next reserve if fewer than three enemies are still in play. Each reserve acts on its normal initiative after it joins. If the PCs drop every active foe, keep initiative and bring in the next reserve at the start of the next round. Players who spot or engage a reserve early can bring it into the fight.
 
-- **Undead Villager.** Medium undead. AC 10, HP 10, speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 1d4 slashing.
-- **Carrion Beetle.** Small beast. AC 12, HP 9, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
-- **Second Carrion Beetle.** Same statistics. Starts beneath the far end of the bench.
+**Visitors’ Receiving Room.** A villager in a flour-stained apron has red fingertips. A dark beetle roots in a spilled basket. Start with the villager braced against the bench and the basket beetle at their feet. A second beetle waits beneath the far end of the bench. Two more scrape inside a gap behind the bench. Bring in the beetle under the bench first, then the two in the gap, one per round.
 
-**Guardroom and Overlook.** A figure in a road cloak leans against the barred window. A centipede’s legs rattle against the iron pegs above a dropped bedroll. The undead traveler still has a bedroll, a broken walking stick, and road dust on their boots. They show no visible signs of the Red Death. They turn when someone steps toward the window. The centipede comes down from the pegs if disturbed. A second undead traveler rises beside the bedroll when the fight starts. The traveler grips the broken walking stick and shows no visible red marks.
+- **Undead villager (brute).** Medium undead. AC 10, HP 12, speed 20 ft. Claw: +2 to hit, reach 5 ft., one target, 1d4 slashing.
+- **Four carrion beetles (minions).** Small beast. AC 12, HP 4, speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
 
-- **Undead Traveler.** Medium undead. AC 10, HP 10, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning.
-- **Cave Centipede.** Small beast. AC 11, HP 8, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
-- **Second Undead Traveler.** Same statistics. Starts next to the bedroll with a broken walking stick.
+**Guardroom and Overlook.** The travelers wear road cloaks and still carry their gear. Neither shows visible signs of the Red Death. Start with the traveler at the window and the centipede on the iron pegs. The second traveler lies beside the bedroll, with a broken walking stick within reach. Two more centipedes stir inside the rolled bedding. Bring in the second traveler first, then the two centipedes, one per round.
+
+- **Two undead travelers (brutes).** Medium undead. AC 10, HP 12, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning.
+- **Three cave centipedes (minions).** Small beast. AC 11, HP 4, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
 
 ### Gaoler’s office · Floor 1
 
