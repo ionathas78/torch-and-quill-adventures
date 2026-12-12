@@ -78,7 +78,7 @@ The Gaoler taught himself the dialect and kept notes in a journal as he decipher
 
 ### The Gaoler’s summoning chamber
 
-The Gaoler used a stripped chamber on Floor 3 to practice summoning rites in secret. He summoned minor devils and bargained with a bone devil for lessons in archaic Infernal. He kept the lessons below the prison so his warders would never hear what he was studying.
+The Gaoler turned one of the rakshasa’s out-of-the-way stripped chambers on Floor 3 into a private summoning chamber. Its door is locked. The Gaoler carries the only key. He summoned minor devils and bargained with a bone devil for lessons in archaic Infernal. He kept the lessons below the prison so his warders would never hear what he was studying.
 
 A few of the lesser devils still haunt the lower level. The bone devil that tutored the Gaoler is still bound inside the chamber’s summoning circle, centuries after the first lesson. A slate beside the circle carries a line from the rakshasa’s scroll. Under it, the Gaoler wrote out how it sounded, with the same word crossed out and corrected three times. The tutor recognizes the Gaoler’s journal on sight.
 
@@ -94,7 +94,7 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 
 | Inhabitant | Origin |
 | --- | --- |
-| **The Gaoler** | Ancient undead. The gaoler who refused Satine in the local legend. He carries [the rakshasa’s ritual scroll and his translation journal](#the-gaolers-scroll). |
+| **The Gaoler** | Ancient undead. The gaoler who refused Satine in the local legend. He carries [the rakshasa’s ritual scroll and his translation journal](#the-gaolers-scroll), along with the only key to [his summoning chamber](#the-gaolers-summoning-chamber). |
 | **The Gaoler’s otyugh** | Lives in the Floor 3 waste pit. The Gaoler keeps it fed, and it takes unfamiliar footsteps for a sign that supper is coming. It can speak into a visitor’s mind. |
 | **The Dirk** | Ancient undead prisoner. In life he was Dragan the Dirk, the killer of road wardens. |
 | **Lesser undead guards** | Remnants of the original prison staff. |
