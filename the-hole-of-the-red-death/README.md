@@ -76,6 +76,12 @@ The rakshasa mystic worked enchantments on the spores that came through the tran
 
 The Gaoler taught himself the dialect and kept notes in a journal as he deciphered the scroll. Understanding the ritual took years of studying necromancy. He finally grasped enough to work the magic after his death, when it was too late to save himself. He carries the original Infernal scroll and his journal of translation notes.
 
+### The Gaoler’s summoning chamber
+
+The Gaoler used a stripped chamber on Floor 3 to practice summoning rites in secret. He called up minor demons and bargained for lessons in archaic Infernal. He kept the lessons below the prison so his warders would never hear what he was studying.
+
+A few of those demons still haunt the lower level. One of his tutors remains bound inside the chamber’s summoning circle. A slate beside the circle carries a line from the rakshasa’s scroll. Under it, the Gaoler wrote out how it sounded, with the same word crossed out and corrected three times. The tutor recognizes the Gaoler’s journal on sight.
+
 ### The ruby ring
 
 **Floor 2 · Cell-block yard.** One of the skeletal lieutenants is a former raider who lost an arm to the gelatinous cube. He still wears several recognizable magic items. When the party later spots the severed arm and its ruby ring, they can tell the ring is magical too.
