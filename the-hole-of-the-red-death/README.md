@@ -133,7 +133,9 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 
 ### The general’s defensive maneuver
 
-The undead general is immune to flanking. Once per encounter, after an enemy rolls an attack against him and before the hit or miss is resolved, he can spend his reaction to impose disadvantage on that attack. For a straight roll, the attacker rolls one more d20 and uses the lower of the two.
+The undead general is immune to flanking. Twice per encounter, after an enemy rolls an attack against him and before the hit or miss is resolved, he can spend his reaction to impose disadvantage on that attack. For a straight roll, the attacker rolls one more d20 and uses the lower of the two.
+
+Keep the number of uses to yourself. Describe each parry as a flash of the general’s old skill. Once both uses are spent, he relies on his ordinary attacks.
 
 ## Why are you in town?
 
