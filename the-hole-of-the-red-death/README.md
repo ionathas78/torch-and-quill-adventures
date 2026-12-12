@@ -102,6 +102,14 @@ A few of the lesser devils still haunt the lower level. The bone devil that tuto
 
 The devil has a courtly voice and dry skin stretched taut over its bones. It was an exacting tutor who made the Gaoler repeat a single syllable until he got it right. The Gaoler understood a teacher who treated a misplaced vowel as a breach of discipline. When the devil hears anyone attempt archaic Infernal, it taps a claw against the stone. “Again. The vowel is longer.”
 
+### The rush at the cell-block gate
+
+When the dead rush the south gate on Floor 2, skeletons pour out of cells on both tiers. There are far more than the party could see from the overlook. The general’s pet ogre zombie lumbers forward with them.
+
+If the party drops a *Fireball* into the press, the blast can scatter the skeletons at the gate like chaff. At full health the ogre is still standing after one blast. As the smoke thins, the undead general, his ogre, and One-eyed Moragh advance through it to face the party.
+
+Rulstra waits high on the cell-block wall. The commotion gives her a chance to drop into the fight spear first.
+
 ### The ruby ring and the vault key
 
 **Floor 2 · Cell-block yard.** Rulstra, one of the skeletal lieutenants, is an undead bugbear. She wears spider-climb boots and a ring of protection +1 on the hand she still has. She fights with a spear +1. When an attack misses her, the ring flashes. In life, she found the rakshasa’s vault key, which an illusion concealed in a recess behind a painted panel. The Gaoler searched for it in vain. She opened the vault and took enough magic gear to become a legend among the raiders. The cube took her arm while she was carrying the key. The Red Death claimed her soon after.
