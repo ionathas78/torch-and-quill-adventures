@@ -59,6 +59,14 @@ Satine was generally remembered as a fair, if flighty, demigod, carefree and amb
 | II | 2 · Prison wards | The undead raiders and prisoners | Explore the wards, including the cell-block yard where the horde is concentrated. |
 | III | 3 · The rakshasa’s lair | The Gaoler and his strongest jailers. The Spore Mother holds the hidden transmat room. | Recover the Gaoler’s ritual to purge Calder’s Knoll. Destroy the Spore Mother to end the Red Death at its source. |
 
+### Floor 1 puzzle · The warders’ interlock
+
+The two portcullises run on the same chain. A catch holds the south gate open, and a yellow iron service pin hangs beside a pair of holes in its track. Through the raised south gate, the PCs can see a shorter crank in the space between the gates.
+
+The south gate starts open and the north gate starts shut. The middle crank raises the north gate as it lets the south gate drop. The drop rings the old warders’ bell and shuts off retreat until someone reverses the crank from inside the passage. The crank’s first quarter-turn takes the slack out of the chain, enough to slide the service pin through the two holes in the south track. With the pin in place, the south gate rests on it as the north gate rises, and the bell stays silent.
+
+Reward a workable brace or a way to silence the bell as well. An iron spike or similarly sturdy tool can replace the pin. Describe the chain going taut and the south gate beginning to lower before the party commits. If the bell rings, make one immediate Floor 1 wandering monster check. Resolve any result after the party reaches its chosen side of the gates. There is a matching return crank on the warders’ side. The GM handles the gate state in play.
+
 ### Floor 1 standing encounters
 
 These are the two main fights on the approach to Murgol. Each begins with two enemies active. In the display, keep track of the reserves in the room notes so they wait for their cue before taking turns.
