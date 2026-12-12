@@ -75,6 +75,17 @@ These are the two main fights on the approach to Murgol. Each begins with two en
 - **Two undead travelers (brutes).** Medium undead. AC 10, HP 12, speed 20 ft. Club: +2 to hit, reach 5 ft., one target, 1d4 bludgeoning.
 - **Three cave centipedes (minions).** Small beast. AC 11, HP 4, speed 25 ft., climb 25 ft. Bite: +2 to hit, reach 5 ft., one target, 1 piercing.
 
+### Floor 1 wandering monsters
+
+Check once every two exploration turns. An encounter occurs on a 1 on d6 (17% in the display). On a hit, roll d4 for the entry. Use the listed HP or roll the expression where given. Some wandering undead show red fingertips and some do not. Run wandering encounters between the keyed fights and let the party hear a scrape, footfall, or flutter before they come face to face.
+
+| d4 | Encounter | GM stats |
+| --- | --- | --- |
+| 1 | 1 local undead | An undead villager or traveler. AC 10, HP 6 (1d10 + 1), speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 slashing or bludgeoning. |
+| 2 | 2 local undead | Two undead villagers or travelers. Each: AC 10, HP 4 (1d10 − 1, minimum 1 if rolled), speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 slashing or bludgeoning. |
+| 3 | 1 giant stag beetle | A stag beetle with jaws like antlers roots along the wall. AC 13, HP 10, speed 20 ft., climb 20 ft. Mandibles: +3 to hit, reach 5 ft., 1d6 piercing. |
+| 4 | 1 cave moth | A giant flying insect with dusty gray wings flutters toward the nearest light. AC 12, HP 4, speed 5 ft., fly 30 ft. Bite: +2 to hit, reach 5 ft., 1 piercing. |
+
 ### Gaoler’s office · Floor 1
 
 **Layout.** The office is 30 by 25 feet, with the door near one corner. The gaoler’s 10-by-5-foot desk sits off-center toward the back, with space behind it. One tall bookshelf runs along the wall by the entrance. The other projects 5 feet from the opposite wall, leaving room for a beetle to hide behind it. A deep cabinet beside the desk holds crowd-control scrolls and potions. Mortemer’s cure recipe is among the office papers. Leave a 10-foot-wide approach to the desk and a 5-foot route around either end.

@@ -281,7 +281,28 @@
           "gmNotes": "The vials are Mortemer’s poisons and can seriously injure the Spore Mother. An ordinary skeleton with no visible red marks is here.",
           "number": 17
         }
-      ]
+      ],
+      "wanderingMonsters": {
+        "chance": 17,
+        "table": [
+          {
+            "name": "1 local undead",
+            "description": "An undead villager or traveler. AC 10, HP 6 (1d10 + 1), speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 slashing or bludgeoning."
+          },
+          {
+            "name": "2 local undead",
+            "description": "Two undead villagers or travelers. Each: AC 10, HP 4 (1d10 − 1, minimum 1 if rolled), speed 20 ft. Claw or club: +2 to hit, reach 5 ft., 1d4 slashing or bludgeoning."
+          },
+          {
+            "name": "1 giant stag beetle",
+            "description": "A stag beetle with jaws like antlers roots along the wall. AC 13, HP 10, speed 20 ft., climb 20 ft. Mandibles: +3 to hit, reach 5 ft., 1d6 piercing."
+          },
+          {
+            "name": "1 cave moth",
+            "description": "A giant flying insect with dusty gray wings flutters toward the nearest light. AC 12, HP 4, speed 5 ft., fly 30 ft. Bite: +2 to hit, reach 5 ft., 1 piercing."
+          }
+        ]
+      }
     }
   ],
   "secrets": [],
