@@ -857,12 +857,12 @@
             2
           ],
           "description": "A shallow channel runs along one wall. Stale air drifts from a short passage to the north.",
-          "gmNotes": "The north passage goes to the farm root cellar. The pump is immediately south."
+          "gmNotes": "The north passage leads to the rakshasa’s chart room, later used by Mortemer. The pump is immediately south."
         },
         {
           "number": 50,
           "id": "root-cellar-approach",
-          "name": "Root Cellar Approach",
+          "name": "Chart Room Passage",
           "kind": "corridor",
           "bounds": [
             8,
@@ -870,13 +870,13 @@
             2,
             4
           ],
-          "description": "Old peg holes run along the damp stone. Pale cottony growth clings to the shaded end.",
-          "gmNotes": "Moving quietly leaves the mold undisturbed. The cellar lies at the north end."
+          "description": "Fine brass ticks run along a dark stone wall. Pale growth has spread across the far threshold.",
+          "gmNotes": "The old survey marks continue into the chart room. Pale mold clings to the floor where the wall meets the paving."
         },
         {
           "number": 51,
           "id": "mortemers-root-cellar",
-          "name": "Mortemer’s Root Cellar",
+          "name": "Mortemer’s Study",
           "kind": "room",
           "bounds": [
             3,
@@ -884,8 +884,8 @@
             7,
             3
           ],
-          "description": "The old produce chute opens above rotted bins. A small writing ledge holds a slate covered in tiny handwriting.",
-          "gmNotes": "The chute connects to Hob’s Close above and is too steep to climb without a rope or climbing gear. The slate records that Mortemer traced the growth back to an old chamber beyond a tiled sunrise. Use the note as a clue toward the east gallery. He worked on a remedy here. The recipe and vials are in the locked Floor 1 desk drawer."
+          "description": "Curved lines and brass sockets mark a broad stone chart table. A slate covered in tiny handwriting rests beside a cold lamp.",
+          "gmNotes": "The rakshasa used this chamber to chart the transmat’s alignments. Mortemer set up his study around the original stone chart table. His slate traces the growth back to the chamber beyond the tiled sunrise in the east gallery. He worked on a remedy here. The recipe and vials are in the locked Floor 1 desk drawer."
         },
         {
           "number": 52,
