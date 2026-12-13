@@ -6,7 +6,9 @@
     "title": "Why are you in town?",
     "slides": [
       {
-        "text": "A sealed dungeon was opened last week. The first people inside came home with red fingertips. The color spread, they grew weak, and yesterday one of them died. Now people who never went underground are turning red too.\n\nRoll 1d8 each during character creation. Fill in names and relationships together."
+        "text": "A sealed dungeon was opened last week. The first people inside came home with red fingertips. The color spread, they grew weak, and yesterday one of them died. Now people who never went underground are turning red too.\n\nRoll 1d8 each during character creation. Fill in names and relationships together.",
+        "image": "./art/opening/calders-knoll.webp",
+        "imageAlt": "A road climbs between stone cottages toward the temple at Calder’s Knoll."
       },
       {
         "text": "1. Family. A relative lives here. They wrote asking you to come, and when they meet you at the door, their fingertips are red.\n\n2. An old debt. Someone in town owes you money. They went down into the newly opened dungeon hoping to find enough silver to pay you back. They came home empty-handed and sick."
@@ -21,7 +23,9 @@
         "text": "7. A missed patrol. A local warden asks you a favor. Their old friend Avice never showed up to help with a patrol the other day. She was looking for help with something she’d seen in Hob’s Forest. If you come across her or find out where she went, will you bring word back?\n\n8. Here for the work. You came for paid work clearing rubble at the old silver mine. By the time you arrived, the main tunnel was open and the surveyor who was supposed to meet you had disappeared."
       },
       {
-        "text": "Tell the table what brought you here. Then decide what convinces you both to go down into the dungeon."
+        "text": "Tell the table what brought you here. Then decide what convinces you both to go down into the dungeon.",
+        "image": "./art/opening/old-silver-mine-exterior.webp",
+        "imageAlt": "Ore-cart rails run into the timber-framed mouth of the old silver mine."
       }
     ]
   },
