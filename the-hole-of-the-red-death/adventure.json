@@ -7,8 +7,8 @@
     "slides": [
       {
         "text": "A sealed dungeon was opened last week. The first people inside came home with red fingertips. The color spread, they grew weak, and yesterday one of them died. Now people who never went underground are turning red too.\n\nRoll 1d8 each during character creation. Fill in names and relationships together.",
-        "image": "./art/opening/calders-knoll-hilltop.webp",
-        "imageAlt": "A lane climbs from the market through Calder’s Knoll to the stone mission on the crest."
+        "image": "./art/opening/calders-knoll-mission.webp",
+        "imageAlt": "Above the cottages and market, a low stone wall encloses the hilltop chapel, two outbuildings, and a well."
       },
       {
         "text": "1. Family. A relative lives here. They wrote asking you to come, and when they meet you at the door, their fingertips are red.\n\n2. An old debt. Someone in town owes you money. They went down into the newly opened dungeon hoping to find enough silver to pay you back. They came home empty-handed and sick."
@@ -17,7 +17,7 @@
         "text": "3. Passing through. You stopped for bread, lamp oil, and a dry bed. While you’re buying provisions, the shopkeeper asks if you’d carry a meal to a neighbor who’s too sick to come out.\n\n4. End of the road. Your caravan guard contract ended here. While the wagons were being unloaded, one of the other guards fell ill. You’ve spent weeks watching each other’s backs."
       },
       {
-        "text": "5. A friend at the temple. Priestess Edith is an old friend. She’s tending the sick at the temple and asks you a favor before you go down. “If you find anything that tells us how the first crew got sick, bring word back to me. I can pay for an answer.”\n\n6. A favor returned. The innkeeper took you in once when you had nowhere else to go. Now they’re feeding three sick households and could use somebody who can go where they can’t."
+        "text": "5. A friend at the temple. Priestess Edith is an old friend. She’s tending the sick in the temple’s guest hall and asks you a favor before you go down. “If you find anything that tells us how the first crew got sick, bring word back to me. I can pay for an answer.”\n\n6. A favor returned. The innkeeper took you in once when you had nowhere else to go. Now they’re feeding three sick households and could use somebody who can go where they can’t."
       },
       {
         "text": "7. A missed patrol. A local warden asks you a favor. Their old friend Avice never showed up to help with a patrol the other day. She was looking for help with something she’d seen in Hob’s Forest. If you come across her or find out where she went, will you bring word back?\n\n8. Here for the work. You came for paid work clearing rubble at the old silver mine. By the time you arrived, the main tunnel was open and the surveyor who was supposed to meet you had disappeared."

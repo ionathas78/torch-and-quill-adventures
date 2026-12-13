@@ -6,7 +6,9 @@
 
 The town grew up around a hilltop mission to Etereya, the Sun Goddess, before the Calders held the region. The old name, **Treya’s Knoll**, uses the familiar form of the goddess’s name. The Calders took the town into their holdings with a promise to protect it from the local hobgoblin clans. It became **Calder’s Knoll**, though the temple still thinks of it as Treya’s Knoll. Locals shorten either name to the Knoll.
 
-The old mission is now the town temple. The trade company’s wagon yard lies at the foot of the hill, and the road west leads to Hob’s Forest.
+The old mission is now the town temple. The lane from the market climbs to a gate in the low stone wall. Inside, the chapel and its bell tower stand above a courtyard with a well. One low wing holds Priestess Edith’s quarters and the kitchen. The other holds the granary and the guest hall, where Edith now tends people quarantined with the Red Death. The chapel bell warned the village when raiders were sighted.
+
+The trade company’s wagon yard lies at the foot of the hill, and the road west leads to Hob’s Forest.
 
 ## Adventure cast
 
