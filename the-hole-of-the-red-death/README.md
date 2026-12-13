@@ -219,7 +219,7 @@ The devil has a courtly voice and dry skin stretched taut over its bones. It was
 
 The warders’ stair on Floor 1 connects to the landing on Floor 2. Approach the yard through the south passage. The upper gallery and the three bands of cells are shown separately from the yard so the GM can select them.
 
-The four skeleton tokens represent the opening rush. Move the ogre into the blast before resolving Fireball. Bring the general and Moragh forward from the east cells and play **Through the Smoke** from the gate when they appear. Bring Rulstra down from the upper gallery when the party starts winning. The torch bracket is selectable for Moragh’s opening spell, and her scroll and potion shelf is in her cell.
+The four skeleton tokens represent the opening rush. Move Brunt into the blast before resolving Fireball. Bring Vardek and Moragh forward from the east cells and play **Through the Smoke** from the gate when they appear. Bring Rulstra down from the upper gallery when the party starts winning. The torch bracket is selectable for Moragh’s opening spell, and her scroll and potion shelf is in her cell.
 
 | Map number | Location |
 | ---: | --- |
@@ -269,7 +269,7 @@ The skeletons close with intruders while Mazmord throws fire from behind the wor
 
 #### Floor 2 monster portraits
 
-| Undead hobgoblin general | Old ogre zombie | One-eyed Moragh |
+| Vardek the Vice | Brunt Legsnapper | One-eyed Moragh |
 | --- | --- | --- |
 | ![The undead hobgoblin general in battered plate and a tattered mantle.](./art/monsters/undead-general.webp) | ![A hulking ogre zombie in a ragged coat.](./art/monsters/ogre-zombie.webp) | ![One-eyed Moragh in a hood and eyepatch with her wand raised.](./art/monsters/moragh.webp) |
 
@@ -281,9 +281,9 @@ The skeletons close with intruders while Mazmord throws fire from behind the wor
 
 ![The ogre zombie, undead hobgoblin general, and One-eyed Moragh emerge through smoke at the gate.](./art/floor-2/cell-block-gate.webp)
 
-When the dead rush the south gate on Floor 2, skeletons pour out of cells on both tiers. There are far more than the party could see from the overlook. The general’s pet ogre zombie lumbers forward with them.
+When the dead rush the south gate on Floor 2, skeletons pour out of cells on both tiers. There are far more than the party could see from the overlook. Brunt Legsnapper, Vardek’s ogre zombie, lumbers forward with them.
 
-If the party drops a *Fireball* into the press, the blast can scatter the skeletons at the gate like chaff. At full health the ogre is still standing after one blast. As the smoke thins, the undead general, his ogre, and One-eyed Moragh advance through it to face the party.
+If the party drops a *Fireball* into the press, the blast can scatter the skeletons at the gate like chaff. At full health the ogre is still standing after one blast. As the smoke thins, Vardek the Vice, Brunt Legsnapper, and One-eyed Moragh advance through it to face the party.
 
 **GM tactics · Floor 2 south gate (level 2 party)**
 
@@ -320,8 +320,8 @@ A handwritten sign in loopy Goblin script reads, “STAY OUT! Don’t touch my s
 | **The Dirk** | Ancient undead prisoner. In life he was Dragan the Dirk, the killer of road wardens. |
 | **Lesser undead guards** | Remnants of the original prison staff. |
 | **Lesser undead prisoners** | The general-population cells on Floor 2 hold roughly 100 ordinary skeletons with 10 HP (2d8 + 1) each, along with about five undead lieutenants. |
-| **Undead hobgoblin general** | The raider leader took the name Hob’s Close as an omen and occupied the prison. In life he was a keen strategist. On Floor 2 he is a powerful undead with high Hit Dice and punishing attacks. His command has faded to animal cunning, with flashes of the old brilliance. He may spot a chance to cut someone off from their companions, then fall back to attacking whoever is closest. |
-| **Ogre zombie lieutenant** | **57 HP (6d10 + 24).** The general’s tough lackey on Floor 2. At full health, he survives one 3rd-level *Fireball* even on a failed save. In death he still lumbers after his old commander and swings at anyone who gets close to him. |
+| **Vardek the Vice, undead hobgoblin general** | The raider leader took the name Hob’s Close as an omen and occupied the prison. In life he earned his epithet by cutting off retreats and tightening the ring around his enemies. On Floor 2 he is a powerful undead with high Hit Dice and punishing attacks. His command has faded to animal cunning, with flashes of the old brilliance. He may spot a chance to cut someone off from their companions, then fall back to attacking whoever is closest. |
+| **Brunt Legsnapper, ogre zombie lieutenant** | **57 HP (6d10 + 24).** Vardek’s tough lackey on Floor 2 earned his epithet the first time someone tried to run through the ring. At full health, he survives one 3rd-level *Fireball* even on a failed save. In death he still lumbers after his old commander and swings at anyone who gets close to him. |
 | **Mazmord the Hearth-Eater, goblin sorcerer wight** | A scrappy fire-mage who leads four skeletons through the service rooms. The party can catch them in the kitchen. |
 | **Rulstra, undead bugbear lieutenant** | Found the vault key and became a legend among the raiders. She ambushes intruders from high on the cell-block wall. |
 | **One-eyed Moragh, hobgoblin wight mage** | She served alongside the hobgoblin leader during the occupation. She still casts spells and keeps a cell on Floor 2. |

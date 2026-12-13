@@ -447,7 +447,7 @@
             2
           ],
           "description": "A broad iron gate stands directly below the high barred overlook. You can see into cells on both tiers.",
-          "gmNotes": "At the gate, reveal the crowded cells. Use the GM key if the party backs away or takes another approach. The four skeleton tokens represent the initial rush. Move the ogre into the blast before resolving Fireball, then bring the general and Moragh forward as the smoke clears. Play the cutscene at that point. Leave Rulstra in reserve on the upper gallery until the party starts winning.",
+          "gmNotes": "At the gate, reveal the crowded cells. Use the GM key if the party backs away or takes another approach. The four skeleton tokens represent the initial rush. Move Brunt into the blast before resolving Fireball, then bring Vardek and Moragh forward as the smoke clears. Play the cutscene at that point. Leave Rulstra in reserve on the upper gallery until the party starts winning.",
           "number": 24
         },
         {
@@ -515,7 +515,7 @@
             24
           ],
           "description": "The lower cell doors along the east wall open straight onto the yard.",
-          "gmNotes": "The general, his ogre, and Moragh stage here for the rush at the south gate. The mage’s own cell lies off this row.",
+          "gmNotes": "Vardek, Brunt, and Moragh stage here for the rush at the south gate. The mage’s own cell lies off this row.",
           "links": [
             "moraghs-prison-cell"
           ],
@@ -1014,7 +1014,7 @@
     },
     {
       "id": "undead-hobgoblin-general",
-      "name": "Undead Hobgoblin General",
+      "name": "Vardek the Vice",
       "type": "monster",
       "tile": "yard-lower-east",
       "description": "A tall undead hobgoblin in battered plate commands the advance.",
@@ -1024,7 +1024,7 @@
     },
     {
       "id": "old-ogre-zombie",
-      "name": "Old Ogre Zombie",
+      "name": "Brunt Legsnapper",
       "type": "monster",
       "tile": "yard-lower-east",
       "description": "An old ogre zombie lurches forward, scarred and missing chunks of flesh.",
@@ -1058,7 +1058,7 @@
       "type": "cutscene",
       "tile": "yard-south-gate",
       "description": "A scene the GM can show at the cell-block gate.",
-      "gmNotes": "Play after the rush and Fireball, when the general, ogre, and Moragh emerge. If the party takes another approach, show the scene only if the fiction fits.",
+      "gmNotes": "Play after the rush and Fireball, when Vardek, Brunt, and Moragh emerge. If the party takes another approach, show the scene only if the fiction fits.",
       "slides": [
         {
           "text": "Through the smoke step three figures: a commander in battered plate, the scorched ogre still on its feet, and a one-eyed witch.",
