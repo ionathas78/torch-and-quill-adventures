@@ -600,10 +600,13 @@
             2
           ],
           "description": "A short service stair goes down into cooler air.",
-          "gmNotes": "This descends to the separate provisions cellar. Continue from the GM key when exploring the cellar.",
+          "gmNotes": "This service stair ends in the separate Provisions Cellar on Floor 3.",
           "number": 33,
           "image": "./art/features/warders-stairway.webp",
-          "imageAlt": "Uneven stone steps between worn prison walls."
+          "imageAlt": "Uneven stone steps between worn prison walls.",
+          "links": [
+            "provisions-cellar"
+          ]
         },
         {
           "id": "wards-shrine",
@@ -632,10 +635,13 @@
             6
           ],
           "description": "A gate bars the stair down to the gaol’s lowest level.",
-          "gmNotes": "This is the main descent to Floor 3. Continue from the GM key on that floor.",
+          "gmNotes": "The main stair descends to the Lower Landing on Floor 3.",
           "number": 35,
           "image": "./art/features/warders-stairway.webp",
-          "imageAlt": "Uneven stone steps between worn prison walls."
+          "imageAlt": "Uneven stone steps between worn prison walls.",
+          "links": [
+            "lower-landing"
+          ]
         },
         {
           "id": "separate-ward-gate",
@@ -714,9 +720,387 @@
           "imageAlt": "A bare bunk behind the iron bars of a separate prison cell."
         }
       ]
+    },
+    {
+      "id": "rakshasas-lair",
+      "name": "Floor 3 · The Rakshasa’s Lair",
+      "size": [
+        46,
+        34
+      ],
+      "ingress": "lower-landing",
+      "numberedLabels": true,
+      "corridorImage": "./art/floor-1/stone-passage.webp",
+      "gmNotes": "The rakshasa’s passages are 12 ft. wide and 24 ft. high. Each map square on this floor represents 6 ft. For two PCs, run named encounters in their own rooms and use their listed reinforcement limits. Recover the Gaoler’s scroll and journal to purge the Knoll. Destroy the Spore Mother to end new outbreaks. Moreden’s cure still treats individuals.",
+      "tiles": [
+        {
+          "number": 41,
+          "id": "lower-landing",
+          "name": "Lower Landing",
+          "kind": "corridor",
+          "bounds": [
+            18,
+            2,
+            2,
+            4
+          ],
+          "description": "Steps end between two heavy stone jambs. A band of dwarven masonry gives way to older stone.",
+          "gmNotes": "The stair ascends to the gated lower stair on Floor 2."
+        },
+        {
+          "number": 42,
+          "id": "iron-hall",
+          "name": "Iron Hall",
+          "kind": "corridor",
+          "bounds": [
+            18,
+            6,
+            2,
+            6
+          ],
+          "description": "Iron door straps have left black streaks on the stone. A cold draft carries the sound of water.",
+          "gmNotes": "The west door leads to the old Gaoler’s watch. The east branch serves isolation."
+        },
+        {
+          "number": 43,
+          "id": "gaolers-watch",
+          "name": "Gaoler’s Watch",
+          "kind": "room",
+          "bounds": [
+            12,
+            6,
+            6,
+            4
+          ],
+          "description": "A high-backed chair faces a rack of iron keys. A figure in an old gaoler’s coat straightens at the sound of footsteps.",
+          "gmNotes": "The Gaoler demands a purpose for entering. Show him proof of the outbreak, such as Moreden’s cure and a description of the red fingertips, and ask for help. He hands over the scroll and journal if the party agrees to destroy the source. He lends his chamber key if they ask for help reading the ritual. His possessions can also be recovered if he falls. He holds this room rather than pursuing fugitives."
+        },
+        {
+          "number": 44,
+          "id": "summoning-chamber",
+          "name": "Summoning Chamber",
+          "kind": "room",
+          "bounds": [
+            11,
+            1,
+            6,
+            5
+          ],
+          "description": "A slate rests beside an unbroken chalk circle. A thin figure inside taps a claw against a stone.",
+          "gmNotes": "The Infernal seal opens only for the Gaoler’s key. Lockpicks and Knock fail. The bound bone devil recognizes the journal and can check the ritual’s pronunciation. It asks permission to finish the Gaoler’s final lesson and demonstrates without leaving the circle. It cannot cross the intact circle. If the PCs disrupt it, the devil departs through the circle once free."
+        },
+        {
+          "number": 45,
+          "id": "isolation-hall",
+          "name": "Isolation Hall",
+          "kind": "corridor",
+          "bounds": [
+            20,
+            8,
+            6,
+            2
+          ],
+          "description": "Narrow food slots pierce thick doors. A shallow groove runs from each threshold into a drain.",
+          "gmNotes": "Sound carries through the food slots. Let the party hear the Dirk before approaching his door."
+        },
+        {
+          "number": 46,
+          "id": "isolation-cells",
+          "name": "Isolation Cells",
+          "kind": "room",
+          "bounds": [
+            21,
+            4,
+            3,
+            4
+          ],
+          "description": "The stone bunks are bare. One food slot has been jammed open with a wooden spoon.",
+          "gmNotes": "Empty. The spoon holds a bit of oily rag that can be used as a wick. Scratches show where prisoners counted meals."
+        },
+        {
+          "number": 47,
+          "id": "dirks-cell",
+          "name": "The Dirk’s Cell",
+          "kind": "room",
+          "bounds": [
+            26,
+            6,
+            6,
+            4
+          ],
+          "description": "An old prisoner watches from the back wall, turning a blade in his hands.",
+          "gmNotes": "The Dirk remains inside unless the door is opened. He can describe the painted sunrise and the draft through the bricked arch. He will trade one clue for news of the world above. If freed he demands a clear route out, fights only to escape, and leaves the lower gaol. He has no key needed for the main objectives."
+        },
+        {
+          "number": 48,
+          "id": "old-processional",
+          "name": "Old Processional",
+          "kind": "corridor",
+          "bounds": [
+            12,
+            12,
+            16,
+            2
+          ],
+          "description": "Square pillars frame a passage cut so cleanly that the joints are hard to see. Faded emblems face east.",
+          "gmNotes": "The east gallery leads to the vault and carries the transmat clue. Toward the west the floor slopes gently toward water."
+        },
+        {
+          "number": 49,
+          "id": "well-passage",
+          "name": "Well Passage",
+          "kind": "corridor",
+          "bounds": [
+            8,
+            12,
+            4,
+            2
+          ],
+          "description": "A shallow channel runs along one wall. Stale air drifts from a short passage to the north.",
+          "gmNotes": "The north passage goes to the farm root cellar. The pump is immediately south."
+        },
+        {
+          "number": 50,
+          "id": "root-cellar-approach",
+          "name": "Root Cellar Approach",
+          "kind": "corridor",
+          "bounds": [
+            8,
+            8,
+            2,
+            4
+          ],
+          "description": "Old peg holes run along the damp stone. Pale cottony growth clings to the shaded end.",
+          "gmNotes": "Moving quietly leaves the mold undisturbed. The cellar lies at the north end."
+        },
+        {
+          "number": 51,
+          "id": "mortemers-root-cellar",
+          "name": "Mortemer’s Root Cellar",
+          "kind": "room",
+          "bounds": [
+            3,
+            5,
+            7,
+            3
+          ],
+          "description": "The old produce chute opens above rotted bins. A small writing ledge holds a slate covered in tiny handwriting.",
+          "gmNotes": "The chute connects to Hob’s Close above and is too steep to climb without a rope or climbing gear. The slate records that Mortemer traced the growth back to an old chamber beyond a tiled sunrise. Use the note as a clue toward the east gallery. He worked on a remedy here. The recipe and vials are in the locked Floor 1 desk drawer."
+        },
+        {
+          "number": 52,
+          "id": "pumping-station",
+          "name": "Pumping Station",
+          "kind": "room",
+          "bounds": [
+            3,
+            14,
+            7,
+            5
+          ],
+          "description": "Dwarven pump rods rise beside a well shaft. An iron service wheel sits above a stone trough.",
+          "gmNotes": "The service wheel diverts water through a side race in Corridor B. Turning it is audible at the cistern and creates a brief current the party can use to float a line or bait. The waste pit opens west."
+        },
+        {
+          "number": 53,
+          "id": "waste-pit",
+          "name": "Waste Pit",
+          "kind": "room",
+          "bounds": [
+            0,
+            14,
+            3,
+            6
+          ],
+          "description": "The kitchen chute ends above a heap of rubbish. Something in the heap asks, directly in your thoughts, whether you brought supper.",
+          "gmNotes": "The Gaoler’s otyugh lets the party pass for a meal or if the Gaoler vouches for them. It warns once before attacking and stops if the party retreats. It does not leave the pit. A rope can cushion or control a descent from the kitchen."
+        },
+        {
+          "number": 54,
+          "id": "corridor-b",
+          "name": "Corridor B",
+          "kind": "corridor",
+          "bounds": [
+            6,
+            19,
+            2,
+            8
+          ],
+          "description": "The lower eight feet of the passage are scrubbed clean. A skeletal hand with a bright ring drifts toward you.",
+          "gmNotes": "The cube is 12 ft. wide, 12 ft. long and 8 ft. high, with 16 ft. of clearance overhead. It patrols between the pump and cistern and stops at their thresholds. Rulstra’s severed arm carries the vault key and wears a ruby ring of fire resistance. Observe a full pass to learn its route. From the ledge a hooked line has a clean shot at the hand as it passes."
+        },
+        {
+          "number": 55,
+          "id": "cistern",
+          "name": "Cistern",
+          "kind": "room",
+          "bounds": [
+            3,
+            27,
+            10,
+            6
+          ],
+          "description": "Black water laps at the dry rim. A draft slips between the joints of a bricked-up arch.",
+          "gmNotes": "Anyone testing the draft can find the cistern phantasm. It looks solid even after disbelief. On discovery, reveal the Cistern Phantasm route. The dry rim connects the passage to the arch."
+        },
+        {
+          "number": 56,
+          "id": "cistern-phantasm-stair",
+          "name": "Cistern Phantasm Stair",
+          "kind": "corridor",
+          "bounds": [
+            10,
+            25,
+            2,
+            2
+          ],
+          "description": "Steps rise behind the false wall.",
+          "gmNotes": "The stair climbs to a ledge 12 ft. above Corridor B."
+        },
+        {
+          "number": 57,
+          "id": "cistern-service-ledge",
+          "name": "Cistern Service Ledge",
+          "kind": "room",
+          "bounds": [
+            9,
+            22,
+            4,
+            3
+          ],
+          "description": "A narrow stone ledge overlooks the long scrubbed corridor.",
+          "gmNotes": "The arm passes within reach of a line or pole with a hook. A deliberate attempt from above is DC 12 Dexterity. Failure costs a pass of the cube. If they secured their line they can reel it in and try again."
+        },
+        {
+          "number": 58,
+          "id": "sunrise-gallery",
+          "name": "Sunrise Gallery",
+          "kind": "corridor",
+          "bounds": [
+            28,
+            12,
+            6,
+            2
+          ],
+          "description": "A tiled sunrise arcs over a mountain at the foot of a smooth stone wall. Numbers march around the border.",
+          "gmNotes": "The border reads 1, 2, 3, 5, 7, …, 17, 19, 23, 29, 31. The omitted 11 and 13 mark where to doubt the wall. Touching it while expecting stone finds stone. A PC who deliberately steps through while disbelieving can pass. If the table stalls, Mortemer’s slate points to the sunrise and a change in the draft marks the missing tiles."
+        },
+        {
+          "number": 59,
+          "id": "rakshasas-vault",
+          "name": "Rakshasa’s Vault",
+          "kind": "room",
+          "bounds": [
+            34,
+            10,
+            6,
+            5
+          ],
+          "description": "A painted panel hangs askew beside an old vault door. In the stone, a small lock has a ring of scratches.",
+          "gmNotes": "Rulstra’s key from Corridor B opens the vault. Her raiders took the best pieces. A silver bowl (25 gp), 48 gp, and a Potion of Climbing remain in a shallow drawer."
+        },
+        {
+          "number": 60,
+          "id": "transmat-phantasm",
+          "name": "Transmat Phantasm",
+          "kind": "corridor",
+          "bounds": [
+            29,
+            14,
+            2,
+            2
+          ],
+          "description": "The stone still looks solid as you step through. The air beyond smells of old smoke.",
+          "gmNotes": "Discover the Sunrise Phantasm route when a character enters by disbelieving the wall."
+        },
+        {
+          "number": 61,
+          "id": "transmat-room",
+          "name": "Transmat Room",
+          "kind": "room",
+          "bounds": [
+            25,
+            16,
+            12,
+            10
+          ],
+          "description": "Scorched paw prints ring a dead dais. Fungal shelves crowd low stone platforms. A stone lever stands just inside the doorway.",
+          "gmNotes": "The Spore Mother directs the brood from the platforms. A PC can use an action at the entrance to lower the platforms, ending her half cover. The inert dais is not needed to fight her. Anyone stepping onto it triggers the hell hound ward. Lowering the platforms leaves the dais in place. End the source by destroying the Mother. The local growth goes slack, but the spores already in town still need the purge."
+        },
+        {
+          "number": 62,
+          "id": "provisions-cellar",
+          "name": "Provisions Cellar",
+          "kind": "room",
+          "bounds": [
+            40,
+            28,
+            5,
+            5
+          ],
+          "description": "The air here is cool and still. Empty hooks hang over cracked crocks and dry bins.",
+          "gmNotes": "The Kitchen’s service stair is the only ordinary exit. This storeroom has no passage to the rest of the lair. A sealed jar holds a coil of clean cord and two waxed candles."
+        },
+        {
+          "number": 63,
+          "id": "stripped-chamber",
+          "name": "Stripped Chamber",
+          "kind": "room",
+          "bounds": [
+            15,
+            14,
+            7,
+            4
+          ],
+          "description": "Bronze pegs jut from a clean band in the wall. Whatever hung here was taken long ago.",
+          "gmNotes": "A dry alcove offers cover from the central passage and somewhere to compare the Gaoler’s journal with the scroll. A small scorched devil may retreat here if encountered."
+        }
+      ],
+      "wanderingMonsters": {
+        "chance": 17,
+        "table": [
+          {
+            "name": "1 old warder",
+            "description": "A skeleton listens at a doorway. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing.",
+            "image": "./art/monsters/warder-skeleton.webp",
+            "imageAlt": "A skeleton in a warder’s coat with a sword."
+          },
+          {
+            "name": "2 spore brood",
+            "description": "Two fungal shapes moving in single file. Each: Small plant. AC 11, HP 4 (1d6 + 1), speed 20 ft. Claw: +3 to hit, reach 5 ft. Hit 2 (1d4) slashing."
+          },
+          {
+            "name": "1 ember imp",
+            "description": "A lesser devil looking for an opening back to its circle. Tiny fiend. AC 12, HP 7 (2d4 + 2), speed 20 ft., fly 30 ft. Ember: +3 to hit, range 20 ft. Hit 3 (1d6) fire. It flees when struck."
+          },
+          {
+            "name": "The cube passes",
+            "description": "Outside Corridor B, the party hears the faint drag of the cube from the water passages. On Corridor B, advance the existing cube to the nearer end of its route. If it is dead, use the old warder entry."
+          }
+        ]
+      }
     }
   ],
-  "secrets": [],
+  "secrets": [
+    {
+      "id": "cistern-phantasm-route",
+      "name": "Cistern Phantasm",
+      "path": [
+        "cistern",
+        "cistern-phantasm-stair",
+        "cistern-service-ledge"
+      ]
+    },
+    {
+      "id": "transmat-phantasm-route",
+      "name": "Sunrise Phantasm",
+      "path": [
+        "sunrise-gallery",
+        "transmat-phantasm",
+        "transmat-room"
+      ]
+    }
+  ],
   "entities": [
     {
       "id": "delvers",
@@ -1205,6 +1589,233 @@
       "maxHitPoints": 12,
       "image": "./art/monsters/prisoner-skeleton.webp",
       "imageAlt": "A skeleton in prison rags with a broken wrist chain."
+    },
+    {
+      "id": "egress-stairway-lower-wards-stair",
+      "type": "stairway",
+      "name": "Stairway down",
+      "tile": "lower-wards-stair",
+      "direction": "down",
+      "destination": "lower-landing",
+      "fixed": true,
+      "description": "Connects to Lower Landing.",
+      "image": "./art/features/warders-stairway.webp",
+      "imageAlt": "Uneven stone steps between worn prison walls."
+    },
+    {
+      "id": "egress-stairway-lower-landing",
+      "type": "stairway",
+      "name": "Stairway up",
+      "tile": "lower-landing",
+      "direction": "up",
+      "destination": "lower-wards-stair",
+      "fixed": true,
+      "description": "Connects to Gated Lower Stair.",
+      "image": "./art/features/warders-stairway.webp",
+      "imageAlt": "Uneven stone steps between worn prison walls."
+    },
+    {
+      "id": "egress-stairway-provisions-stair",
+      "type": "stairway",
+      "name": "Stairway down",
+      "tile": "provisions-stair",
+      "direction": "down",
+      "destination": "provisions-cellar",
+      "fixed": true,
+      "description": "Connects to Provisions Cellar.",
+      "image": "./art/features/warders-stairway.webp",
+      "imageAlt": "Uneven stone steps between worn prison walls."
+    },
+    {
+      "id": "egress-stairway-provisions-cellar",
+      "type": "stairway",
+      "name": "Stairway up",
+      "tile": "provisions-cellar",
+      "direction": "up",
+      "destination": "provisions-stair",
+      "fixed": true,
+      "description": "Connects to Provisions Stair.",
+      "image": "./art/features/warders-stairway.webp",
+      "imageAlt": "Uneven stone steps between worn prison walls."
+    },
+    {
+      "id": "ancient-gaoler",
+      "name": "The Gaoler",
+      "type": "monster",
+      "tile": "gaolers-watch",
+      "description": "The old Gaoler grips a ring of keys and studies you.",
+      "gmNotes": "Medium undead. AC 14, HP 30 (4d8 + 12), speed 25 ft. Warder’s blade: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) slashing. Once per encounter he can use a bonus action to call one warder, who enters at the start of his next turn. He accepts a truce once bloodied if the PCs explain why they need the ritual.",
+      "maxHitPoints": 30,
+      "loot": "The Rakshasa’s ritual scroll, the Gaoler’s translation journal, and the key to the Summoning Chamber."
+    },
+    {
+      "id": "lower-watch-warder",
+      "name": "Lower Watch Warder",
+      "type": "monster",
+      "tile": "gaolers-watch",
+      "description": "A skeleton in a warder’s coat stands motionless near the wall.",
+      "gmNotes": "Medium undead. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. Remains motionless until called by the Gaoler.",
+      "maxHitPoints": 7,
+      "image": "./art/monsters/warder-skeleton.webp",
+      "imageAlt": "A skeleton in a warder’s coat with a sword."
+    },
+    {
+      "id": "infernal-tutor",
+      "name": "The Infernal Tutor",
+      "type": "npc",
+      "tile": "summoning-chamber",
+      "description": "A bone devil taps one claw against the inside of a chalk circle.",
+      "gmNotes": "It reads the journal, checks the pronunciation, and can walk the characters through one practice run. It cannot step out of the circle or attack across it. If the circle is broken it departs. No fight is required."
+    },
+    {
+      "id": "dragan-the-dirk",
+      "name": "The Dirk",
+      "type": "monster",
+      "tile": "dirks-cell",
+      "description": "The undead prisoner balances a dirk across his knuckles.",
+      "gmNotes": "Medium undead. AC 13, HP 22 (4d8 + 4), speed 30 ft. Dirk: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) piercing. Once per encounter on a hit he can move up to 10 ft. without provoking opportunity attacks. He uses this to reach the exit. The cell door can be picked with a DC 13 Dexterity (thieves’ tools) check.",
+      "maxHitPoints": 22
+    },
+    {
+      "id": "gaolers-otyugh",
+      "name": "The Gaoler’s Otyugh",
+      "type": "monster",
+      "tile": "waste-pit",
+      "description": "A single eyestalk rises from the refuse.",
+      "gmNotes": "Large aberration. AC 13, HP 30 (4d10 + 8), speed 20 ft. Tentacle: +4 to hit, reach 10 ft. Hit 5 (1d6 + 2) bludgeoning. It can instead grapple on a hit (escape DC 12) and deal no damage. It can hold one target at a time. It speaks telepathically within the pit and bargains for food. It releases a grapple and withdraws at half HP if given space.",
+      "maxHitPoints": 30
+    },
+    {
+      "id": "corridor-b-cube",
+      "name": "Corridor B Cube",
+      "type": "monster",
+      "tile": "corridor-b",
+      "description": "A block of clear ooze slides along the scrubbed stone. A skeletal hand turns inside it.",
+      "gmNotes": "Large ooze. AC 6, HP 30 (4d10 + 8), speed 15 ft. Pseudopod: +3 to hit, reach 5 ft. Hit 5 (2d4) acid. Instead, it may advance into an occupied space. DC 12 Dexterity save. On success, step into an unoccupied space within 5 ft. On failure, the creature is engulfed, restrained, and takes 5 (2d4) acid at the start of each of its turns. Escape uses an action and a DC 12 Strength check. An adjacent ally can use an action and the same check to pull them free. The cube stays in Corridor B. If it engulfs someone it pauses for one round, giving the other PC time to pull their companion clear.",
+      "maxHitPoints": 30,
+      "loot": "Rulstra’s vault key and ruby ring of fire resistance."
+    },
+    {
+      "id": "spore-mother",
+      "name": "The Spore Mother",
+      "type": "monster",
+      "tile": "transmat-room",
+      "description": "A fungal figure stands on a raised platform, one hand extended toward the brood.",
+      "gmNotes": "Medium plant. AC 13, HP 33 (6d8 + 6), speed 20 ft. Spore ray: +4 to hit, range 30 ft. Hit 5 (1d8 + 1) necrotic. Tendril: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) bludgeoning. She has half cover on the platform. Start with two brood. On round 2 a third brood steps from a circle if fewer than three enemies are active. On round 3 the circle can produce one ember imp under the same limit. Each reserve enters at most once and takes its normal initiative. She targets the closest active threat and is willing to give up cover if both PCs stay at the entrance.",
+      "maxHitPoints": 33
+    },
+    {
+      "id": "spore-brood-1",
+      "name": "Spore Brood 1",
+      "type": "monster",
+      "tile": "transmat-room",
+      "description": "A little shape pulls itself free of the fungal mat.",
+      "gmNotes": "Small plant. AC 11, HP 4 (1d6 + 1), speed 20 ft. Claw: +3 to hit, reach 5 ft. Hit 2 (1d4) slashing. Active when the Mother engages.",
+      "maxHitPoints": 4
+    },
+    {
+      "id": "spore-brood-2",
+      "name": "Spore Brood 2",
+      "type": "monster",
+      "tile": "transmat-room",
+      "description": "A little shape pulls itself free of the fungal mat.",
+      "gmNotes": "Small plant. AC 11, HP 4 (1d6 + 1), speed 20 ft. Claw: +3 to hit, reach 5 ft. Hit 2 (1d4) slashing. Active when the Mother engages.",
+      "maxHitPoints": 4
+    },
+    {
+      "id": "spore-brood-3",
+      "name": "Spore Brood 3",
+      "type": "monster",
+      "tile": "transmat-room",
+      "description": "A little shape pulls itself free of the fungal mat.",
+      "gmNotes": "Small plant. AC 11, HP 4 (1d6 + 1), speed 20 ft. Claw: +3 to hit, reach 5 ft. Hit 2 (1d4) slashing. Reserve for round 2.",
+      "maxHitPoints": 4
+    },
+    {
+      "id": "circle-ember-imp",
+      "name": "Circle Ember Imp",
+      "type": "monster",
+      "tile": "transmat-room",
+      "description": "A coal-bright shape rises out of an old summoning circle.",
+      "gmNotes": "Tiny fiend. AC 12, HP 7 (2d4 + 2), speed 20 ft., fly 30 ft. Ember: +3 to hit, range 20 ft. Hit 3 (1d6) fire. Reserve for round 3.",
+      "maxHitPoints": 7
+    },
+    {
+      "id": "dais-hell-hound",
+      "name": "Dais Hell Hound",
+      "type": "monster",
+      "tile": "transmat-room",
+      "description": "A coal-black hound steps into the scorch marks.",
+      "gmNotes": "Medium fiend. AC 13, HP 15 (2d8 + 6), speed 35 ft. Bite: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) piercing. Cinder breath (once per appearance): 10-ft. cone, DC 12 Dexterity save, 5 (2d4) fire on a failure, half on a success. Dormant until someone steps onto the dais. If triggered during the boss fight, delay any remaining reserves while the hound is active. It attacks intruders who press toward the dais, stays inside the room, and vanishes when the last intruder leaves. The ward then resets.",
+      "maxHitPoints": 15
+    },
+    {
+      "id": "sunrise-clue",
+      "name": "Tiled Sunrise",
+      "type": "feature",
+      "tile": "sunrise-gallery",
+      "description": "A numbered mosaic runs beneath a smooth wall.",
+      "gmNotes": "Ask where the PC is looking or testing. The missing 11 and 13 identify the phantasm.",
+      "fixed": true,
+      "discovery": "The gaps in the sequence fall directly in front of a section of the wall."
+    },
+    {
+      "id": "cistern-false-arch",
+      "name": "Bricked Arch",
+      "type": "feature",
+      "tile": "cistern",
+      "description": "Cool air brushes the mortar joints.",
+      "gmNotes": "A PC can disbelieve the masonry and pass onto the secret stair.",
+      "fixed": true,
+      "discovery": "The draft is coming straight through the apparent bricks."
+    },
+    {
+      "id": "platform-lever",
+      "name": "Platform Lever",
+      "type": "feature",
+      "tile": "transmat-room",
+      "description": "A carved relief beside a stone lever shows platforms raised and flush with the floor.",
+      "gmNotes": "A creature beside the lever can use an action to lower the platforms. They stay lowered until the lever is pulled again.",
+      "fixed": true,
+      "discovery": "The raised platforms can be lowered from here."
+    },
+    {
+      "id": "transmat-dais",
+      "name": "Inert Dais",
+      "type": "feature",
+      "tile": "transmat-room",
+      "description": "Scorched paw prints stop abruptly at a stone dais.",
+      "gmNotes": "Stepping onto the dais activates the ward and places the Dais Hell Hound in play.",
+      "fixed": true
+    },
+    {
+      "id": "mortemers-slate",
+      "name": "Mortemer’s Slate",
+      "type": "feature",
+      "tile": "mortemers-root-cellar",
+      "description": "A shelf holds Mortemer’s notes, written with a fine hand.",
+      "gmNotes": "Mortemer traced the growth to a chamber behind the tiled sunrise.",
+      "fixed": true,
+      "discovery": "The sketches show pale growth, a tiled sunrise, and a smooth wall behind it."
+    },
+    {
+      "id": "pumping-wheel",
+      "name": "Service Wheel",
+      "type": "feature",
+      "tile": "pumping-station",
+      "description": "A wheel opens a side race into the cistern passage.",
+      "gmNotes": "Work it as an action. The current runs until the wheel is closed. It can float bait or a line down Corridor B.",
+      "fixed": true
+    },
+    {
+      "id": "scrap-chute-descent",
+      "name": "Slide Down the Scrap Chute",
+      "type": "teleport",
+      "tile": "wards-kitchen",
+      "description": "A steep run of stone drops into the dark.",
+      "gmNotes": "Use after the party commits to the descent. A rope makes the landing controlled. Otherwise the fall into the soft refuse deals 2 (1d4) bludgeoning per creature; place the party in the pit and give the otyugh its warning.",
+      "destination": "waste-pit",
+      "fixed": true
     }
   ],
   "connections": [
@@ -1243,6 +1854,51 @@
       "kind": "portcullis",
       "name": "Lower Stair Gate",
       "state": "closed"
+    },
+    {
+      "between": [
+        "iron-hall",
+        "gaolers-watch"
+      ],
+      "name": "Watch Door",
+      "state": "closed",
+      "kind": "door"
+    },
+    {
+      "between": [
+        "gaolers-watch",
+        "summoning-chamber"
+      ],
+      "name": "Infernal Seal",
+      "state": "locked",
+      "kind": "door"
+    },
+    {
+      "between": [
+        "isolation-hall",
+        "isolation-cells"
+      ],
+      "name": "Isolation Door",
+      "state": "closed",
+      "kind": "door"
+    },
+    {
+      "between": [
+        "isolation-hall",
+        "dirks-cell"
+      ],
+      "name": "Dirk’s Cell Door",
+      "state": "locked",
+      "kind": "door"
+    },
+    {
+      "between": [
+        "sunrise-gallery",
+        "rakshasas-vault"
+      ],
+      "name": "Vault Door",
+      "state": "locked",
+      "kind": "door"
     }
   ]
 }

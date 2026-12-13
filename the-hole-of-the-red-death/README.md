@@ -382,4 +382,75 @@ If a player rolls this hook, Edith offers her friend 10 gp for a concrete lead a
 
 ## Running Floor 1
 
-Open the [playable Floor 1 map](./adventure.json) in Torch & Quill. The party starts in the Old Silver Mine (2). Cross the breach into the Stripped Storeroom (17), then follow the warders’ passage west to the barred overlook or head south through the interlocked gates to central intake. From intake, the public entrance rooms are to the west. The Gaoler’s office and prisoners’ property store are off the east passage. The west entrance is buried. The mine breach is the way back out. The warders’ stair connects to the playable prison wards on Floor 2. Continue from the GM key at the farmhouse or beyond Floor 2’s lower stairs.
+Open the [playable Floor 1 map](./adventure.json) in Torch & Quill. The party starts in the Old Silver Mine (2). Cross the breach into the Stripped Storeroom (17), then follow the warders’ passage west to the barred overlook or head south through the interlocked gates to central intake. From intake, the public entrance rooms are to the west. The Gaoler’s office and prisoners’ property store are off the east passage. The west entrance is buried. The mine breach is the way back out. The warders’ stair connects to the playable prison wards on Floor 2. Continue from the GM key at the farmhouse. The gated lower stair on Floor 2 leads to the playable rakshasa’s lair.
+
+## Running Floor 3
+
+The main stair from Floor 2 lands at 41. The kitchen service stair lands in the separate provisions cellar at 62. The kitchen scrap chute is a one-way drop to the waste pit at 53 unless the party rigs a rope. The farm chute above 51 remains a route to run from the Hob’s Close notes.
+
+Run this for the two PCs coming out of the prison wards. Keep the Dirk, otyugh, and cube on their own ground. Each has a way through the encounter without a fight. Check for wanderers once per ten minutes spent in the public passages, during a noisy search, or after a conspicuously loud fight. Skip checks during a named encounter. Let players hear a sword scrape or see fresh spores before a wanderer arrives.
+
+### Running the finale
+
+- **Find the source.** Mortemer’s slate points to the sunrise mosaic. Deliberately testing the apparent wall where 11 and 13 are missing reveals the transmat passage. Disbelief is enough. The Gaoler can also direct the party to the tiled sunrise if he agrees to help.
+- **Fight the Mother.** Start with the Spore Mother and two brood. Bring in a third brood on round 2 and the ember imp on round 3 only if fewer than three enemies are active at the start of that round. A skipped reserve can enter on a later round, one per round, brood first. No reserves enter after the Mother falls. The brood and imp already in play scatter when she falls. A PC can use an action to lower the platforms from the entrance. The dais ward only triggers when someone steps onto the dais. If the hound appears, pause reinforcements until it is gone.
+- **Purge the Knoll.** Recover the Infernal scroll and translation journal from the Gaoler. With both texts, Edith can lead the ritual from the mission after an hour of preparation and recitation. If the party has only the original, the bound tutor can supply the missing pronunciation and help transcribe it. The purge clears the spores already in the village. Moreden’s cure and Edith’s care still matter to those already ill.
+
+### Floor 3 map key
+
+| No. | Location | What to run |
+| ---: | --- | --- |
+| 41 | **Lower Landing** | The stair ascends to the gated lower stair on Floor 2. |
+| 42 | **Iron Hall** | The west door leads to the old Gaoler’s watch. The east branch serves isolation. |
+| 43 | **Gaoler’s Watch** | The Gaoler demands a purpose for entering. Show him proof of the outbreak, such as Moreden’s cure and a description of the red fingertips, and ask for help. He hands over the scroll and journal if the party agrees to destroy the source. He lends his chamber key if they ask for help reading the ritual. His possessions can also be recovered if he falls. He holds this room rather than pursuing fugitives. |
+| 44 | **Summoning Chamber** | The Infernal seal opens only for the Gaoler’s key. Lockpicks and Knock fail. The bound bone devil recognizes the journal and can check the ritual’s pronunciation. It asks permission to finish the Gaoler’s final lesson and demonstrates without leaving the circle. It cannot cross the intact circle. If the PCs disrupt it, the devil departs through the circle once free. |
+| 45 | **Isolation Hall** | Sound carries through the food slots. Let the party hear the Dirk before approaching his door. |
+| 46 | **Isolation Cells** | Empty. The spoon holds a bit of oily rag that can be used as a wick. Scratches show where prisoners counted meals. |
+| 47 | **The Dirk’s Cell** | The Dirk remains inside unless the door is opened. He can describe the painted sunrise and the draft through the bricked arch. He will trade one clue for news of the world above. If freed he demands a clear route out, fights only to escape, and leaves the lower gaol. He has no key needed for the main objectives. |
+| 48 | **Old Processional** | The east gallery leads to the vault and carries the transmat clue. Toward the west the floor slopes gently toward water. |
+| 49 | **Well Passage** | The north passage goes to the farm root cellar. The pump is immediately south. |
+| 50 | **Root Cellar Approach** | Moving quietly leaves the mold undisturbed. The cellar lies at the north end. |
+| 51 | **Mortemer’s Root Cellar** | The chute connects to Hob’s Close above and is too steep to climb without a rope or climbing gear. The slate records that Mortemer traced the growth back to an old chamber beyond a tiled sunrise. Use the note as a clue toward the east gallery. He worked on a remedy here. The recipe and vials are in the locked Floor 1 desk drawer. |
+| 52 | **Pumping Station** | The service wheel diverts water through a side race in Corridor B. Turning it is audible at the cistern and creates a brief current the party can use to float a line or bait. The waste pit opens west. |
+| 53 | **Waste Pit** | The Gaoler’s otyugh lets the party pass for a meal or if the Gaoler vouches for them. It warns once before attacking and stops if the party retreats. It does not leave the pit. A rope can cushion or control a descent from the kitchen. |
+| 54 | **Corridor B** | The cube is 12 ft. wide, 12 ft. long and 8 ft. high, with 16 ft. of clearance overhead. It patrols between the pump and cistern and stops at their thresholds. Rulstra’s severed arm carries the vault key and wears a ruby ring of fire resistance. Observe a full pass to learn its route. From the ledge a hooked line has a clean shot at the hand as it passes. |
+| 55 | **Cistern** | Anyone testing the draft can find the cistern phantasm. It looks solid even after disbelief. On discovery, reveal the Cistern Phantasm route. The dry rim connects the passage to the arch. |
+| 56 | **Cistern Phantasm Stair** | The stair climbs to a ledge 12 ft. above Corridor B. |
+| 57 | **Cistern Service Ledge** | The arm passes within reach of a line or pole with a hook. A deliberate attempt from above is DC 12 Dexterity. Failure costs a pass of the cube. If they secured their line they can reel it in and try again. |
+| 58 | **Sunrise Gallery** | The border reads 1, 2, 3, 5, 7, …, 17, 19, 23, 29, 31. The omitted 11 and 13 mark where to doubt the wall. Touching it while expecting stone finds stone. A PC who deliberately steps through while disbelieving can pass. If the table stalls, Mortemer’s slate points to the sunrise and a change in the draft marks the missing tiles. |
+| 59 | **Rakshasa’s Vault** | Rulstra’s key from Corridor B opens the vault. Her raiders took the best pieces. A silver bowl (25 gp), 48 gp, and a Potion of Climbing remain in a shallow drawer. |
+| 60 | **Transmat Phantasm** | Discover the Sunrise Phantasm route when a character enters by disbelieving the wall. |
+| 61 | **Transmat Room** | The Spore Mother directs the brood from the platforms. A PC can use an action at the entrance to lower the platforms, ending her half cover. The inert dais is not needed to fight her. Anyone stepping onto it triggers the hell hound ward. Lowering the platforms leaves the dais in place. End the source by destroying the Mother. The local growth goes slack, but the spores already in town still need the purge. |
+| 62 | **Provisions Cellar** | The Kitchen’s service stair is the only ordinary exit. This storeroom has no passage to the rest of the lair. A sealed jar holds a coil of clean cord and two waxed candles. |
+| 63 | **Stripped Chamber** | A dry alcove offers cover from the central passage and somewhere to compare the Gaoler’s journal with the scroll. A small scorched devil may retreat here if encountered. |
+
+### Floor 3 monster notes
+
+**The Gaoler.** Medium undead. AC 14, HP 30 (4d8 + 12), speed 25 ft. Warder’s blade: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) slashing. Once per encounter he can use a bonus action to call one warder, who enters at the start of his next turn. He accepts a truce once bloodied if the PCs explain why they need the ritual. **Loot.** The Rakshasa’s ritual scroll, the Gaoler’s translation journal, and the key to the Summoning Chamber.
+
+**Lower Watch Warder.** Medium undead. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. Remains motionless until called by the Gaoler.
+
+**The Dirk.** Medium undead. AC 13, HP 22 (4d8 + 4), speed 30 ft. Dirk: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) piercing. Once per encounter on a hit he can move up to 10 ft. without provoking opportunity attacks. He uses this to reach the exit. The cell door can be picked with a DC 13 Dexterity (thieves’ tools) check.
+
+**The Gaoler’s Otyugh.** Large aberration. AC 13, HP 30 (4d10 + 8), speed 20 ft. Tentacle: +4 to hit, reach 10 ft. Hit 5 (1d6 + 2) bludgeoning. It can instead grapple on a hit (escape DC 12) and deal no damage. It can hold one target at a time. It speaks telepathically within the pit and bargains for food. It releases a grapple and withdraws at half HP if given space.
+
+**Corridor B Cube.** Large ooze. AC 6, HP 30 (4d10 + 8), speed 15 ft. Pseudopod: +3 to hit, reach 5 ft. Hit 5 (2d4) acid. Instead, it may advance into an occupied space. DC 12 Dexterity save. On success, step into an unoccupied space within 5 ft. On failure, the creature is engulfed, restrained, and takes 5 (2d4) acid at the start of each of its turns. Escape uses an action and a DC 12 Strength check. An adjacent ally can use an action and the same check to pull them free. The cube stays in Corridor B. If it engulfs someone it pauses for one round, giving the other PC time to pull their companion clear. **Loot.** Rulstra’s vault key and ruby ring of fire resistance.
+
+**The Spore Mother.** Medium plant. AC 13, HP 33 (6d8 + 6), speed 20 ft. Spore ray: +4 to hit, range 30 ft. Hit 5 (1d8 + 1) necrotic. Tendril: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) bludgeoning. She has half cover on the platform. Start with two brood. On round 2 a third brood steps from a circle if fewer than three enemies are active. On round 3 the circle can produce one ember imp under the same limit. Each reserve enters at most once and takes its normal initiative. She targets the closest active threat and is willing to give up cover if both PCs stay at the entrance.
+
+**Spore Brood 1 (three).** Small plant. AC 11, HP 4 (1d6 + 1), speed 20 ft. Claw: +3 to hit, reach 5 ft. Hit 2 (1d4) slashing. Active when the Mother engages.
+
+**Circle Ember Imp.** Tiny fiend. AC 12, HP 7 (2d4 + 2), speed 20 ft., fly 30 ft. Ember: +3 to hit, range 20 ft. Hit 3 (1d6) fire. Reserve for round 3.
+
+**Dais Hell Hound.** Medium fiend. AC 13, HP 15 (2d8 + 6), speed 35 ft. Bite: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) piercing. Cinder breath (once per appearance): 10-ft. cone, DC 12 Dexterity save, 5 (2d4) fire on a failure, half on a success. Dormant until someone steps onto the dais. If triggered during the boss fight, delay any remaining reserves while the hound is active. It attacks intruders who press toward the dais, stays inside the room, and vanishes when the last intruder leaves. The ward then resets.
+
+### Floor 3 wandering monsters
+
+There is a 17% chance of a wandering encounter when a check is called for. Roll 1d4 on a hit.
+
+| d4 | Encounter |
+| ---: | --- |
+| 1 | **1 old warder**. A skeleton listens at a doorway. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. |
+| 2 | **2 spore brood**. Two fungal shapes moving in single file. Each: Small plant. AC 11, HP 4 (1d6 + 1), speed 20 ft. Claw: +3 to hit, reach 5 ft. Hit 2 (1d4) slashing. |
+| 3 | **1 ember imp**. A lesser devil looking for an opening back to its circle. Tiny fiend. AC 12, HP 7 (2d4 + 2), speed 20 ft., fly 30 ft. Ember: +3 to hit, range 20 ft. Hit 3 (1d6) fire. It flees when struck. |
+| 4 | **The cube passes**. Outside Corridor B, the party hears the faint drag of the cube from the water passages. On Corridor B, advance the existing cube to the nearer end of its route. If it is dead, use the old warder entry. |
