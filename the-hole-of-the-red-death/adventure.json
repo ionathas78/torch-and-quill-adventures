@@ -2027,7 +2027,9 @@
       "description": "The old Gaoler studies you from beside his writing table, a ring of keys in his hand.",
       "gmNotes": "Medium undead. AC 14, HP 30 (4d8 + 12), speed 25 ft. Warder’s blade: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) slashing. Once per encounter he can use a bonus action to call one warder, who enters at the start of his next turn. He accepts a truce once bloodied if the PCs explain why they need the ritual.",
       "maxHitPoints": 30,
-      "loot": "The Rakshasa’s ritual scroll, the Gaoler’s translation journal, and the key to the Summoning Chamber."
+      "loot": "The Rakshasa’s ritual scroll, the Gaoler’s translation journal, and the key to the Summoning Chamber.",
+      "image": "./art/monsters/ancient-gaoler.webp",
+      "imageAlt": "The Gaoler stands in a worn warder’s coat, holding a ring of iron keys."
     },
     {
       "id": "lower-watch-warder",
@@ -2055,7 +2057,9 @@
       "tile": "dirks-cell",
       "description": "The undead prisoner balances a dirk across his knuckles.",
       "gmNotes": "Medium undead. AC 13, HP 22 (4d8 + 4), speed 30 ft. Dirk: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) piercing. Once per encounter on a hit he can move up to 10 ft. without provoking opportunity attacks. He uses this to reach the exit. The cell door can be picked with a DC 13 Dexterity (thieves’ tools) check.",
-      "maxHitPoints": 22
+      "maxHitPoints": 22,
+      "image": "./art/monsters/dragan-the-dirk.webp",
+      "imageAlt": "The undead prisoner balances a dirk on the fingertips of one hand."
     },
     {
       "id": "gaolers-otyugh",
@@ -2064,7 +2068,9 @@
       "tile": "waste-pit",
       "description": "A single eyestalk rises from the refuse.",
       "gmNotes": "Large aberration. AC 13, HP 30 (4d10 + 8), speed 20 ft. Tentacle: +4 to hit, reach 10 ft. Hit 5 (1d6 + 2) bludgeoning. It can instead grapple on a hit (escape DC 12) and deal no damage. It can hold one target at a time. It speaks telepathically within the pit and bargains for food. It releases a grapple and withdraws at half HP if given space.",
-      "maxHitPoints": 30
+      "maxHitPoints": 30,
+      "image": "./art/monsters/gaolers-otyugh.webp",
+      "imageAlt": "A squat, three-legged creature raises one eyestalk and two thorny tentacles above the refuse."
     },
     {
       "id": "corridor-b-cube",
