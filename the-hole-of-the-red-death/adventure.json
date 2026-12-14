@@ -727,7 +727,7 @@
       ],
       "ingress": "lower-landing",
       "numberedLabels": true,
-      "corridorImage": "./art/floor-1/stone-passage.webp",
+      "corridorImage": "./art/floor-3/andesite-passage.webp",
       "gmNotes": "Warm air, polished charcoal andesite, and 24-ft coffered ceilings distinguish the original lair. Black marble marks important doorframes and ritual work. Map units represent 6 ft. Start with the existing two-PC encounter limits. Recover the Gaoler’s ritual and destroy the Spore Mother.",
       "tiles": [
         {
@@ -2170,7 +2170,9 @@
       "description": "Cool air brushes the mortar joints.",
       "gmNotes": "A PC can disbelieve the masonry and pass onto the secret stair.",
       "fixed": true,
-      "discovery": "The draft is coming straight through the apparent bricks."
+      "discovery": "The draft is coming straight through the apparent bricks.",
+      "image": "./art/features/bricked-arch.webp",
+      "imageAlt": "Old brick and mortar fill a stone arch at the edge of dark water."
     },
     {
       "id": "platform-lever",
@@ -2180,7 +2182,9 @@
       "description": "A carved relief beside a stone lever shows platforms raised and flush with the floor.",
       "gmNotes": "A creature beside the lever can use an action to lower the platforms. They stay lowered until the lever is pulled again.",
       "fixed": true,
-      "discovery": "The raised platforms can be lowered from here."
+      "discovery": "The raised platforms can be lowered from here.",
+      "image": "./art/features/platform-lever.webp",
+      "imageAlt": "Beside a stone lever, a carved relief shows a raised platform and one level with the floor."
     },
     {
       "id": "transmat-dais",
@@ -2212,7 +2216,9 @@
       "tile": "pumping-station",
       "description": "A wheel opens a side race into the cistern passage.",
       "gmNotes": "Work it as an action. The current runs until the wheel is closed. It can float bait or a line down Corridor B.",
-      "fixed": true
+      "fixed": true,
+      "image": "./art/features/service-wheel.webp",
+      "imageAlt": "A heavy iron handwheel projects over a narrow stone trough."
     },
     {
       "id": "scrap-chute-descent",
