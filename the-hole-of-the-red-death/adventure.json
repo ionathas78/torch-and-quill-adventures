@@ -1100,7 +1100,9 @@
             4.8
           ],
           "description": "A sharp line of cold air meets you at the door. Frost traces the inner faces of sealed crocks.",
-          "gmNotes": "The provisions cellar opens directly off the lower kitchen. Cooling magic is woven into its door trim. The general warmth of the lair stops here. A sealed jar holds clean cord and two waxed candles."
+          "gmNotes": "The provisions cellar opens directly off the lower kitchen. Cooling magic is woven into its door trim. The general warmth of the lair stops here. A sealed jar holds clean cord and two waxed candles.",
+          "image": "./art/floor-3/provisions-cellar.webp",
+          "imageAlt": "Frost follows the inside of the etched doorway. Sealed clay crocks sit on otherwise bare stone shelves."
         },
         {
           "number": 63,
@@ -1167,7 +1169,9 @@
           ],
           "links": [
             "provisions-cellar"
-          ]
+          ],
+          "image": "./art/floor-3/lower-kitchen.webp",
+          "imageAlt": "A cold stone hearth faces a worktable, with a high serving hatch and a level doorway into the provisions cellar."
         },
         {
           "number": 67,
