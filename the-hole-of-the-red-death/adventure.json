@@ -591,7 +591,7 @@
         },
         {
           "id": "provisions-stair",
-          "name": "Provisions Stair",
+          "name": "Bricked Service Stair",
           "kind": "corridor",
           "bounds": [
             15,
@@ -599,14 +599,11 @@
             2,
             2
           ],
-          "description": "A short service stair goes down into cooler air.",
-          "gmNotes": "This service stair ends in the separate Provisions Cellar on Floor 3.",
+          "description": "The old service steps end at a wall of later brick.",
+          "gmNotes": "These steps no longer connect to the lower lair. The original provisions cellar opens directly off the lower kitchen.",
           "number": 33,
           "image": "./art/features/warders-stairway.webp",
-          "imageAlt": "Uneven stone steps between worn prison walls.",
-          "links": [
-            "provisions-cellar"
-          ]
+          "imageAlt": "Uneven stone steps between worn prison walls."
         },
         {
           "id": "wards-shrine",
@@ -731,7 +728,7 @@
       "ingress": "lower-landing",
       "numberedLabels": true,
       "corridorImage": "./art/floor-1/stone-passage.webp",
-      "gmNotes": "The rakshasa’s passages are 12 ft. wide and 24 ft. high. Each map square on this floor represents 6 ft. For two PCs, run named encounters in their own rooms and use their listed reinforcement limits. Recover the Gaoler’s scroll and journal to purge the Knoll. Destroy the Spore Mother to end new outbreaks. Moreden’s cure still treats individuals.",
+      "gmNotes": "Warm air, polished charcoal andesite, and 24-ft coffered ceilings distinguish the original lair. Black marble marks important doorframes and ritual work. Map units represent 6 ft. Start with the existing two-PC encounter limits. Recover the Gaoler’s ritual and destroy the Spore Mother.",
       "tiles": [
         {
           "number": 41,
@@ -739,13 +736,16 @@
           "name": "Lower Landing",
           "kind": "corridor",
           "bounds": [
-            18,
-            2,
-            2,
-            4
+            18.1,
+            2.1,
+            1.8,
+            3.8
           ],
           "description": "Steps end between two heavy stone jambs. A band of dwarven masonry gives way to older stone.",
-          "gmNotes": "The stair ascends to the gated lower stair on Floor 2."
+          "gmNotes": "The stair ascends to the gated lower stair on Floor 2.",
+          "links": [
+            "iron-hall"
+          ]
         },
         {
           "number": 42,
@@ -753,27 +753,32 @@
           "name": "Iron Hall",
           "kind": "corridor",
           "bounds": [
-            18,
-            6,
-            2,
-            6
+            18.1,
+            6.1,
+            1.8,
+            5.8
           ],
           "description": "Iron door straps have left black streaks on the stone. A cold draft carries the sound of water.",
-          "gmNotes": "The west door leads to the old Gaoler’s watch. The east branch serves isolation."
+          "gmNotes": "The former servants’ quarters lie west and the menagerie aisle lies east. The Old Processional opens to the south.",
+          "links": [
+            "servants-warders-quarters",
+            "isolation-hall",
+            "old-processional"
+          ]
         },
         {
           "number": 43,
           "id": "gaolers-watch",
-          "name": "Gaoler’s Watch",
+          "name": "Gaoler’s Private Study",
           "kind": "room",
           "bounds": [
-            12,
-            6,
-            6,
-            4
+            1.1,
+            8.1,
+            6.8,
+            4.8
           ],
-          "description": "A high-backed chair faces a rack of iron keys. A figure in an old gaoler’s coat straightens at the sound of footsteps.",
-          "gmNotes": "The Gaoler demands a purpose for entering. Show him proof of the outbreak, such as Moreden’s cure and a description of the red fingertips, and ask for help. He hands over the scroll and journal if the party agrees to destroy the source. He lends his chamber key if they ask for help reading the ritual. His possessions can also be recovered if he falls. He holds this room rather than pursuing fugitives."
+          "description": "A writing table and high-backed chair sit under thin gold lines cut into polished dark stone. The old Gaoler waits beside the chair.",
+          "gmNotes": "The Gaoler and Mortemer both favored this wing for the steady light and the concentration charms. The Gaoler demands a purpose for entering. Evidence of the outbreak and a promise to destroy its source can win the scroll and journal. He lends his Summoning Chamber key if the party asks for help reading the ritual. His possessions can also be recovered if he falls. He holds this room rather than pursuing fugitives."
         },
         {
           "number": 44,
@@ -781,10 +786,10 @@
           "name": "Summoning Chamber",
           "kind": "room",
           "bounds": [
-            11,
-            1,
-            6,
-            5
+            11.1,
+            1.1,
+            5.8,
+            4.8
           ],
           "description": "A slate rests beside an unbroken chalk circle. A thin figure inside taps a claw against a stone.",
           "gmNotes": "The Infernal seal opens only for the Gaoler’s key. Lockpicks and Knock fail. The bound bone devil recognizes the journal and can check the ritual’s pronunciation. It asks permission to finish the Gaoler’s final lesson and demonstrates without leaving the circle. It cannot cross the intact circle. If the PCs disrupt it, the devil departs through the circle once free."
@@ -792,30 +797,35 @@
         {
           "number": 45,
           "id": "isolation-hall",
-          "name": "Isolation Hall",
+          "name": "Menagerie Aisle",
           "kind": "corridor",
           "bounds": [
-            20,
-            8,
-            6,
-            2
+            20.1,
+            8.1,
+            5.8,
+            1.8
           ],
-          "description": "Narrow food slots pierce thick doors. A shallow groove runs from each threshold into a drain.",
-          "gmNotes": "Sound carries through the food slots. Let the party hear the Dirk before approaching his door."
+          "description": "Broad display arches frame the dwarven cell doors. Thin etched bands run down both jambs and across the thresholds.",
+          "gmNotes": "This was the menagerie viewing aisle. DC 12 Intelligence (Arcana) identifies the one-way wards. Their original keepers could pass, but creatures keyed to the enclosures could not leave. DC 14 identifies where the hinges severed the smaller wards and that the Dirk’s arch retains its complete inscription. The keeper’s passage leads straight to the arena.",
+          "links": [
+            "isolation-cells",
+            "dirks-cell",
+            "keepers-passage"
+          ]
         },
         {
           "number": 46,
           "id": "isolation-cells",
-          "name": "Isolation Cells",
+          "name": "Isolation Pens",
           "kind": "room",
           "bounds": [
-            21,
-            4,
-            3,
-            4
+            21.1,
+            4.1,
+            2.8,
+            3.8
           ],
-          "description": "The stone bunks are bare. One food slot has been jammed open with a wooden spoon.",
-          "gmNotes": "Empty. The spoon holds a bit of oily rag that can be used as a wick. Scratches show where prisoners counted meals."
+          "description": "Stone feeding troughs and keeper hatches survive behind the prison fittings.",
+          "gmNotes": "The dwarves converted the smaller menagerie pens into isolation cells. The hinge sockets broke their original wards. A wooden spoon still props open a food slot."
         },
         {
           "number": 47,
@@ -823,13 +833,13 @@
           "name": "The Dirk’s Cell",
           "kind": "room",
           "bounds": [
-            26,
-            6,
-            6,
-            4
+            26.1,
+            6.1,
+            5.8,
+            3.8
           ],
-          "description": "An old prisoner watches from the back wall, turning a blade in his hands.",
-          "gmNotes": "The Dirk remains inside unless the door is opened. He can describe the painted sunrise and the draft through the bricked arch. He will trade one clue for news of the world above. If freed he demands a clear route out, fights only to escape, and leaves the lower gaol. He has no key needed for the main objectives."
+          "description": "A high stone perch casts a shadow over the Dirk. A bronze hatch sits above it. The arch is etched all the way around.",
+          "gmNotes": "The dwarves bolted the keeper’s hatch from above. The ward is intact and keyed to the original captive species. It does not hold the Dirk if the iron door opens. He can describe the tiled sunrise and the draft through the bricked arch. He trades a clue for news of the world above. If freed, he demands a clear route out and fights only to escape."
         },
         {
           "number": 48,
@@ -837,13 +847,19 @@
           "name": "Old Processional",
           "kind": "corridor",
           "bounds": [
-            12,
-            12,
-            16,
-            2
+            12.1,
+            12.1,
+            15.8,
+            1.8
           ],
-          "description": "Square pillars frame a passage cut so cleanly that the joints are hard to see. Faded emblems face east.",
-          "gmNotes": "The east gallery leads to the vault and carries the transmat clue. Toward the west the floor slopes gently toward water."
+          "description": "Polished charcoal andesite rises to a coffered ceiling twenty-four feet above the floor. A narrow gallery overlooks the passage.",
+          "gmNotes": "The rakshasa flew to the original upper level. The main hall leads east to the Sunrise Gallery, west toward water, and south to the dining hall.",
+          "links": [
+            "well-passage",
+            "sunrise-gallery",
+            "stripped-chamber",
+            "guest-dining-hall"
+          ]
         },
         {
           "number": 49,
@@ -851,13 +867,17 @@
           "name": "Well Passage",
           "kind": "corridor",
           "bounds": [
-            8,
-            12,
-            4,
-            2
+            8.1,
+            12.1,
+            3.8,
+            1.8
           ],
-          "description": "A shallow channel runs along one wall. Stale air drifts from a short passage to the north.",
-          "gmNotes": "The north passage leads to the rakshasa’s chart room, later used by Mortemer. The pump is immediately south."
+          "description": "A shallow water channel runs beside the entrance to a southbound passage.",
+          "gmNotes": "The chart-room passage opens north. The South Bend turns into Corridor B. The pumping station opens off Corridor B.",
+          "links": [
+            "root-cellar-approach",
+            "south-bend"
+          ]
         },
         {
           "number": 50,
@@ -865,27 +885,31 @@
           "name": "Chart Room Passage",
           "kind": "corridor",
           "bounds": [
-            8,
-            8,
-            2,
-            4
+            8.1,
+            8.1,
+            1.8,
+            3.8
           ],
-          "description": "Fine brass ticks run along a dark stone wall. Pale growth has spread across the far threshold.",
-          "gmNotes": "The old survey marks continue into the chart room. Pale mold clings to the floor where the wall meets the paving."
+          "description": "Fine etchings follow recessed strips at the floor and ceiling. The air is still and warm.",
+          "gmNotes": "This passage serves the Gaoler’s private study and Mortemer’s chamber. Use the Living-Triggered Lighting note for all three spaces.",
+          "links": [
+            "gaolers-watch",
+            "mortemers-root-cellar"
+          ]
         },
         {
           "number": 51,
           "id": "mortemers-root-cellar",
-          "name": "Mortemer’s Study",
+          "name": "Mortemer’s Chamber",
           "kind": "room",
           "bounds": [
-            3,
-            5,
-            7,
-            3
+            3.1,
+            5.1,
+            6.8,
+            2.8
           ],
-          "description": "Curved lines and brass sockets mark a broad stone chart table. A slate covered in tiny handwriting rests beside a cold lamp.",
-          "gmNotes": "The rakshasa used this chamber to chart the transmat’s alignments. Mortemer set up his study around the original stone chart table. His slate traces the growth back to the chamber beyond the tiled sunrise in the east gallery. He worked on a remedy here. The recipe and vials are in the locked Floor 1 desk drawer."
+          "description": "A wide stone chart table is marked with brass sockets and arcs. Mortemer’s slate lies beside a cold lamp.",
+          "gmNotes": "Mortemer took over the rakshasa’s chart room as a study. The slate traces the growth to the chamber beyond the tiled sunrise. Mortemer worked on a remedy here. The recipe and vials are in the locked Floor 1 desk drawer."
         },
         {
           "number": 52,
@@ -893,27 +917,30 @@
           "name": "Pumping Station",
           "kind": "room",
           "bounds": [
-            3,
-            14,
-            7,
-            5
+            1.1,
+            20.1,
+            4.8,
+            4.8
           ],
           "description": "Dwarven pump rods rise beside a well shaft. An iron service wheel sits above a stone trough.",
-          "gmNotes": "The service wheel diverts water through a side race in Corridor B. Turning it is audible at the cistern and creates a brief current the party can use to float a line or bait. The waste pit opens west."
+          "gmNotes": "The pumping station opens off the west wall of Corridor B. The service wheel diverts water through a side race. Turning it is audible at the cistern and creates a brief current that can float a line or bait.",
+          "links": [
+            "corridor-b"
+          ]
         },
         {
           "number": 53,
           "id": "waste-pit",
-          "name": "Waste Pit",
+          "name": "Old Arena / Waste Pit",
           "kind": "room",
           "bounds": [
-            0,
-            14,
-            3,
-            6
+            26.1,
+            0.1,
+            9.8,
+            5.8
           ],
-          "description": "The kitchen chute ends above a heap of rubbish. Something in the heap asks, directly in your thoughts, whether you brought supper.",
-          "gmNotes": "The Gaoler’s otyugh lets the party pass for a meal or if the Gaoler vouches for them. It warns once before attacking and stops if the party retreats. It does not leave the pit. A rope can cushion or control a descent from the kitchen."
+          "description": "Old fighting bays ring a pit full of refuse. The keeper’s gate is on the west side. Something in the heap asks, directly in your thoughts, whether you brought supper.",
+          "gmNotes": "The rakshasa’s arena took creatures directly from the menagerie by the keeper’s passage. The later kitchen chute empties here. The Gaoler’s otyugh lets the party pass for a meal or if the Gaoler vouches for them. It warns before attacking, stops if the party retreats, and stays in the pit. A rope can control a descent from the upstairs kitchen."
         },
         {
           "number": 54,
@@ -921,13 +948,16 @@
           "name": "Corridor B",
           "kind": "corridor",
           "bounds": [
-            6,
-            19,
-            2,
-            8
+            6.1,
+            21.1,
+            1.8,
+            5.8
           ],
           "description": "The lower eight feet of the passage are scrubbed clean. A skeletal hand with a bright ring drifts toward you.",
-          "gmNotes": "The cube is 12 ft. wide, 12 ft. long and 8 ft. high, with 16 ft. of clearance overhead. It patrols between the pump and cistern and stops at their thresholds. Rulstra’s severed arm carries the vault key and wears a ruby ring of fire resistance. Observe a full pass to learn its route. From the ledge a hooked line has a clean shot at the hand as it passes."
+          "gmNotes": "The cube is 12 ft. wide, 12 ft. long and 8 ft. high, with 16 ft. of clearance overhead. It patrols between the pump and cistern and stops at their thresholds. Rulstra’s severed arm carries the vault key and wears a ruby ring of fire resistance. Observe a full pass to learn its route. From the ledge a hooked line has a clean shot at the hand as it passes.",
+          "links": [
+            "cistern"
+          ]
         },
         {
           "number": 55,
@@ -935,10 +965,10 @@
           "name": "Cistern",
           "kind": "room",
           "bounds": [
-            3,
-            27,
-            10,
-            6
+            2.1,
+            27.1,
+            7.8,
+            5.8
           ],
           "description": "Black water laps at the dry rim. A draft slips between the joints of a bricked-up arch.",
           "gmNotes": "Anyone testing the draft can find the cistern phantasm. It looks solid even after disbelief. On discovery, reveal the Cistern Phantasm route. The dry rim connects the passage to the arch."
@@ -949,10 +979,10 @@
           "name": "Cistern Phantasm Stair",
           "kind": "corridor",
           "bounds": [
-            10,
-            25,
-            2,
-            2
+            8.1,
+            25.1,
+            1.8,
+            1.8
           ],
           "description": "Steps rise behind the false wall.",
           "gmNotes": "The stair climbs to a ledge 12 ft. above Corridor B."
@@ -963,13 +993,16 @@
           "name": "Cistern Service Ledge",
           "kind": "room",
           "bounds": [
-            9,
-            22,
-            4,
-            3
+            8.1,
+            22.1,
+            1.8,
+            2.8
           ],
           "description": "A narrow stone ledge overlooks the long scrubbed corridor.",
-          "gmNotes": "The arm passes within reach of a line or pole with a hook. A deliberate attempt from above is DC 12 Dexterity. Failure costs a pass of the cube. If they secured their line they can reel it in and try again."
+          "gmNotes": "The ledge stands 12 ft above Corridor B and joins the upper Processional. A hooked line or pole can take the hand from the passing cube with a DC 12 Dexterity check. Failure costs a pass. A secured line can be reeled in and tried again.",
+          "links": [
+            "upper-cistern-walk"
+          ]
         },
         {
           "number": 58,
@@ -977,13 +1010,17 @@
           "name": "Sunrise Gallery",
           "kind": "corridor",
           "bounds": [
-            28,
-            12,
-            6,
-            2
+            28.1,
+            12.1,
+            11.8,
+            1.8
           ],
           "description": "A tiled sunrise arcs over a mountain at the foot of a smooth stone wall. Numbers march around the border.",
-          "gmNotes": "The border reads 1, 2, 3, 5, 7, …, 17, 19, 23, 29, 31. The omitted 11 and 13 mark where to doubt the wall. Touching it while expecting stone finds stone. A PC who deliberately steps through while disbelieving can pass. If the table stalls, Mortemer’s slate points to the sunrise and a change in the draft marks the missing tiles."
+          "gmNotes": "The border reads 1, 2, 3, 5, 7, …, 17, 19, 23, 29, 31. The omitted 11 and 13 mark where to doubt the wall. Touching it while expecting stone finds stone. A PC who deliberately steps through while disbelieving can pass. If the table stalls, Mortemer’s slate points to the sunrise and a change in the draft marks the missing tiles.",
+          "links": [
+            "rakshasas-vault",
+            "scrying-room"
+          ]
         },
         {
           "number": 59,
@@ -991,10 +1028,10 @@
           "name": "Rakshasa’s Vault",
           "kind": "room",
           "bounds": [
-            34,
-            10,
-            6,
-            5
+            40.1,
+            10.1,
+            5.8,
+            3.8
           ],
           "description": "A painted panel hangs askew beside an old vault door. In the stone, a small lock has a ring of scratches.",
           "gmNotes": "Rulstra’s key from Corridor B opens the vault. Her raiders took the best pieces. A silver bowl (25 gp), 48 gp, and a Potion of Climbing remain in a shallow drawer."
@@ -1005,10 +1042,10 @@
           "name": "Transmat Phantasm",
           "kind": "corridor",
           "bounds": [
-            29,
-            14,
-            2,
-            2
+            35.1,
+            14.1,
+            1.8,
+            1.8
           ],
           "description": "The stone still looks solid as you step through. The air beyond smells of old smoke.",
           "gmNotes": "Discover the Sunrise Phantasm route when a character enters by disbelieving the wall."
@@ -1019,10 +1056,10 @@
           "name": "Transmat Room",
           "kind": "room",
           "bounds": [
-            25,
-            16,
-            12,
-            10
+            33.1,
+            16.1,
+            11.8,
+            9.8
           ],
           "description": "Scorched paw prints ring a dead dais. Fungal shelves crowd low stone platforms. A stone lever stands just inside the doorway.",
           "gmNotes": "The Spore Mother directs the brood from the platforms. A PC can use an action at the entrance to lower the platforms, ending her half cover. The inert dais is not needed to fight her. Anyone stepping onto it triggers the hell hound ward. Lowering the platforms leaves the dais in place. End the source by destroying the Mother. The local growth goes slack, but the spores already in town still need the purge."
@@ -1033,13 +1070,13 @@
           "name": "Provisions Cellar",
           "kind": "room",
           "bounds": [
-            40,
-            28,
-            5,
-            5
+            10.1,
+            25.1,
+            4.8,
+            4.8
           ],
-          "description": "The air here is cool and still. Empty hooks hang over cracked crocks and dry bins.",
-          "gmNotes": "The Kitchen’s service stair is the only ordinary exit. This storeroom has no passage to the rest of the lair. A sealed jar holds a coil of clean cord and two waxed candles."
+          "description": "A sharp line of cold air meets you at the door. Frost traces the inner faces of sealed crocks.",
+          "gmNotes": "The provisions cellar opens directly off the lower kitchen. Cooling magic is woven into its door trim. The general warmth of the lair stops here. A sealed jar holds clean cord and two waxed candles."
         },
         {
           "number": 63,
@@ -1047,13 +1084,194 @@
           "name": "Stripped Chamber",
           "kind": "room",
           "bounds": [
-            15,
-            14,
-            7,
-            4
+            27.1,
+            14.1,
+            4.8,
+            2.8
           ],
           "description": "Bronze pegs jut from a clean band in the wall. Whatever hung here was taken long ago.",
           "gmNotes": "A dry alcove offers cover from the central passage and somewhere to compare the Gaoler’s journal with the scroll. A small scorched devil may retreat here if encountered."
+        },
+        {
+          "number": 64,
+          "id": "scrying-room",
+          "kind": "room",
+          "description": "A shallow basin of black stone reflects a gilt coffer directly above it.",
+          "gmNotes": "The rakshasa used the basin for scrying. A character who examines it finds the worn places where viewers stood and a faint outline of the mountain from the Sunrise Gallery. The outline points the party back to the mosaic if they have missed it.",
+          "name": "Scrying Room",
+          "bounds": [
+            33.1,
+            6.1,
+            4.8,
+            5.8
+          ]
+        },
+        {
+          "number": 65,
+          "id": "guest-dining-hall",
+          "kind": "room",
+          "description": "A long table stands under gilt coffers. A high serving gallery runs along one wall.",
+          "gmNotes": "This hall measures 60 by 42 ft on the map. The lower kitchen opens west. A screened passage leads south to the private wing. The serving hatch and balcony are on the mezzanine.",
+          "name": "Guest Dining Hall",
+          "bounds": [
+            15.1,
+            14.1,
+            9.8,
+            6.8
+          ],
+          "links": [
+            "lower-kitchen",
+            "screened-passage"
+          ]
+        },
+        {
+          "number": 66,
+          "id": "lower-kitchen",
+          "kind": "room",
+          "description": "A broad stone hearth faces a worktable. A service hatch opens high above the counter.",
+          "gmNotes": "The dining hall is east. The provisions cellar opens off the south wall at the same elevation. The hatch was built for flying servants. The prison kitchen and its scrap chute are on Floor 2.",
+          "name": "Lower Kitchen",
+          "bounds": [
+            10.1,
+            20.1,
+            4.8,
+            4.8
+          ],
+          "links": [
+            "provisions-cellar"
+          ]
+        },
+        {
+          "number": 67,
+          "id": "screened-passage",
+          "kind": "corridor",
+          "description": "A stone screen interrupts the view into the chamber beyond.",
+          "gmNotes": "The screen gives the private chamber a little privacy from the dining hall.",
+          "name": "Screened Passage",
+          "bounds": [
+            21.1,
+            21.1,
+            1.8,
+            1.8
+          ],
+          "links": [
+            "mystics-bedchamber"
+          ]
+        },
+        {
+          "number": 68,
+          "id": "mystics-bedchamber",
+          "kind": "room",
+          "description": "A dais fills the far end of the bedchamber. Two doors sit in the side walls near its back corners.",
+          "gmNotes": "The bedchamber is 48 by 36 ft. Its left and right doors lead to the personal attendants’ rooms. A high doorway opens onto the mezzanine’s private landing.",
+          "name": "Mystic’s Bedchamber",
+          "bounds": [
+            21.1,
+            23.1,
+            7.8,
+            5.8
+          ],
+          "links": [
+            "left-attendant-room",
+            "right-attendant-room"
+          ]
+        },
+        {
+          "number": 69,
+          "id": "left-attendant-room",
+          "kind": "room",
+          "description": "A narrow sleeping platform sits beside an empty niche.",
+          "gmNotes": "The door opens near the rear of the bedchamber’s left wall.",
+          "name": "Left Attendant Room",
+          "bounds": [
+            17.1,
+            26.1,
+            3.8,
+            2.8
+          ]
+        },
+        {
+          "number": 70,
+          "id": "right-attendant-room",
+          "kind": "room",
+          "description": "One wall holds a sleeping platform and another an inlaid shelf.",
+          "gmNotes": "The door opens near the rear of the bedchamber’s right wall.",
+          "name": "Right Attendant Room",
+          "bounds": [
+            29.1,
+            26.1,
+            3.8,
+            2.8
+          ]
+        },
+        {
+          "number": 71,
+          "id": "keepers-passage",
+          "kind": "corridor",
+          "description": "The floor here is worn smooth between the pens and a heavy gate.",
+          "gmNotes": "The rakshasa’s keepers moved captive creatures directly from the menagerie into the arena by this passage. The gate separates the otyugh’s pit from the old pens.",
+          "name": "Keeper’s Passage",
+          "bounds": [
+            24.1,
+            3.1,
+            1.8,
+            4.8
+          ],
+          "links": [
+            "waste-pit"
+          ]
+        },
+        {
+          "number": 72,
+          "id": "servants-warders-quarters",
+          "kind": "room",
+          "description": "Low sleeping platforms line the walls beneath dwarven pegs and weapon brackets. A stone stair rises to the mezzanine.",
+          "gmNotes": "The rakshasa housed servants here. The dwarves refitted the chamber as their on-duty warders’ quarters and put in the stair. The warders’ other outbuildings stood above ground, separate from the gaol. The smaller personal attendants’ rooms remain attached to the mystic’s bedchamber.",
+          "name": "Servants’ / Warders’ Quarters",
+          "bounds": [
+            12.1,
+            6.1,
+            5.8,
+            3.8
+          ],
+          "links": [
+            "summoning-chamber",
+            "upper-processional"
+          ]
+        },
+        {
+          "number": 74,
+          "id": "south-bend",
+          "kind": "corridor",
+          "description": "A passage curves south and out of sight.",
+          "gmNotes": "Continue around the corner to Corridor B. The pumping station is a side room off that hall.",
+          "name": "South Bend",
+          "bounds": [
+            8.1,
+            14.1,
+            1.8,
+            6.8
+          ],
+          "links": [
+            "south-bend-turn"
+          ]
+        },
+        {
+          "number": 75,
+          "id": "south-bend-turn",
+          "kind": "corridor",
+          "description": "The bend turns into a passage scrubbed bare along the lower walls.",
+          "gmNotes": "The change in the stone marks the start of the cube’s route. The cube keeps to Corridor B.",
+          "name": "South Bend Turn",
+          "bounds": [
+            6.1,
+            19.1,
+            1.8,
+            1.8
+          ],
+          "links": [
+            "corridor-b"
+          ]
         }
       ],
       "wanderingMonsters": {
@@ -1079,6 +1297,131 @@
           }
         ]
       }
+    },
+    {
+      "id": "rakshasas-mezzanine",
+      "name": "Floor 3 · Mezzanine",
+      "size": [
+        23,
+        12
+      ],
+      "ingress": "upper-processional",
+      "numberedLabels": true,
+      "gmNotes": "The rakshasa used flight to reach the gallery 12 ft above the main floor. The dwarves put a visible stair in the warders’ quarters. A second approach runs through the hidden cistern stair and ledge.",
+      "tiles": [
+        {
+          "number": 73,
+          "id": "upper-library",
+          "kind": "room",
+          "name": "Library",
+          "bounds": [
+            16.1,
+            0.1,
+            5.8,
+            2.8
+          ],
+          "description": "High shelves arc around a recessed reading table. Brass rails hold narrow ladders against the shelves.",
+          "gmNotes": "The rakshasa flew to this upper room. The library holds charts of the lower lair and working notes on the transmat. A leaf marked 11 and 13 gives another clue to the missing places on the Sunrise Gallery mosaic."
+        },
+        {
+          "number": 76,
+          "id": "upper-processional",
+          "kind": "corridor",
+          "name": "Upper Processional",
+          "bounds": [
+            5.1,
+            5.1,
+            5.8,
+            1.8
+          ],
+          "description": "A stone balcony overlooks the Old Processional. Narrow upper doorways open into the warm dark.",
+          "gmNotes": "The dwarven stair descends to the warders’ quarters. The gallery also meets the cistern ledge, the Sunrise overlook, the dining balcony, and the upper keeper’s hatch.",
+          "links": [
+            "upper-keepers-hatch",
+            "upper-dining-balcony",
+            "upper-sunrise-overlook"
+          ]
+        },
+        {
+          "number": 77,
+          "id": "upper-keepers-hatch",
+          "kind": "room",
+          "name": "Bolted Keeper’s Hatch",
+          "bounds": [
+            9.1,
+            0.1,
+            2.8,
+            2.8
+          ],
+          "description": "Iron bolts pin a bronze hatch over the old enclosure.",
+          "gmNotes": "The hatch overlooks the Dirk’s chamber. It is bolted on this side. If the PCs open it and climb down, use the GM movement controls to place them in the cell below."
+        },
+        {
+          "number": 78,
+          "id": "upper-dining-balcony",
+          "kind": "room",
+          "name": "Dining Balcony & Service Hatch",
+          "bounds": [
+            9.1,
+            8.1,
+            5.8,
+            2.8
+          ],
+          "description": "A stone gallery runs above the great table and passes a high service hatch.",
+          "gmNotes": "The service hatch gives a view into the lower kitchen. The gallery continues to the private landing.",
+          "links": [
+            "upper-private-landing"
+          ]
+        },
+        {
+          "number": 79,
+          "id": "upper-private-landing",
+          "kind": "corridor",
+          "name": "Private Landing",
+          "bounds": [
+            16.1,
+            8.1,
+            3.8,
+            1.8
+          ],
+          "description": "A shallow stone landing looks down into the mystic’s bedchamber.",
+          "gmNotes": "This high entrance served the mystic. The drop to the bedchamber floor is 12 ft."
+        },
+        {
+          "number": 80,
+          "id": "upper-sunrise-overlook",
+          "kind": "corridor",
+          "name": "Sunrise Overlook",
+          "bounds": [
+            16.1,
+            5.1,
+            4.8,
+            1.8
+          ],
+          "description": "The tiled sunrise is visible below. From here the missing spaces in the border stand out.",
+          "gmNotes": "The overlook opens into the library. It offers a clear view of the false wall below.",
+          "links": [
+            "upper-library"
+          ]
+        },
+        {
+          "number": 81,
+          "id": "upper-cistern-walk",
+          "kind": "corridor",
+          "name": "Walk to the Cistern Ledge",
+          "bounds": [
+            1.1,
+            5.1,
+            2.8,
+            1.8
+          ],
+          "description": "A short upper walk joins the old gallery to the cistern ledge.",
+          "gmNotes": "The ledge and the upper walk are at the same height. The concealed cistern stair is the second way between the main floor and the mezzanine.",
+          "links": [
+            "upper-processional"
+          ]
+        }
+      ]
     }
   ],
   "secrets": [
@@ -1615,35 +1958,11 @@
       "imageAlt": "Uneven stone steps between worn prison walls."
     },
     {
-      "id": "egress-stairway-provisions-stair",
-      "type": "stairway",
-      "name": "Stairway down",
-      "tile": "provisions-stair",
-      "direction": "down",
-      "destination": "provisions-cellar",
-      "fixed": true,
-      "description": "Connects to Provisions Cellar.",
-      "image": "./art/features/warders-stairway.webp",
-      "imageAlt": "Uneven stone steps between worn prison walls."
-    },
-    {
-      "id": "egress-stairway-provisions-cellar",
-      "type": "stairway",
-      "name": "Stairway up",
-      "tile": "provisions-cellar",
-      "direction": "up",
-      "destination": "provisions-stair",
-      "fixed": true,
-      "description": "Connects to Provisions Stair.",
-      "image": "./art/features/warders-stairway.webp",
-      "imageAlt": "Uneven stone steps between worn prison walls."
-    },
-    {
       "id": "ancient-gaoler",
       "name": "The Gaoler",
       "type": "monster",
       "tile": "gaolers-watch",
-      "description": "The old Gaoler grips a ring of keys and studies you.",
+      "description": "The old Gaoler studies you from beside his writing table, a ring of keys in his hand.",
       "gmNotes": "Medium undead. AC 14, HP 30 (4d8 + 12), speed 25 ft. Warder’s blade: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) slashing. Once per encounter he can use a bonus action to call one warder, who enters at the start of his next turn. He accepts a truce once bloodied if the PCs explain why they need the ritual.",
       "maxHitPoints": 30,
       "loot": "The Rakshasa’s ritual scroll, the Gaoler’s translation journal, and the key to the Summoning Chamber."
@@ -1652,9 +1971,9 @@
       "id": "lower-watch-warder",
       "name": "Lower Watch Warder",
       "type": "monster",
-      "tile": "gaolers-watch",
+      "tile": "servants-warders-quarters",
       "description": "A skeleton in a warder’s coat stands motionless near the wall.",
-      "gmNotes": "Medium undead. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. Remains motionless until called by the Gaoler.",
+      "gmNotes": "Medium undead. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. Move it into the private study when the Gaoler calls for it. It enters at the start of his next turn.",
       "maxHitPoints": 7,
       "image": "./art/monsters/warder-skeleton.webp",
       "imageAlt": "A skeleton in a warder’s coat with a sword."
@@ -1816,6 +2135,103 @@
       "gmNotes": "Use after the party commits to the descent. A rope makes the landing controlled. Otherwise the fall into the soft refuse deals 2 (1d4) bludgeoning per creature; place the party in the pit and give the otyugh its warning.",
       "destination": "waste-pit",
       "fixed": true
+    },
+    {
+      "id": "egress-stairway-servants-warders-quarters",
+      "type": "stairway",
+      "tile": "servants-warders-quarters",
+      "destination": "upper-processional",
+      "direction": "up",
+      "name": "Dwarven Stair to the Mezzanine",
+      "description": "Leads to Upper Processional.",
+      "fixed": true
+    },
+    {
+      "id": "egress-stairway-upper-processional",
+      "type": "stairway",
+      "tile": "upper-processional",
+      "destination": "servants-warders-quarters",
+      "direction": "down",
+      "name": "Dwarven Stair to the Warders’ Quarters",
+      "description": "Leads to Servants’ / Warders’ Quarters.",
+      "fixed": true
+    },
+    {
+      "id": "egress-stairway-cistern-service-ledge",
+      "type": "stairway",
+      "tile": "cistern-service-ledge",
+      "destination": "upper-cistern-walk",
+      "direction": "up",
+      "name": "Continue onto the Mezzanine",
+      "description": "Leads to Walk to the Cistern Ledge.",
+      "fixed": true
+    },
+    {
+      "id": "egress-stairway-upper-cistern-walk",
+      "type": "stairway",
+      "tile": "upper-cistern-walk",
+      "destination": "cistern-service-ledge",
+      "direction": "down",
+      "name": "Return to the Cistern Ledge",
+      "description": "Leads to Cistern Service Ledge.",
+      "fixed": true
+    },
+    {
+      "id": "study-lighting-43",
+      "name": "Living-Triggered Lighting",
+      "type": "feature",
+      "tile": "gaolers-watch",
+      "description": "Fine etchings run between recessed strips in the floor and ceiling.",
+      "gmNotes": "Whenever a living creature enters this space, recessed strips at floor and ceiling level come up to a soft, daylight-like glow. The ceiling’s etched concentration charm steadies the light for study. An undead creature entering alone does not trigger the lights. Describe the change on entry.",
+      "fixed": true
+    },
+    {
+      "id": "study-lighting-50",
+      "name": "Living-Triggered Lighting",
+      "type": "feature",
+      "tile": "root-cellar-approach",
+      "description": "Fine etchings run between recessed strips in the floor and ceiling.",
+      "gmNotes": "Whenever a living creature enters this space, recessed strips at floor and ceiling level come up to a soft, daylight-like glow. The ceiling’s etched concentration charm steadies the light for study. An undead creature entering alone does not trigger the lights. Describe the change on entry.",
+      "fixed": true
+    },
+    {
+      "id": "study-lighting-51",
+      "name": "Living-Triggered Lighting",
+      "type": "feature",
+      "tile": "mortemers-root-cellar",
+      "description": "Fine etchings run between recessed strips in the floor and ceiling.",
+      "gmNotes": "Whenever a living creature enters this space, recessed strips at floor and ceiling level come up to a soft, daylight-like glow. The ceiling’s etched concentration charm steadies the light for study. An undead creature entering alone does not trigger the lights. Describe the change on entry.",
+      "fixed": true
+    },
+    {
+      "id": "menagerie-arch-wards",
+      "name": "Spell-Etched Arches",
+      "type": "feature",
+      "tile": "isolation-hall",
+      "description": "A continuous etched band crosses each original sill. Dwarven hardware interrupts some of the patterns.",
+      "gmNotes": "This was the menagerie viewing aisle. DC 12 Intelligence (Arcana) identifies the one-way wards. Their original keepers could pass, but creatures keyed to the enclosures could not leave. DC 14 identifies where the hinges severed the smaller wards and that the Dirk’s arch retains its complete inscription. The keeper’s passage leads straight to the arena.",
+      "fixed": true,
+      "investigation": [
+        {
+          "skill": "Intelligence (Arcana)",
+          "difficulty": 12,
+          "finding": "The curves mark a one-way ward that held the creatures keyed to the enclosure."
+        },
+        {
+          "skill": "Intelligence (Arcana)",
+          "difficulty": 14,
+          "finding": "Hinge sockets severed the smaller wards. The Dirk’s arch is intact and still keyed to its original captive species."
+        }
+      ]
+    },
+    {
+      "id": "provisions-cooling-trim",
+      "name": "Cooling Charm",
+      "type": "feature",
+      "tile": "provisions-cellar",
+      "description": "An etched line runs through the provisions door trim. The air beyond is sharply colder.",
+      "gmNotes": "The enchantment cools this room only. The kitchen on the other side remains warm.",
+      "fixed": true
     }
   ],
   "connections": [
@@ -1857,30 +2273,39 @@
     },
     {
       "between": [
-        "iron-hall",
+        "root-cellar-approach",
         "gaolers-watch"
       ],
-      "name": "Watch Door",
-      "state": "closed",
-      "kind": "door"
+      "name": "Study Door",
+      "kind": "door",
+      "state": "closed"
     },
     {
       "between": [
-        "gaolers-watch",
+        "iron-hall",
+        "servants-warders-quarters"
+      ],
+      "name": "Quarters Door",
+      "kind": "door",
+      "state": "closed"
+    },
+    {
+      "between": [
+        "servants-warders-quarters",
         "summoning-chamber"
       ],
       "name": "Infernal Seal",
-      "state": "locked",
-      "kind": "door"
+      "kind": "door",
+      "state": "locked"
     },
     {
       "between": [
         "isolation-hall",
         "isolation-cells"
       ],
-      "name": "Isolation Door",
-      "state": "closed",
-      "kind": "door"
+      "name": "Dwarven Pen Door",
+      "kind": "door",
+      "state": "closed"
     },
     {
       "between": [
@@ -1888,8 +2313,26 @@
         "dirks-cell"
       ],
       "name": "Dirk’s Cell Door",
-      "state": "locked",
-      "kind": "door"
+      "kind": "door",
+      "state": "locked"
+    },
+    {
+      "between": [
+        "keepers-passage",
+        "waste-pit"
+      ],
+      "name": "Keeper’s Gate",
+      "kind": "gate",
+      "state": "closed"
+    },
+    {
+      "between": [
+        "pumping-station",
+        "corridor-b"
+      ],
+      "name": "Pump Room Door",
+      "kind": "door",
+      "state": "closed"
     },
     {
       "between": [
@@ -1897,8 +2340,79 @@
         "rakshasas-vault"
       ],
       "name": "Vault Door",
-      "state": "locked",
-      "kind": "door"
+      "kind": "door",
+      "state": "locked"
+    },
+    {
+      "between": [
+        "sunrise-gallery",
+        "scrying-room"
+      ],
+      "name": "Scrying Room Door",
+      "kind": "door",
+      "state": "closed"
+    },
+    {
+      "between": [
+        "guest-dining-hall",
+        "lower-kitchen"
+      ],
+      "name": "Kitchen Door",
+      "kind": "door",
+      "state": "closed"
+    },
+    {
+      "between": [
+        "lower-kitchen",
+        "provisions-cellar"
+      ],
+      "name": "Cooling Door",
+      "kind": "door",
+      "state": "closed"
+    },
+    {
+      "between": [
+        "guest-dining-hall",
+        "screened-passage"
+      ],
+      "name": "Guest Screen",
+      "kind": "door",
+      "state": "closed"
+    },
+    {
+      "between": [
+        "screened-passage",
+        "mystics-bedchamber"
+      ],
+      "name": "Bedchamber Door",
+      "kind": "door",
+      "state": "closed"
+    },
+    {
+      "between": [
+        "mystics-bedchamber",
+        "left-attendant-room"
+      ],
+      "name": "Left Attendant Door",
+      "kind": "door",
+      "state": "closed",
+      "facings": {
+        "mystics-bedchamber": "west",
+        "left-attendant-room": "east"
+      }
+    },
+    {
+      "between": [
+        "mystics-bedchamber",
+        "right-attendant-room"
+      ],
+      "name": "Right Attendant Door",
+      "kind": "door",
+      "state": "closed",
+      "facings": {
+        "mystics-bedchamber": "east",
+        "right-attendant-room": "west"
+      }
     }
   ]
 }
