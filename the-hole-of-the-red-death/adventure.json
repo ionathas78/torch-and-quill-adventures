@@ -845,7 +845,9 @@
             3.8
           ],
           "description": "A high stone perch casts a shadow over the Dirk. A bronze hatch sits above it. The arch is etched all the way around.",
-          "gmNotes": "The dwarves bolted the keeper’s hatch from above. The ward is intact and keyed to the original captive species. It does not hold the Dirk if the iron door opens. He can describe the tiled sunrise and the draft through the bricked arch. He trades a clue for news of the world above. If freed, he demands a clear route out and fights only to escape."
+          "gmNotes": "The dwarves bolted the keeper’s hatch from above. The ward is intact and keyed to the original captive species. It does not hold the Dirk if the iron door opens. He can describe the tiled sunrise and the draft through the bricked arch. He trades a clue for news of the world above. If freed, he demands a clear route out and fights only to escape.",
+          "image": "./art/floor-3/dirks-cell.webp",
+          "imageAlt": "A spell-etched arch frames an old stone pen with a high perch, a bronze keeper’s hatch, and a low bunk."
         },
         {
           "number": 48,
@@ -1052,7 +1054,9 @@
             3.8
           ],
           "description": "A painted panel hangs askew beside an old vault door. In the stone, a small lock has a ring of scratches.",
-          "gmNotes": "Rulstra’s key from Corridor B opens the vault. Her raiders took the best pieces. A silver bowl (25 gp), 48 gp, and a Potion of Climbing remain in a shallow drawer."
+          "gmNotes": "Rulstra’s key from Corridor B opens the vault. Her raiders took the best pieces. A silver bowl (25 gp), 48 gp, and a Potion of Climbing remain in a shallow drawer.",
+          "image": "./art/floor-3/rakshasas-vault.webp",
+          "imageAlt": "An askew painted panel hangs beside the vault door, which opens onto empty shelves and a shallow drawer."
         },
         {
           "number": 60,
