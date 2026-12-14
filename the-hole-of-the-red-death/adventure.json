@@ -1390,7 +1390,9 @@
             "upper-keepers-hatch",
             "upper-dining-balcony",
             "upper-sunrise-overlook"
-          ]
+          ],
+          "image": "./art/floor-3/upper-gallery.webp",
+          "imageAlt": "Amber light traces a carved stone gallery above a shadowed lower hall."
         },
         {
           "number": 77,
@@ -1439,7 +1441,9 @@
             1.8
           ],
           "description": "A shallow stone landing looks down into the mystic’s bedchamber.",
-          "gmNotes": "This high entrance served the mystic. The drop to the bedchamber floor is 12 ft."
+          "gmNotes": "This high entrance served the mystic. The drop to the bedchamber floor is 12 ft.",
+          "image": "./art/floor-3/upper-gallery.webp",
+          "imageAlt": "Amber light traces a carved stone gallery above a shadowed lower hall."
         },
         {
           "number": 80,
@@ -1456,7 +1460,9 @@
           "gmNotes": "The overlook opens into the library. It offers a clear view of the false wall below.",
           "links": [
             "upper-library"
-          ]
+          ],
+          "image": "./art/floor-3/upper-gallery.webp",
+          "imageAlt": "Amber light traces a carved stone gallery above a shadowed lower hall."
         },
         {
           "number": 81,
@@ -1473,7 +1479,9 @@
           "gmNotes": "The ledge and the upper walk are at the same height. The concealed cistern stair is the second way between the main floor and the mezzanine.",
           "links": [
             "upper-processional"
-          ]
+          ],
+          "image": "./art/floor-3/upper-gallery.webp",
+          "imageAlt": "Amber light traces a carved stone gallery above a shadowed lower hall."
         }
       ]
     }
