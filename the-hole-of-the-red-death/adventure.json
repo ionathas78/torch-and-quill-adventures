@@ -946,7 +946,9 @@
             5.8
           ],
           "description": "Old fighting bays ring a pit full of refuse. The keeper’s gate is on the west side. Something in the heap asks, directly in your thoughts, whether you brought supper.",
-          "gmNotes": "The rakshasa’s arena took creatures directly from the menagerie by the keeper’s passage. The later kitchen chute empties here. The Gaoler’s otyugh lets the party pass for a meal or if the Gaoler vouches for them. It warns before attacking, stops if the party retreats, and stays in the pit. A rope can control a descent from the upstairs kitchen."
+          "gmNotes": "The rakshasa’s arena took creatures directly from the menagerie by the keeper’s passage. The later kitchen chute empties here. The Gaoler’s otyugh lets the party pass for a meal or if the Gaoler vouches for them. It warns before attacking, stops if the party retreats, and stays in the pit. A rope can control a descent from the upstairs kitchen.",
+          "image": "./art/floor-3/old-arena.webp",
+          "imageAlt": "Broken crates and pottery fill the old arena beneath a high scrap chute."
         },
         {
           "number": 54,
@@ -963,7 +965,9 @@
           "gmNotes": "The cube is 12 ft. wide, 12 ft. long and 8 ft. high, with 16 ft. of clearance overhead. It patrols between the pump and cistern and stops at their thresholds. Rulstra’s severed arm carries the vault key and wears a ruby ring of fire resistance. Observe a full pass to learn its route. From the ledge a hooked line has a clean shot at the hand as it passes.",
           "links": [
             "cistern"
-          ]
+          ],
+          "image": "./art/floor-3/corridor-b.webp",
+          "imageAlt": "A skeletal hand holding a key hangs above the floor between scrubbed walls, below a stone ledge."
         },
         {
           "number": 55,
