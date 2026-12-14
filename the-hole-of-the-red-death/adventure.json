@@ -1112,7 +1112,9 @@
             6.1,
             4.8,
             5.8
-          ]
+          ],
+          "image": "./art/floor-3/scrying-room.webp",
+          "imageAlt": "A shallow black basin reflects a gilt ceiling coffer. A mountain outline is etched on the rim."
         },
         {
           "number": 65,
@@ -1329,7 +1331,9 @@
             2.8
           ],
           "description": "High shelves arc around a recessed reading table. Brass rails hold narrow ladders against the shelves.",
-          "gmNotes": "The rakshasa flew to this upper room. The library holds charts of the lower lair and working notes on the transmat. A leaf marked 11 and 13 gives another clue to the missing places on the Sunrise Gallery mosaic."
+          "gmNotes": "The rakshasa flew to this upper room. The library holds charts of the lower lair and working notes on the transmat. A leaf marked 11 and 13 gives another clue to the missing places on the Sunrise Gallery mosaic.",
+          "image": "./art/floor-3/upper-library.webp",
+          "imageAlt": "Brass-railed ladders lean against curved bookshelves behind a reading table and chart."
         },
         {
           "number": 76,
