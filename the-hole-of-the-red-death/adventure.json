@@ -1178,7 +1178,7 @@
           "number": 68,
           "id": "mystics-bedchamber",
           "kind": "room",
-          "description": "A dais fills the far end of the bedchamber. Two doors sit in the side walls near its back corners.",
+          "description": "A bare stone dais fills the far end of the bedchamber. Four dark marks show where the old bed stood. Two doors sit in the side walls near the back corners.",
           "gmNotes": "The bedchamber is 48 by 36 ft. Its left and right doors lead to the personal attendants’ rooms. A high doorway opens onto the mezzanine’s private landing.",
           "name": "Mystic’s Bedchamber",
           "bounds": [
@@ -1191,8 +1191,8 @@
             "left-attendant-room",
             "right-attendant-room"
           ],
-          "image": "./art/floor-3/mystics-bedchamber.webp",
-          "imageAlt": "The mystic’s bed stands on a dais between attendant doors in the side walls."
+          "image": "./art/floor-3/mystics-bedchamber-bare.webp",
+          "imageAlt": "Four marks on a bare stone dais show where the bed once stood. Attendant doors flank the dais."
         },
         {
           "number": 69,
