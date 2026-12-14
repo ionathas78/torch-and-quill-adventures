@@ -2080,7 +2080,9 @@
       "description": "A block of clear ooze slides along the scrubbed stone. A skeletal hand turns inside it.",
       "gmNotes": "Large ooze. AC 6, HP 30 (4d10 + 8), speed 15 ft. Pseudopod: +3 to hit, reach 5 ft. Hit 5 (2d4) acid. Instead, it may advance into an occupied space. DC 12 Dexterity save. On success, step into an unoccupied space within 5 ft. On failure, the creature is engulfed, restrained, and takes 5 (2d4) acid at the start of each of its turns. Escape uses an action and a DC 12 Strength check. An adjacent ally can use an action and the same check to pull them free. The cube stays in Corridor B. If it engulfs someone it pauses for one round, giving the other PC time to pull their companion clear.",
       "maxHitPoints": 30,
-      "loot": "Rulstra’s vault key and ruby ring of fire resistance."
+      "loot": "Rulstra’s vault key and ruby ring of fire resistance.",
+      "image": "./art/monsters/corridor-b-cube.webp",
+      "imageAlt": "A skeletal hand holds an iron key inside a transparent cube of ooze, a ruby ring on one finger."
     },
     {
       "id": "spore-mother",
@@ -2133,7 +2135,9 @@
       "tile": "transmat-room",
       "description": "A coal-bright shape rises out of an old summoning circle.",
       "gmNotes": "Tiny fiend. AC 12, HP 7 (2d4 + 2), speed 20 ft., fly 30 ft. Ember: +3 to hit, range 20 ft. Hit 3 (1d6) fire. Reserve for round 3.",
-      "maxHitPoints": 7
+      "maxHitPoints": 7,
+      "image": "./art/monsters/circle-ember-imp.webp",
+      "imageAlt": "A bat-winged imp lifts a glowing ember above an old summoning circle."
     },
     {
       "id": "dais-hell-hound",
@@ -2142,7 +2146,9 @@
       "tile": "transmat-room",
       "description": "A coal-black hound steps into the scorch marks.",
       "gmNotes": "Medium fiend. AC 13, HP 15 (2d8 + 6), speed 35 ft. Bite: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) piercing. Cinder breath (once per appearance): 10-ft. cone, DC 12 Dexterity save, 5 (2d4) fire on a failure, half on a success. Dormant until someone steps onto the dais. If triggered during the boss fight, delay any remaining reserves while the hound is active. It attacks intruders who press toward the dais, stays inside the room, and vanishes when the last intruder leaves. The ward then resets.",
-      "maxHitPoints": 15
+      "maxHitPoints": 15,
+      "image": "./art/monsters/dais-hell-hound.webp",
+      "imageAlt": "A coal-black hound exhales cinders as it steps onto scorched stone."
     },
     {
       "id": "sunrise-clue",
