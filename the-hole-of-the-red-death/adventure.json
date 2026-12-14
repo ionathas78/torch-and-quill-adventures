@@ -831,7 +831,9 @@
             3.8
           ],
           "description": "Stone feeding troughs and keeper hatches survive behind the prison fittings.",
-          "gmNotes": "The dwarves converted the smaller menagerie pens into isolation cells. The hinge sockets broke their original wards. A wooden spoon still props open a food slot."
+          "gmNotes": "The dwarves converted the smaller menagerie pens into isolation cells. The hinge sockets broke their original wards. A wooden spoon still props open a food slot.",
+          "image": "./art/floor-3/isolation-pens.webp",
+          "imageAlt": "A spoon props open a food slot in an iron-bound door. The next pen’s stone trough shows through its open door."
         },
         {
           "number": 47,
@@ -1118,7 +1120,9 @@
             2.8
           ],
           "description": "Bronze pegs jut from a clean band in the wall. Whatever hung here was taken long ago.",
-          "gmNotes": "A dry alcove offers cover from the central passage and somewhere to compare the Gaoler’s journal with the scroll. A small scorched devil may retreat here if encountered."
+          "gmNotes": "A dry alcove offers cover from the central passage and somewhere to compare the Gaoler’s journal with the scroll. A small scorched devil may retreat here if encountered.",
+          "image": "./art/floor-3/stripped-chamber.webp",
+          "imageAlt": "Four bronze pegs project from a pale strip of wall in a bare chamber."
         },
         {
           "number": 64,
@@ -1224,7 +1228,9 @@
             26.1,
             3.8,
             2.8
-          ]
+          ],
+          "image": "./art/floor-3/attendant-room.webp",
+          "imageAlt": "A bare stone sleeping platform and an empty shelf furnish the narrow attendant’s room."
         },
         {
           "number": 70,
@@ -1238,7 +1244,9 @@
             26.1,
             3.8,
             2.8
-          ]
+          ],
+          "image": "./art/floor-3/attendant-room.webp",
+          "imageAlt": "A bare stone sleeping platform and an empty shelf furnish the narrow attendant’s room."
         },
         {
           "number": 71,
