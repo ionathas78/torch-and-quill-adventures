@@ -938,7 +938,9 @@
           "gmNotes": "The pumping station opens off the west wall of Corridor B. The service wheel diverts water through a side race. Turning it is audible at the cistern and creates a brief current that can float a line or bait.",
           "links": [
             "corridor-b"
-          ]
+          ],
+          "image": "./art/floor-3/pumping-station.webp",
+          "imageAlt": "Pump rods descend into a stone well beside a trough and a spoked service wheel."
         },
         {
           "number": 53,
@@ -1271,7 +1273,9 @@
           "links": [
             "summoning-chamber",
             "upper-processional"
-          ]
+          ],
+          "image": "./art/floor-3/warders-quarters.webp",
+          "imageAlt": "A plain dwarven stair climbs past stone sleeping platforms and empty weapon brackets."
         },
         {
           "number": 74,
