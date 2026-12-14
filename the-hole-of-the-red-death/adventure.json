@@ -2279,7 +2279,9 @@
       "tile": "gaolers-watch",
       "description": "Fine etchings run between recessed strips in the floor and ceiling.",
       "gmNotes": "Whenever a living creature enters this space, recessed strips at floor and ceiling level come up to a soft, daylight-like glow. The ceiling’s etched concentration charm steadies the light for study. An undead creature entering alone does not trigger the lights. Describe the change on entry.",
-      "fixed": true
+      "fixed": true,
+      "image": "./art/features/living-triggered-lighting.webp",
+      "imageAlt": "Recessed strips in the floor and ceiling glow as a boot crosses the threshold beneath an etched charm."
     },
     {
       "id": "study-lighting-50",
@@ -2288,7 +2290,9 @@
       "tile": "root-cellar-approach",
       "description": "Fine etchings run between recessed strips in the floor and ceiling.",
       "gmNotes": "Whenever a living creature enters this space, recessed strips at floor and ceiling level come up to a soft, daylight-like glow. The ceiling’s etched concentration charm steadies the light for study. An undead creature entering alone does not trigger the lights. Describe the change on entry.",
-      "fixed": true
+      "fixed": true,
+      "image": "./art/features/living-triggered-lighting.webp",
+      "imageAlt": "Recessed strips in the floor and ceiling glow as a boot crosses the threshold beneath an etched charm."
     },
     {
       "id": "study-lighting-51",
@@ -2297,7 +2301,9 @@
       "tile": "mortemers-root-cellar",
       "description": "Fine etchings run between recessed strips in the floor and ceiling.",
       "gmNotes": "Whenever a living creature enters this space, recessed strips at floor and ceiling level come up to a soft, daylight-like glow. The ceiling’s etched concentration charm steadies the light for study. An undead creature entering alone does not trigger the lights. Describe the change on entry.",
-      "fixed": true
+      "fixed": true,
+      "image": "./art/features/living-triggered-lighting.webp",
+      "imageAlt": "Recessed strips in the floor and ceiling glow as a boot crosses the threshold beneath an etched charm."
     },
     {
       "id": "menagerie-arch-wards",
