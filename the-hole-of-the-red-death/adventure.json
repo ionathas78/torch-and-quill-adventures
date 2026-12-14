@@ -985,7 +985,9 @@
             5.8
           ],
           "description": "Black water laps at the dry rim. A draft slips between the joints of a bricked-up arch.",
-          "gmNotes": "Anyone testing the draft can find the cistern phantasm. It looks solid even after disbelief. On discovery, reveal the Cistern Phantasm route. The dry rim connects the passage to the arch."
+          "gmNotes": "Anyone testing the draft can find the cistern phantasm. It looks solid even after disbelief. On discovery, reveal the Cistern Phantasm route. The dry rim connects the passage to the arch.",
+          "image": "./art/floor-3/cistern.webp",
+          "imageAlt": "A dry stone rim skirts black water and leads to an apparently bricked-up arch."
         },
         {
           "number": 56,
@@ -1034,7 +1036,9 @@
           "links": [
             "rakshasas-vault",
             "scrying-room"
-          ]
+          ],
+          "image": "./art/floor-3/sunrise-gallery.webp",
+          "imageAlt": "A tiled sunrise over a mountain lies underfoot beneath a high stone overlook."
         },
         {
           "number": 59,
