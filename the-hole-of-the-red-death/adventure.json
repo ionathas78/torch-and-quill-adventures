@@ -779,8 +779,8 @@
           ],
           "description": "A writing table and high-backed chair sit under thin gold lines cut into polished dark stone. The old Gaoler waits beside the chair.",
           "gmNotes": "The Gaoler and Mortemer both favored this wing for the steady light and the concentration charms. The Gaoler demands a purpose for entering. Evidence of the outbreak and a promise to destroy its source can win the scroll and journal. He lends his Summoning Chamber key if the party asks for help reading the ritual. His possessions can also be recovered if he falls. He holds this room rather than pursuing fugitives.",
-          "image": "./art/floor-3/gaolers-private-study.webp",
-          "imageAlt": "Recessed lights illuminate a writing table and a patched high-backed chair."
+          "image": "./art/floor-3/gaolers-private-study-revised.webp",
+          "imageAlt": "Recessed lights illuminate a writing table and a high-backed armless chair."
         },
         {
           "number": 44,
