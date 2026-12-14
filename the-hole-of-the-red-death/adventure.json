@@ -2082,7 +2082,7 @@
       "maxHitPoints": 30,
       "loot": "Rulstra’s vault key and ruby ring of fire resistance.",
       "image": "./art/monsters/corridor-b-cube-scaled.webp",
-      "imageAlt": "A small skeletal forearm holding a key and wearing a ruby ring floats inside a broad, translucent block of ooze."
+      "imageAlt": "Inside a clear block of ooze, a small skeletal hand wearing a ruby ring grips a key above polished stone tiles."
     },
     {
       "id": "spore-mother",
