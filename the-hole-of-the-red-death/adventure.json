@@ -1024,7 +1024,9 @@
           "gmNotes": "The ledge stands 12 ft above Corridor B and joins the upper Processional. A hooked line or pole can take the hand from the passing cube with a DC 12 Dexterity check. Failure costs a pass. A secured line can be reeled in and tried again.",
           "links": [
             "upper-cistern-walk"
-          ]
+          ],
+          "image": "./art/floor-3/cistern-service-ledge.webp",
+          "imageAlt": "A narrow stone ledge overlooks a polished corridor far below."
         },
         {
           "number": 58,
@@ -1402,7 +1404,9 @@
             2.8
           ],
           "description": "Iron bolts pin a bronze hatch over the old enclosure.",
-          "gmNotes": "The hatch overlooks the Dirk’s chamber. It is bolted on this side. If the PCs open it and climb down, use the GM movement controls to place them in the cell below."
+          "gmNotes": "The hatch overlooks the Dirk’s chamber. It is bolted on this side. If the PCs open it and climb down, use the GM movement controls to place them in the cell below.",
+          "image": "./art/floor-3/bolted-keepers-hatch.webp",
+          "imageAlt": "Two iron bolts secure a bronze hatch etched with a lotus design."
         },
         {
           "number": 78,
@@ -1419,7 +1423,9 @@
           "gmNotes": "The service hatch gives a view into the lower kitchen. The gallery continues to the private landing.",
           "links": [
             "upper-private-landing"
-          ]
+          ],
+          "image": "./art/floor-3/dining-balcony.webp",
+          "imageAlt": "A carved stone balcony overlooks the banquet table and runs past a serving hatch."
         },
         {
           "number": 79,
