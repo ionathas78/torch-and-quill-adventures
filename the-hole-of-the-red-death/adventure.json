@@ -2081,8 +2081,8 @@
       "gmNotes": "Large ooze. AC 6, HP 30 (4d10 + 8), speed 15 ft. Pseudopod: +3 to hit, reach 5 ft. Hit 5 (2d4) acid. Instead, it may advance into an occupied space. DC 12 Dexterity save. On success, step into an unoccupied space within 5 ft. On failure, the creature is engulfed, restrained, and takes 5 (2d4) acid at the start of each of its turns. Escape uses an action and a DC 12 Strength check. An adjacent ally can use an action and the same check to pull them free. The cube stays in Corridor B. If it engulfs someone it pauses for one round, giving the other PC time to pull their companion clear.",
       "maxHitPoints": 30,
       "loot": "Rulstra’s vault key and ruby ring of fire resistance.",
-      "image": "./art/monsters/corridor-b-cube.webp",
-      "imageAlt": "A skeletal hand holds an iron key inside a transparent cube of ooze, a ruby ring on one finger."
+      "image": "./art/monsters/corridor-b-cube-scaled.webp",
+      "imageAlt": "A small skeletal forearm holding a key and wearing a ruby ring floats inside a broad, translucent block of ooze."
     },
     {
       "id": "spore-mother",
