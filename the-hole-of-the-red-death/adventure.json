@@ -778,7 +778,9 @@
             4.8
           ],
           "description": "A writing table and high-backed chair sit under thin gold lines cut into polished dark stone. The old Gaoler waits beside the chair.",
-          "gmNotes": "The Gaoler and Mortemer both favored this wing for the steady light and the concentration charms. The Gaoler demands a purpose for entering. Evidence of the outbreak and a promise to destroy its source can win the scroll and journal. He lends his Summoning Chamber key if the party asks for help reading the ritual. His possessions can also be recovered if he falls. He holds this room rather than pursuing fugitives."
+          "gmNotes": "The Gaoler and Mortemer both favored this wing for the steady light and the concentration charms. The Gaoler demands a purpose for entering. Evidence of the outbreak and a promise to destroy its source can win the scroll and journal. He lends his Summoning Chamber key if the party asks for help reading the ritual. His possessions can also be recovered if he falls. He holds this room rather than pursuing fugitives.",
+          "image": "./art/floor-3/gaolers-private-study.webp",
+          "imageAlt": "Recessed lights illuminate a writing table and a patched high-backed chair."
         },
         {
           "number": 44,
@@ -792,7 +794,9 @@
             4.8
           ],
           "description": "A slate rests beside an unbroken chalk circle. A thin figure inside taps a claw against a stone.",
-          "gmNotes": "The Infernal seal opens only for the Gaoler’s key. Lockpicks and Knock fail. The bound bone devil recognizes the journal and can check the ritual’s pronunciation. It asks permission to finish the Gaoler’s final lesson and demonstrates without leaving the circle. It cannot cross the intact circle. If the PCs disrupt it, the devil departs through the circle once free."
+          "gmNotes": "The Infernal seal opens only for the Gaoler’s key. Lockpicks and Knock fail. The bound bone devil recognizes the journal and can check the ritual’s pronunciation. It asks permission to finish the Gaoler’s final lesson and demonstrates without leaving the circle. It cannot cross the intact circle. If the PCs disrupt it, the devil departs through the circle once free.",
+          "image": "./art/floor-3/summoning-chamber.webp",
+          "imageAlt": "A plain chalk circle on dark flagstones, with a slate and a stone seat outside it."
         },
         {
           "number": 45,
