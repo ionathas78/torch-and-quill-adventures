@@ -811,7 +811,9 @@
             "isolation-cells",
             "dirks-cell",
             "keepers-passage"
-          ]
+          ],
+          "image": "./art/floor-3/menagerie-aisle.webp",
+          "imageAlt": "Iron-bound dwarven doors sit within the old menagerie’s spell-etched arches."
         },
         {
           "number": 46,
@@ -859,7 +861,9 @@
             "sunrise-gallery",
             "stripped-chamber",
             "guest-dining-hall"
-          ]
+          ],
+          "image": "./art/floor-3/old-processional.webp",
+          "imageAlt": "A high gallery and gilded coffers overlook a polished stone processional."
         },
         {
           "number": 49,
@@ -909,7 +913,9 @@
             2.8
           ],
           "description": "A wide stone chart table is marked with brass sockets and arcs. Mortemer’s slate lies beside a cold lamp.",
-          "gmNotes": "Mortemer took over the rakshasa’s chart room as a study. The slate traces the growth to the chamber beyond the tiled sunrise. Mortemer worked on a remedy here. The recipe and vials are in the locked Floor 1 desk drawer."
+          "gmNotes": "Mortemer took over the rakshasa’s chart room as a study. The slate traces the growth to the chamber beyond the tiled sunrise. Mortemer worked on a remedy here. The recipe and vials are in the locked Floor 1 desk drawer.",
+          "image": "./art/floor-3/mortemers-chamber.webp",
+          "imageAlt": "Recessed lighting illuminates a stone chart table, a slate, and a cold lamp."
         },
         {
           "number": 52,
@@ -1062,7 +1068,9 @@
             9.8
           ],
           "description": "Scorched paw prints ring a dead dais. Fungal shelves crowd low stone platforms. A stone lever stands just inside the doorway.",
-          "gmNotes": "The Spore Mother directs the brood from the platforms. A PC can use an action at the entrance to lower the platforms, ending her half cover. The inert dais is not needed to fight her. Anyone stepping onto it triggers the hell hound ward. Lowering the platforms leaves the dais in place. End the source by destroying the Mother. The local growth goes slack, but the spores already in town still need the purge."
+          "gmNotes": "The Spore Mother directs the brood from the platforms. A PC can use an action at the entrance to lower the platforms, ending her half cover. The inert dais is not needed to fight her. Anyone stepping onto it triggers the hell hound ward. Lowering the platforms leaves the dais in place. End the source by destroying the Mother. The local growth goes slack, but the spores already in town still need the purge.",
+          "image": "./art/floor-3/transmat-room.webp",
+          "imageAlt": "Scorched paw prints ring an inert dais between fungal platforms. A lever stands near the entrance."
         },
         {
           "number": 62,
