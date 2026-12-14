@@ -2158,7 +2158,9 @@
       "description": "A numbered mosaic runs beneath a smooth wall.",
       "gmNotes": "Ask where the PC is looking or testing. The missing 11 and 13 identify the phantasm.",
       "fixed": true,
-      "discovery": "The gaps in the sequence fall directly in front of a section of the wall."
+      "discovery": "The gaps in the sequence fall directly in front of a section of the wall.",
+      "image": "./art/features/tiled-sunrise.webp",
+      "imageAlt": "Amber rays fan out behind a dark mountain in a close view of the floor mosaic."
     },
     {
       "id": "cistern-false-arch",
@@ -2187,7 +2189,9 @@
       "tile": "transmat-room",
       "description": "Scorched paw prints stop abruptly at a stone dais.",
       "gmNotes": "Stepping onto the dais activates the ward and places the Dais Hell Hound in play.",
-      "fixed": true
+      "fixed": true,
+      "image": "./art/features/inert-dais.webp",
+      "imageAlt": "Scorched paw prints stop at a low, round stone platform."
     },
     {
       "id": "mortemers-slate",
@@ -2197,7 +2201,9 @@
       "description": "A shelf holds Mortemer’s notes, written with a fine hand.",
       "gmNotes": "Mortemer traced the growth to a chamber behind the tiled sunrise.",
       "fixed": true,
-      "discovery": "The sketches show pale growth, a tiled sunrise, and a smooth wall behind it."
+      "discovery": "The sketches show pale growth, a tiled sunrise, and a smooth wall behind it.",
+      "image": "./art/features/mortemers-slate.webp",
+      "imageAlt": "A slate covered in fine writing and a sketch of fungi lies beside an unlit lamp."
     },
     {
       "id": "pumping-wheel",
