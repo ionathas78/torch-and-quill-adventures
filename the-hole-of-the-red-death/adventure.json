@@ -2090,8 +2090,8 @@
       "description": "A fungal figure stands on a raised platform, one hand extended toward the brood.",
       "gmNotes": "Medium plant. AC 13, HP 33 (6d8 + 6), speed 20 ft. Spore ray: +4 to hit, range 30 ft. Hit 5 (1d8 + 1) necrotic. Tendril: +4 to hit, reach 5 ft. Hit 5 (1d6 + 2) bludgeoning. She has half cover on the platform. Start with two brood. On round 2 a third brood steps from a circle if fewer than three enemies are active. On round 3 the circle can produce one ember imp under the same limit. Each reserve enters at most once and takes its normal initiative. She targets the closest active threat and is willing to give up cover if both PCs stay at the entrance.",
       "maxHitPoints": 33,
-      "image": "./art/monsters/spore-mother.webp",
-      "imageAlt": "A tall figure crowned with shelf fungi extends one hand from a stone platform."
+      "image": "./art/monsters/spore-mother-spore-cloud.webp",
+      "imageAlt": "A figure crowned with shelf fungi reaches through a swirling cloud of spores."
     },
     {
       "id": "spore-brood-1",
