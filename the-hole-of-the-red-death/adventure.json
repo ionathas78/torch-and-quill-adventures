@@ -2048,7 +2048,9 @@
       "type": "npc",
       "tile": "summoning-chamber",
       "description": "A bone devil taps one claw against the inside of a chalk circle.",
-      "gmNotes": "It reads the journal, checks the pronunciation, and can walk the characters through one practice run. It cannot step out of the circle or attack across it. If the circle is broken it departs. No fight is required."
+      "gmNotes": "It reads the journal, checks the pronunciation, and can walk the characters through one practice run. It cannot step out of the circle or attack across it. If the circle is broken it departs. No fight is required.",
+      "image": "./art/monsters/infernal-tutor.webp",
+      "imageAlt": "A crouching bone devil rests one claw just inside an unbroken chalk circle."
     },
     {
       "id": "dragan-the-dirk",
@@ -2316,7 +2318,9 @@
           "difficulty": 14,
           "finding": "Hinge sockets severed the smaller wards. The Dirk’s arch is intact and still keyed to its original captive species."
         }
-      ]
+      ],
+      "image": "./art/features/spell-etched-arches.webp",
+      "imageAlt": "A fine geometric band runs across the sill and up the sides of a stone arch."
     },
     {
       "id": "provisions-cooling-trim",
@@ -2325,7 +2329,9 @@
       "tile": "provisions-cellar",
       "description": "An etched line runs through the provisions door trim. The air beyond is sharply colder.",
       "gmNotes": "The enchantment cools this room only. The kitchen on the other side remains warm.",
-      "fixed": true
+      "fixed": true,
+      "image": "./art/features/cooling-charm.webp",
+      "imageAlt": "Frost rims the doorway trim, and cold mist hangs in the provisions room."
     }
   ],
   "connections": [
