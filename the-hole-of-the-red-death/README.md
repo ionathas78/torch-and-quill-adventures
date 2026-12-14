@@ -249,6 +249,17 @@ The four skeleton tokens represent the opening rush. Move Brunt into the blast b
 | 39 | Middle Separate Cell |
 | 40 | East Separate Cell |
 
+### Floor 2 wandering monsters
+
+Between keyed encounters, check once every two exploration turns. Also check after a loud disturbance in the passages if no check has been made that turn. Give the party a chance to listen, hide, or let a patrol pass. On a check, an encounter occurs on a 1 on d6 (17% in the display). On a hit, roll d4.
+
+| d4 | Encounter |
+| ---: | --- |
+| 1 | **1 prisoner skeleton**. A broken wrist chain rattles as a prisoner skeleton feels its way along the cell doors. Medium undead. AC 12, HP 10 (2d8 + 1), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. |
+| 2 | **2 carrion beetles**. Two beetles are dragging scraps into a wall gap. Tossing food aside draws them off. Each: Small beast. AC 12, HP 4 (1d6 + 1), speed 20 ft., climb 20 ft. Bite: +2 to hit, reach 5 ft. Hit 1 piercing. |
+| 3 | **2 skeleton sentries**. One sentry stops to listen while the other checks the next doorway. They pass by if the party stays quiet and out of sight. Each: Medium undead. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. |
+| 4 | **Mazmord’s patrol**. A coal glows around the corner. On the Kitchen–Mess Hall–South Passage route, use Mazmord and his four existing patrol skeletons. Two lead and two follow one round behind if combat starts. Use their keyed stats and current HP. They pass a hidden party. Elsewhere, or if Mazmord or any patrol skeleton has been defeated, use result 1 instead. |
+
 ### Mazmord’s kitchen patrol
 
 ![A scrappy goblin wight conjures a flame in one hand.](./art/monsters/skrit.webp)
@@ -475,11 +486,22 @@ The air is warmer than the gaol above. Polished charcoal andesite catches light 
 
 ### Floor 3 wandering monsters
 
-There is a 17% chance of a wandering encounter when a check is called for. Roll 1d4 on a hit.
+Check after ten minutes spent in public passages, during a noisy search, or after a conspicuously loud fight. Skip checks during keyed encounters. Use the table for the party’s current level. The Cube stays on Corridor B. On a check, an encounter occurs on a 1 on d6 (17% in the display). On a hit, roll d4.
+
+#### Lower lair
 
 | d4 | Encounter |
 | ---: | --- |
-| 1 | **1 old warder**. A skeleton listens at a doorway. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. |
-| 2 | **2 spore brood**. Two fungal shapes moving in single file. Each: Small plant. AC 11, HP 4 (1d6 + 1), speed 20 ft. Claw: +3 to hit, reach 5 ft. Hit 2 (1d4) slashing. |
-| 3 | **1 ember imp**. A lesser devil looking for an opening back to its circle. Tiny fiend. AC 12, HP 7 (2d4 + 2), speed 20 ft., fly 30 ft. Ember: +3 to hit, range 20 ft. Hit 3 (1d6) fire. It flees when struck. |
-| 4 | **The cube passes**. Outside Corridor B, the party hears the faint drag of the cube from the water passages. On Corridor B, advance the existing cube to the nearer end of its route. If it is dead, use the old warder entry. |
+| 1 | **1 old warder**. A skeleton listens at a doorway, then resumes its rounds. If the Gaoler has vouched for the party, it lets them pass. Medium undead. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. |
+| 2 | **2 spore brood**. Two fungal shapes scrape along the wall in single file. Use wanderers apart from the Transmat Room’s keyed brood. If the Spore Mother has been destroyed, use result 1 instead. Each: Small plant. AC 11, HP 4 (1d6 + 1), speed 20 ft. Claw: +3 to hit, reach 5 ft. Hit 2 (1d4) slashing. |
+| 3 | **1 stray ember imp**. Pinpricks of cinder fall from a ceiling beam. The imp looks for a way back to its circle and flees when struck. Use a stray imp apart from the Transmat Room’s reserve. Tiny fiend. AC 12, HP 7 (2d4 + 2), speed 20 ft., fly 30 ft. Ember: +3 to hit, range 20 ft. Hit 3 (1d6) fire. |
+| 4 | **The cube passes**. On Corridor B, the existing Cube slides into view from the nearer end of its patrol route. Keep its current HP. Elsewhere, the party hears a faint drag from the water passages. If the Cube has been destroyed, use result 1 instead. |
+
+#### Mezzanine
+
+| d4 | Encounter |
+| ---: | --- |
+| 1 | **1 old warder**. A skeleton listens at a doorway, then resumes its rounds. If the Gaoler has vouched for the party, it lets them pass. Medium undead. AC 12, HP 7 (2d6), speed 25 ft. Shortsword: +3 to hit, reach 5 ft. Hit 3 (1d6) piercing. |
+| 2 | **1 cave moth**. A dusty wing brushes the ceiling. A cave moth circles the nearest light and follows if it moves. AC 12, HP 4 (1d6 + 1), speed 5 ft., fly 30 ft. Bite: +2 to hit, reach 5 ft. Hit 1 piercing. |
+| 3 | **2 spore brood**. Two fungal shapes scrape along the wall in single file. Use wanderers apart from the Transmat Room’s keyed brood. If the Spore Mother has been destroyed, use result 1 instead. Each: Small plant. AC 11, HP 4 (1d6 + 1), speed 20 ft. Claw: +3 to hit, reach 5 ft. Hit 2 (1d4) slashing. |
+| 4 | **1 stray ember imp**. Pinpricks of cinder fall from a ceiling beam. The imp looks for a way back to its circle and flees when struck. Use a stray imp apart from the Transmat Room’s reserve. Tiny fiend. AC 12, HP 7 (2d4 + 2), speed 20 ft., fly 30 ft. Ember: +3 to hit, range 20 ft. Hit 3 (1d6) fire. |
