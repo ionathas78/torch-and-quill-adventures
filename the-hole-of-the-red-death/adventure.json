@@ -1136,7 +1136,9 @@
           "links": [
             "lower-kitchen",
             "screened-passage"
-          ]
+          ],
+          "image": "./art/floor-3/guest-dining-hall.webp",
+          "imageAlt": "A long table and benches stand beneath gilded coffers and an elevated serving gallery."
         },
         {
           "number": 66,
@@ -1188,7 +1190,9 @@
           "links": [
             "left-attendant-room",
             "right-attendant-room"
-          ]
+          ],
+          "image": "./art/floor-3/mystics-bedchamber.webp",
+          "imageAlt": "The mystic’s bed stands on a dais between attendant doors in the side walls."
         },
         {
           "number": 69,
